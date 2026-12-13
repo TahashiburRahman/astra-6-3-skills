@@ -64,3 +64,8 @@ Council inspiration: [team-attention/agent-council](https://github.com/team-atte
 ### v0.12
 - [skill-improvement-loop](skills/skill-improvement-loop/SKILL.md) — Test a candidate skill against its baseline before proposing promotion
 - [agent-brief-builder](skills/agent-brief-builder/SKILL.md) — Create reusable bounded worker roles without paid add-ons
+
+### v0.13
+- [visual-direction-brief](skills/visual-direction-brief/SKILL.md) — Translate a mood into specific production choices and proof checks
+- [ui-state-matrix](skills/ui-state-matrix/SKILL.md) — Verify critical transitions, recovery and keyboard or touch behavior
+- [responsive-layout-audit](skills/responsive-layout-audit/SKILL.md) — Find where real content breaks across viewport and container widths

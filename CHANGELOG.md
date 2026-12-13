@@ -50,3 +50,8 @@
 ## v0.12
 - Added skill-improvement-loop: Test a candidate skill against its baseline before proposing promotion.
 - Added agent-brief-builder: Create reusable bounded worker roles without paid add-ons.
+
+## v0.13
+- Added visual-direction-brief: Translate a mood into specific production choices and proof checks.
+- Added ui-state-matrix: Verify critical transitions, recovery and keyboard or touch behavior.
+- Added responsive-layout-audit: Find where real content breaks across viewport and container widths.

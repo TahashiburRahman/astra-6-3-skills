@@ -95,3 +95,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 ### v0.12 | Cycle complete
 - skill-improvement-loop — Test a candidate skill against its baseline before proposing promotion
 - agent-brief-builder — Create reusable bounded worker roles without paid add-ons
+
+### v0.13 | Cycle complete
+- visual-direction-brief — Translate a mood into specific production choices and proof checks
+- ui-state-matrix — Verify critical transitions, recovery and keyboard or touch behavior
+- responsive-layout-audit — Find where real content breaks across viewport and container widths
