@@ -295,3 +295,8 @@ v0.55 reaches 150 distinct Codex skills and 13 themed plugin definitions, plus t
 The Local Catalog Alternatives pack covers editable campaign artboards, independent study paths, local CRM review, calendar-export scheduling, and static KPI reports. These are original offline counterparts inspired by the [public OpenAI plugin overview](https://openai.com/business/plugins/), not clones or replacements for live accounts, services, or the full catalog. No separate API or paid add-on is needed for these workflows; Codex access and its usual limits still apply.
 
 Authoring stopped at the requested cap. Runtime and installation tests remained paused; hourly checkpoints are not tagged releases.
+
+### v0.56
+- [stable-cursor-pagination](skills/stable-cursor-pagination/SKILL.md) — Design cursors with deterministic ordering and explicit consistency semantics.
+- [idempotent-write-contract](skills/idempotent-write-contract/SKILL.md) — Specify repeated-write behavior with durable operation identity.
+- [api-error-envelope](skills/api-error-envelope/SKILL.md) — Separate stable error codes from mutable human language and details.

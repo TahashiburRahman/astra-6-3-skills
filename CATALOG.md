@@ -259,3 +259,8 @@
 ## v0.55
 - [calendar-export-window-finder](skills/calendar-export-window-finder/SKILL.md) — Find candidate meeting times from supplied schedules without sending invitations.
 - [local-kpi-report-builder](skills/local-kpi-report-builder/SKILL.md) — Produce a reproducible KPI brief from local sources without querying a service.
+
+## v0.56
+- [stable-cursor-pagination](skills/stable-cursor-pagination/SKILL.md) — Design cursors with deterministic ordering and explicit consistency semantics.
+- [idempotent-write-contract](skills/idempotent-write-contract/SKILL.md) — Specify repeated-write behavior with durable operation identity.
+- [api-error-envelope](skills/api-error-envelope/SKILL.md) — Separate stable error codes from mutable human language and details.

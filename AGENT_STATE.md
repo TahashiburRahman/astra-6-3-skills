@@ -304,3 +304,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 ### v0.55 | Cycle complete
 - calendar-export-window-finder — Find candidate meeting times from supplied schedules without sending invitations.
 - local-kpi-report-builder — Produce a reproducible KPI brief from local sources without querying a service.
+
+### v0.56 | Cycle complete
+- stable-cursor-pagination — Design cursors with deterministic ordering and explicit consistency semantics.
+- idempotent-write-contract — Specify repeated-write behavior with durable operation identity.
+- api-error-envelope — Separate stable error codes from mutable human language and details.

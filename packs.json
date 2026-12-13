@@ -16,7 +16,10 @@
       "schema-drift-translator",
       "batch-resume-checkpoint",
       "encoding-loss-diagnosis",
-      "dependency-removal-plan"
+      "dependency-removal-plan",
+      "stable-cursor-pagination",
+      "idempotent-write-contract",
+      "api-error-envelope"
     ]
   },
   "astra-defensive-review": {

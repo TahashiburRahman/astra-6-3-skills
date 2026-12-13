@@ -259,3 +259,8 @@
 ## v0.55
 - Added calendar-export-window-finder: Find candidate meeting times from supplied schedules without sending invitations..
 - Added local-kpi-report-builder: Produce a reproducible KPI brief from local sources without querying a service..
+
+## v0.56
+- Added stable-cursor-pagination: Design cursors with deterministic ordering and explicit consistency semantics..
+- Added idempotent-write-contract: Specify repeated-write behavior with durable operation identity..
+- Added api-error-envelope: Separate stable error codes from mutable human language and details..
