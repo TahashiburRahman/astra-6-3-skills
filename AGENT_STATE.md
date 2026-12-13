@@ -113,3 +113,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 ### v0.16 | Cycle complete
 - caption-timing-preflight — Find malformed SRT cues and timing or density warnings before playback
 - illustration-continuity-board — Keep distinguishing visual details consistent without freezing composition
+
+### v0.17 | Cycle complete
+- error-to-workflow-check — Turn a verified mistake into a narrow, testable safeguard
+- audio-dialogue-edit — Improve recorded speech without changing meaning or fabricating words
+- dependency-trust-notes — Review package provenance and permissions before adopting a dependency

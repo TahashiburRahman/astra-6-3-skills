@@ -68,3 +68,8 @@
 ## v0.16
 - [caption-timing-preflight](skills/caption-timing-preflight/SKILL.md) — Find malformed SRT cues and timing or density warnings before playback
 - [illustration-continuity-board](skills/illustration-continuity-board/SKILL.md) — Keep distinguishing visual details consistent without freezing composition
+
+## v0.17
+- [error-to-workflow-check](skills/error-to-workflow-check/SKILL.md) — Turn a verified mistake into a narrow, testable safeguard
+- [audio-dialogue-edit](skills/audio-dialogue-edit/SKILL.md) — Improve recorded speech without changing meaning or fabricating words
+- [dependency-trust-notes](skills/dependency-trust-notes/SKILL.md) — Review package provenance and permissions before adopting a dependency

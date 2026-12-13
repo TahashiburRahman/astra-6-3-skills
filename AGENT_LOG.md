@@ -18,3 +18,6 @@
 2026-12-13T08:19:36Z | v0.14 | Added separate non-destructive photo correction, video rough-cut review, and motion planning. Two Astra 6.3 reviewers supplied synthetic domain examples; no media edits or playback tests were claimed. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T08:25:07Z | v0.15 | Added exact protected crop geometry and vendor-specific print proof checks. User asked for silent progress; keep receipts in the lab. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T08:31:11Z | v0.16 | Added a tested read-only caption timing helper and a continuity workflow for multi-image illustration. No claims of audio playback or image rendering. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T08:35:24Z | Owner stopped incremental publication. Local development starts at v0.16. One development-only batch push is scheduled at 18:55 Dhaka.
+2026-12-13T08:35:24Z | Development setup shell quoting failed before writing files; restarted the scaffold with a heredoc. No remote writes.
+2026-12-13T08:35:24Z | v0.17 | Built assistant workflow improvement, audio editing, and defensive dependency review locally. An Astra 6.3 worker drafted the independent audio lane. | Scoped structure, manifest and included local fixture tests PASS.

@@ -68,3 +68,8 @@
 ## v0.16
 - Added caption-timing-preflight: Find malformed SRT cues and timing or density warnings before playback.
 - Added illustration-continuity-board: Keep distinguishing visual details consistent without freezing composition.
+
+## v0.17
+- Added error-to-workflow-check: Turn a verified mistake into a narrow, testable safeguard.
+- Added audio-dialogue-edit: Improve recorded speech without changing meaning or fabricating words.
+- Added dependency-trust-notes: Review package provenance and permissions before adopting a dependency.
