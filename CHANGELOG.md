@@ -86,3 +86,8 @@
 - Added document-structure-proof: Check structure and layout in the actual delivery export.
 - Added spreadsheet-formula-audit: Trace critical formulas and compare them with simple independent calculations.
 - Added presentation-storyboard: Build a timed deck around the audience decision and visible evidence.
+
+## v0.21
+- Added contrast-pair-audit: Compute opaque sRGB contrast without assuming a compliance result.
+- Added keyboard-path-audit: Replay a real task using only keyboard navigation.
+- Added design-token-map: Separate semantic roles from literals and check theme drift.

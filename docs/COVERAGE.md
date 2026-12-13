@@ -25,3 +25,5 @@ This compares workflow families, not every third-party skill. It is not a claim 
 | Delivery and packaging | Output contract, benchmark labels, reproducible demo, plugin preflight | Platform test matrix, evidence archive |
 
 **Cost boundary:** Every package is skills-only and needs no separate API key or paid add-on. Some optional steps use local software and an AI host's normal access or usage limits. No requirement to install or use third-party agents.
+
+- **Development v0.21:** Added color contrast math, keyboard-only audit, and design-token mapping. Full accessibility conformance and assistive-technology behavior require separate validation.

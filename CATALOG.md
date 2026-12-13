@@ -86,3 +86,8 @@
 - [document-structure-proof](skills/document-structure-proof/SKILL.md) — Check structure and layout in the actual delivery export
 - [spreadsheet-formula-audit](skills/spreadsheet-formula-audit/SKILL.md) — Trace critical formulas and compare them with simple independent calculations
 - [presentation-storyboard](skills/presentation-storyboard/SKILL.md) — Build a timed deck around the audience decision and visible evidence
+
+## v0.21
+- [contrast-pair-audit](skills/contrast-pair-audit/SKILL.md) — Compute opaque sRGB contrast without assuming a compliance result
+- [keyboard-path-audit](skills/keyboard-path-audit/SKILL.md) — Replay a real task using only keyboard navigation
+- [design-token-map](skills/design-token-map/SKILL.md) — Separate semantic roles from literals and check theme drift

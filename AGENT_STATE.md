@@ -131,3 +131,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - document-structure-proof — Check structure and layout in the actual delivery export
 - spreadsheet-formula-audit — Trace critical formulas and compare them with simple independent calculations
 - presentation-storyboard — Build a timed deck around the audience decision and visible evidence
+
+### v0.21 | Cycle complete
+- contrast-pair-audit — Compute opaque sRGB contrast without assuming a compliance result
+- keyboard-path-audit — Replay a real task using only keyboard navigation
+- design-token-map — Separate semantic roles from literals and check theme drift
