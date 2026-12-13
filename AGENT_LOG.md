@@ -39,3 +39,4 @@
 2026-12-13T09:41:58Z | v0.31 | Original business expansion from owner-supplied categories. Parallel Astra reviewer proposed product and operations failure cases. Authoring only. | Validation deferred at owner direction.
 2026-12-13T09:42:12Z | v0.32 | Added offline customer support and sales preparation workflows from the independent business lane; no messages sent or connectors touched. | Validation deferred at owner direction.
 2026-12-13T09:42:25Z | v0.33 | Wrote separate campaign, bookkeeping, and contract issue-spotting workflows with human decisions retained. No external calls, no regulated recommendations. | Validation deferred at owner direction.
+2026-12-13T09:42:39Z | v0.34 | Filled people onboarding, operations capacity, and small-business work intake with local-first workflows. No hiring decisions, access provisioning or messages. | Validation deferred at owner direction.

@@ -195,3 +195,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - campaign-evidence-brief — Plan a measurable campaign without unsupported promises
 - reconciliation-exception-list — Compare ledger and statement records without forcing or posting matches
 - contract-clause-matrix — Extract contract obligations and questions for qualified review
+
+### v0.34 | Cycle complete
+- onboarding-role-checklist — Create role-based onboarding milestones with approval gates
+- capacity-scenario-board — Compare workload to constrained operating capacity by time window
+- small-business-job-intake — Create a bounded work order and expose scope changes before commitment

@@ -53,3 +53,5 @@ Development v0.30 extends the Godot pack with level lighting language and a fram
 Development v0.31–v0.32 adds original local-first counterparts for product specs, interview evidence synthesis, operations runbooks, sales discovery, ticket triage, and support reply verification. Two themed packs are defined. Integrations with a CRM, ticketing app, or email are out of scope; working from supplied files is the benefit and the limitation.
 
 Development v0.33 adds campaign evidence planning, bookkeeping exception lists, and contract clause matrices. The latter two support human review, not legal/accounting decisions or posting. No external accounts or paid APIs.
+
+Development v0.34 adds role onboarding, capacity planning, and small-business job intake. No employee ranking, access changes, staffing actions, or customer commitments are automated.

@@ -150,3 +150,8 @@
 - Added campaign-evidence-brief: Plan a measurable campaign without unsupported promises.
 - Added reconciliation-exception-list: Compare ledger and statement records without forcing or posting matches.
 - Added contract-clause-matrix: Extract contract obligations and questions for qualified review.
+
+## v0.34
+- Added onboarding-role-checklist: Create role-based onboarding milestones with approval gates.
+- Added capacity-scenario-board: Compare workload to constrained operating capacity by time window.
+- Added small-business-job-intake: Create a bounded work order and expose scope changes before commitment.

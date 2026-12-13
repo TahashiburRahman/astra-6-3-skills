@@ -150,3 +150,8 @@
 - [campaign-evidence-brief](skills/campaign-evidence-brief/SKILL.md) — Plan a measurable campaign without unsupported promises
 - [reconciliation-exception-list](skills/reconciliation-exception-list/SKILL.md) — Compare ledger and statement records without forcing or posting matches
 - [contract-clause-matrix](skills/contract-clause-matrix/SKILL.md) — Extract contract obligations and questions for qualified review
+
+## v0.34
+- [onboarding-role-checklist](skills/onboarding-role-checklist/SKILL.md) — Create role-based onboarding milestones with approval gates
+- [capacity-scenario-board](skills/capacity-scenario-board/SKILL.md) — Compare workload to constrained operating capacity by time window
+- [small-business-job-intake](skills/small-business-job-intake/SKILL.md) — Create a bounded work order and expose scope changes before commitment
