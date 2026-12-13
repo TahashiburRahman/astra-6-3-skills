@@ -155,7 +155,10 @@
       "map-legend-reconciliation",
       "cad-layer-crosswalk",
       "adjacency-tradeoff-sketch",
-      "arrival-journey-storyboard"
+      "arrival-journey-storyboard",
+      "field-observation-brief",
+      "stakeholder-comment-disposition",
+      "handoff-dependency-cards"
     ]
   }
 }

@@ -260,3 +260,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - cad-layer-crosswalk — Prepare a reversible crosswalk for CAD layers.
 - adjacency-tradeoff-sketch — Compare competing room adjacencies in quick zone diagrams.
 - arrival-journey-storyboard — Trace arrival journeys and pinpoint ambiguous decisions.
+
+### v0.47 | Cycle complete
+- field-observation-brief — Translate conceptual unknowns into evidence requests.
+- stakeholder-comment-disposition — Track comment decisions without silently closing conflicts.
+- handoff-dependency-cards — Map which design handoffs require which input maturity.

@@ -243,3 +243,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [cad-layer-crosswalk](skills/cad-layer-crosswalk/SKILL.md) — Prepare a reversible crosswalk for CAD layers.
 - [adjacency-tradeoff-sketch](skills/adjacency-tradeoff-sketch/SKILL.md) — Compare competing room adjacencies in quick zone diagrams.
 - [arrival-journey-storyboard](skills/arrival-journey-storyboard/SKILL.md) — Trace arrival journeys and pinpoint ambiguous decisions.
+
+### v0.47
+- [field-observation-brief](skills/field-observation-brief/SKILL.md) — Translate conceptual unknowns into evidence requests.
+- [stakeholder-comment-disposition](skills/stakeholder-comment-disposition/SKILL.md) — Track comment decisions without silently closing conflicts.
+- [handoff-dependency-cards](skills/handoff-dependency-cards/SKILL.md) — Map which design handoffs require which input maturity.

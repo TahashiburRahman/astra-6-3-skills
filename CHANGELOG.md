@@ -215,3 +215,8 @@
 - Added cad-layer-crosswalk: Prepare a reversible crosswalk for CAD layers..
 - Added adjacency-tradeoff-sketch: Compare competing room adjacencies in quick zone diagrams..
 - Added arrival-journey-storyboard: Trace arrival journeys and pinpoint ambiguous decisions..
+
+## v0.47
+- Added field-observation-brief: Translate conceptual unknowns into evidence requests..
+- Added stakeholder-comment-disposition: Track comment decisions without silently closing conflicts..
+- Added handoff-dependency-cards: Map which design handoffs require which input maturity..
