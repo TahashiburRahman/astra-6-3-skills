@@ -210,3 +210,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - context-window-budget — Keep evidence small without dropping the facts that drive the next action
 - existing-solution-scout — Check existing options against exact needs before rebuilding
 - delegated-evidence-slice — Provide just enough authorized evidence for independent subagent work
+
+### v0.37 | Cycle complete
+- skill-catalog-query — Select a relevant skill from metadata without loading the whole library
+- property-invariant-design — Design reusable functional invariants and small reproducible counterexamples
+- reference-to-recipe — Create an original, portable recipe from authorized examples

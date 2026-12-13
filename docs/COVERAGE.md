@@ -78,3 +78,11 @@ This is first-pass workflow coverage, not parity with proprietary products. Thes
 ## Astra 6.3-only target
 
 [affaan-m/ECC](https://github.com/affaan-m/ecc) documents research-first development, strategic context compaction, and iterative retrieval among its workflow families. Development v0.36 adds independently written, prompt-driven counterparts for local option scouting, context budgeting, and delegating evidence slices. No ECC hooks, installation, model switching, copied implementation, or compatibility promise for other platforms.
+
+### GitHub topic scan
+
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) highlights local catalog discovery. Our authored counterpart searches the local ledger plus skill-path metadata, shows bounded results, and makes no automatic invocation or installation.
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) highlights property-based verification. Our counterpart is a scoped functional invariant workflow, not a formal verification suite.
+- [Microsoft Resource2Skill](https://github.com/microsoft/Resource2Skill) highlights reuse of walkthroughs. Our counterpart is a simple, original authoring recipe, not a trained framework or replay engine.
+
+These were found through [GitHub's skill-library topic](https://github.com/topics/skill-library). Discovery did not filter on a model name; output targets Astra 6.3 only.

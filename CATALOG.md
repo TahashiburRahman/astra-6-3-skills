@@ -165,3 +165,8 @@
 - [context-window-budget](skills/context-window-budget/SKILL.md) — Keep evidence small without dropping the facts that drive the next action
 - [existing-solution-scout](skills/existing-solution-scout/SKILL.md) — Check existing options against exact needs before rebuilding
 - [delegated-evidence-slice](skills/delegated-evidence-slice/SKILL.md) — Provide just enough authorized evidence for independent subagent work
+
+## v0.37
+- [skill-catalog-query](skills/skill-catalog-query/SKILL.md) — Select a relevant skill from metadata without loading the whole library
+- [property-invariant-design](skills/property-invariant-design/SKILL.md) — Design reusable functional invariants and small reproducible counterexamples
+- [reference-to-recipe](skills/reference-to-recipe/SKILL.md) — Create an original, portable recipe from authorized examples

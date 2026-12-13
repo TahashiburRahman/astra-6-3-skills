@@ -191,3 +191,10 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 - [context-window-budget](skills/context-window-budget/SKILL.md) — Keep evidence small without dropping the facts that drive the next action
 - [existing-solution-scout](skills/existing-solution-scout/SKILL.md) — Check existing options against exact needs before rebuilding
 - [delegated-evidence-slice](skills/delegated-evidence-slice/SKILL.md) — Provide just enough authorized evidence for independent subagent work
+
+For offline skill discovery in a full checkout, use `python tools/find_skills.py "subtitle timing" --limit 5`. It reads metadata only; it does not load or run skills. Authored during the testing pause.
+
+### v0.37
+- [skill-catalog-query](skills/skill-catalog-query/SKILL.md) — Select a relevant skill from metadata without loading the whole library
+- [property-invariant-design](skills/property-invariant-design/SKILL.md) — Design reusable functional invariants and small reproducible counterexamples
+- [reference-to-recipe](skills/reference-to-recipe/SKILL.md) — Create an original, portable recipe from authorized examples

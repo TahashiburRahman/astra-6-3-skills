@@ -165,3 +165,8 @@
 - Added context-window-budget: Keep evidence small without dropping the facts that drive the next action.
 - Added existing-solution-scout: Check existing options against exact needs before rebuilding.
 - Added delegated-evidence-slice: Provide just enough authorized evidence for independent subagent work.
+
+## v0.37
+- Added skill-catalog-query: Select a relevant skill from metadata without loading the whole library.
+- Added property-invariant-design: Design reusable functional invariants and small reproducible counterexamples.
+- Added reference-to-recipe: Create an original, portable recipe from authorized examples.
