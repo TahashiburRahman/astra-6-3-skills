@@ -1,6 +1,6 @@
-# Coverage map: Astra 6.3 Skills v2.3
+# Coverage map: Astra 6.3 Skills v3.0.0
 
-Current main-branch inventory: 150 distinct skills and 13 themed definitions, plus the all-in-one bundle. v2.3 adds seven workflows for interactive explanation, design evidence, coding and specification, skill chaining, and defensive finding review. See [the comparison](SKILL-COMPARISON.md) for earlier overlaps and concrete differences. The development sections below record earlier coverage snapshots.
+Current inventory: 150 distinct skills and 13 themed packs, plus the all-in-one bundle. Remastered consolidates related workflows and deepens retained skills. See [retired names](SKILL-REDIRECTS.md) and the [audit](AUDIT.md). The development sections below record earlier coverage snapshots.
 
 This compares workflow families, not every third-party skill. It is not a claim of being the largest catalog or having complete coverage. Skills here are original implementations. No other projects' code or instructions were imported.
 

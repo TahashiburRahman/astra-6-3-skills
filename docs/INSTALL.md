@@ -19,3 +19,10 @@ Extract the archive to a separate plugin folder. The manifest is at the archive 
 Share a link to the exact skill or paste its instructions. This is manual prompt use, not native plugin installation. [Native ChatGPT skill uploads](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) depend on workspace eligibility and settings.
 
 The library is free and MIT-licensed. The AI host still applies its own access, tool, and quota rules.
+
+
+## Claude Code and other hosts
+
+If the host documents folder-based agent skills, copy only the selected skill folder, with its bundled references and assets, to that host's documented skill location. Do not copy Codex's `.agents/skills/` location or assume the root plugin manifest is portable. A regular chat can read or paste the entry text, but that does not install its resources. Native installation in Claude Code or another host was not tested for this release.
+
+`packs.json` is a registry of pack membership, not a version manifest. `tools/build_packs.py` obtains the version from the repository's `VERSION`, so every generated Remastered manifest uses 3.0.0.

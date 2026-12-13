@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## v3.0.0: Remastered
+- Retains 150 skills across 13 themes. Deepened 30 priorities and 14 overlaps in a second pass; the two sets overlap.
+- Added runnable routing and repeated benchmarks. The harder objective benchmark tied all three arms; no candidate Office skill beat generic guidance.
+- Added a Godot headless proof, actual offline browser checks, and bounded negative tests for every bundled helper.
 - Consolidated 53 narrow workflows into retained skills and retired four. See the [audit and full reasons](docs/AUDIT.md) and [replacement map](docs/SKILL-REDIRECTS.md).
 - Clarified source fidelity and verifiable outcomes in Audio Depth Storyboard and Silent Coverage Map.
 - Normalized the Data Join Cardinality trigger and documented its validation.

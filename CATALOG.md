@@ -1,4 +1,4 @@
-# Astra 6.3 Skills catalog
+# Astra 6.3 Skills catalog · v3.0.0
 
 > 150 active skills in 13 categories. See [retired names](docs/SKILL-REDIRECTS.md) and [themed packs](packs.json).
 
@@ -115,7 +115,7 @@ Interface behavior, readability, design evidence, and performance.
 - [ui-state-matrix](skills/ui-state-matrix/SKILL.md) — Verify critical transitions, recovery and keyboard or touch behavior
 
 ## Godot and game design
-Playable maps, 3D models, controls, and engine constraints.
+Playable maps, 3D models, controls, and engine constraints. The map and scene architecture example was verified [headless](docs/GODOT-PROOF.md); other engine workflows retain their documented test limits.
 
 - [godot-frame-budget](skills/godot-frame-budget/SKILL.md) — Plan or interpret comparable measurements for 3D scene cost
 - [godot-input-context-map](skills/godot-input-context-map/SKILL.md) — Prevent one control from leaking across input contexts.

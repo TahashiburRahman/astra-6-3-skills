@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "astra-skills-lab",
-  "version": "2.3.0",
-  "description": "Astra 6.3 Skills: an independent, open-source collection of skills for Codex, with no connectors or hooks."
+  "version": "3.0.0",
+  "description": "Astra 6.3 Skills: Remastered. 150 open-source workflows for Codex, without bundled connectors or hooks."
 }

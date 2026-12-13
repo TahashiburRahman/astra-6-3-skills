@@ -1,10 +1,10 @@
-# Astra 6.3 Skills
+# Astra 6.3 Skills: Remastered
 
 ![Astra 6.3 Skills: a field guide for Codex](docs/assets/astra-63-banner.svg)
 
 **150 open-source AI agent skills and 13 themed plugin packs.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
 
-[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download v2.3](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v2.3) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
+[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download v3.0.0](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v3.0.0) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
 
 ## Pick a task
 
@@ -26,6 +26,10 @@
 **Codex:** copy the chosen skill folder into your project's `.agents/skills/` and invoke it by name (for example, `$minimum-diff-proof`). To package several skills together, use the existing `astra-skills-lab` plugin ID or [build a themed bundle](docs/INSTALL.md). The repository name changed; package IDs did not.
 
 **No setup demo:** download [image-update-flow.html](skills/system-flow-explainer/assets/image-update-flow.html) and open it in a browser. See the draft and live page change at different steps. The demo uses fictional data and no network.
+
+## Limits
+
+Built for Codex; other hosts may use an individual folder that follows the `SKILL.md` format. The repeated objective benchmark tied the generic baseline. See the [benchmark details](docs/BENCHMARK-NOTES.md) for routing and test limits. The [Godot graybox](docs/GODOT-PROOF.md) was tested headless, not with human or device play. The [HTML demo](docs/EXPLAINER-PROOF.md) was checked in an offline browser, not with a screen reader.
 
 ## Evidence and contributions
 
