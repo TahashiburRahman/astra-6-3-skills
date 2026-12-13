@@ -215,3 +215,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - skill-catalog-query — Select a relevant skill from metadata without loading the whole library
 - property-invariant-design — Design reusable functional invariants and small reproducible counterexamples
 - reference-to-recipe — Create an original, portable recipe from authorized examples
+
+### v0.38 | Cycle complete
+- data-join-cardinality — Detect row multiplication and mismatches before a data join
+- synthetic-fixture-forge — Create tiny harmless datasets that isolate one behavior
+- chart-fit-selector — Choose a chart that matches the question and avoids misleading encodings

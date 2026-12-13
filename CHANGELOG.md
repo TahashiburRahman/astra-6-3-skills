@@ -170,3 +170,8 @@
 - Added skill-catalog-query: Select a relevant skill from metadata without loading the whole library.
 - Added property-invariant-design: Design reusable functional invariants and small reproducible counterexamples.
 - Added reference-to-recipe: Create an original, portable recipe from authorized examples.
+
+## v0.38
+- Added data-join-cardinality: Detect row multiplication and mismatches before a data join.
+- Added synthetic-fixture-forge: Create tiny harmless datasets that isolate one behavior.
+- Added chart-fit-selector: Choose a chart that matches the question and avoids misleading encodings.

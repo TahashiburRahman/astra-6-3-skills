@@ -170,3 +170,8 @@
 - [skill-catalog-query](skills/skill-catalog-query/SKILL.md) — Select a relevant skill from metadata without loading the whole library
 - [property-invariant-design](skills/property-invariant-design/SKILL.md) — Design reusable functional invariants and small reproducible counterexamples
 - [reference-to-recipe](skills/reference-to-recipe/SKILL.md) — Create an original, portable recipe from authorized examples
+
+## v0.38
+- [data-join-cardinality](skills/data-join-cardinality/SKILL.md) — Detect row multiplication and mismatches before a data join
+- [synthetic-fixture-forge](skills/synthetic-fixture-forge/SKILL.md) — Create tiny harmless datasets that isolate one behavior
+- [chart-fit-selector](skills/chart-fit-selector/SKILL.md) — Choose a chart that matches the question and avoids misleading encodings

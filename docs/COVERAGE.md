@@ -86,3 +86,5 @@ This is first-pass workflow coverage, not parity with proprietary products. Thes
 - [Microsoft Resource2Skill](https://github.com/microsoft/Resource2Skill) highlights reuse of walkthroughs. Our counterpart is a simple, original authoring recipe, not a trained framework or replay engine.
 
 These were found through [GitHub's skill-library topic](https://github.com/topics/skill-library). Discovery did not filter on a model name; output targets Astra 6.3 only.
+
+Development v0.38 adds focused data-join, synthetic fixture, and chart selection workflows. The milestone reached 100 distinct on-disk skill entrypoints; packaging and runtime validation are separate.
