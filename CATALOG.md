@@ -145,3 +145,8 @@
 - [support-ticket-triage](skills/support-ticket-triage/SKILL.md) — Rank supplied tickets using scope impact and evidence
 - [support-reply-factcheck](skills/support-reply-factcheck/SKILL.md) — Check support replies for accurate claims and commitments
 - [sales-call-prep](skills/sales-call-prep/SKILL.md) — Build a discovery agenda from verified account context
+
+## v0.33
+- [campaign-evidence-brief](skills/campaign-evidence-brief/SKILL.md) — Plan a measurable campaign without unsupported promises
+- [reconciliation-exception-list](skills/reconciliation-exception-list/SKILL.md) — Compare ledger and statement records without forcing or posting matches
+- [contract-clause-matrix](skills/contract-clause-matrix/SKILL.md) — Extract contract obligations and questions for qualified review

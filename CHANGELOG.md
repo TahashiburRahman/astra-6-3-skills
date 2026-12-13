@@ -145,3 +145,8 @@
 - Added support-ticket-triage: Rank supplied tickets using scope impact and evidence.
 - Added support-reply-factcheck: Check support replies for accurate claims and commitments.
 - Added sales-call-prep: Build a discovery agenda from verified account context.
+
+## v0.33
+- Added campaign-evidence-brief: Plan a measurable campaign without unsupported promises.
+- Added reconciliation-exception-list: Compare ledger and statement records without forcing or posting matches.
+- Added contract-clause-matrix: Extract contract obligations and questions for qualified review.

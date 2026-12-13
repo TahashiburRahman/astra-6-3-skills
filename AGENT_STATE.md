@@ -190,3 +190,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - support-ticket-triage — Rank supplied tickets using scope impact and evidence
 - support-reply-factcheck — Check support replies for accurate claims and commitments
 - sales-call-prep — Build a discovery agenda from verified account context
+
+### v0.33 | Cycle complete
+- campaign-evidence-brief — Plan a measurable campaign without unsupported promises
+- reconciliation-exception-list — Compare ledger and statement records without forcing or posting matches
+- contract-clause-matrix — Extract contract obligations and questions for qualified review

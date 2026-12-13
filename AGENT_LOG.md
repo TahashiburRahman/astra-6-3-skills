@@ -38,3 +38,4 @@
 2026-12-13T09:30:31Z | v0.30 | Added visual direction and performance planning to the Godot plugin. No Godot test, demo, or runtime claim, per latest direction. | Validation deferred at owner direction.
 2026-12-13T09:41:58Z | v0.31 | Original business expansion from owner-supplied categories. Parallel Astra reviewer proposed product and operations failure cases. Authoring only. | Validation deferred at owner direction.
 2026-12-13T09:42:12Z | v0.32 | Added offline customer support and sales preparation workflows from the independent business lane; no messages sent or connectors touched. | Validation deferred at owner direction.
+2026-12-13T09:42:25Z | v0.33 | Wrote separate campaign, bookkeeping, and contract issue-spotting workflows with human decisions retained. No external calls, no regulated recommendations. | Validation deferred at owner direction.
