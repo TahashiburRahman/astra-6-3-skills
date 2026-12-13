@@ -334,3 +334,8 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [intrinsic-space-reservation](skills/intrinsic-space-reservation/SKILL.md) — Reserve correct space for lazy media and fallbacks.
 - [hydration-parity-trace](skills/hydration-parity-trace/SKILL.md) — Find the smallest cause of inconsistent initial rendering.
 - [live-announcement-design](skills/live-announcement-design/SKILL.md) — Design useful status announcements without repeated speech.
+
+### v0.64
+- [forced-color-resilience](skills/forced-color-resilience/SKILL.md) — Keep controls distinguishable when authored colors are replaced.
+- [scroll-position-continuity](skills/scroll-position-continuity/SKILL.md) — Preserve the visible item's identity and offset across mutations.
+- [layout-thrash-isolation](skills/layout-thrash-isolation/SKILL.md) — Trace layout jank to a measurable read-write sequence.

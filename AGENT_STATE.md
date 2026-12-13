@@ -343,3 +343,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - intrinsic-space-reservation — Reserve correct space for lazy media and fallbacks.
 - hydration-parity-trace — Find the smallest cause of inconsistent initial rendering.
 - live-announcement-design — Design useful status announcements without repeated speech.
+
+### v0.64 | Cycle complete
+- forced-color-resilience — Keep controls distinguishable when authored colors are replaced.
+- scroll-position-continuity — Preserve the visible item's identity and offset across mutations.
+- layout-thrash-isolation — Trace layout jank to a measurable read-write sequence.

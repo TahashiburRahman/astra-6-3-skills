@@ -298,3 +298,8 @@
 - Added intrinsic-space-reservation: Reserve correct space for lazy media and fallbacks..
 - Added hydration-parity-trace: Find the smallest cause of inconsistent initial rendering..
 - Added live-announcement-design: Design useful status announcements without repeated speech..
+
+## v0.64
+- Added forced-color-resilience: Keep controls distinguishable when authored colors are replaced..
+- Added scroll-position-continuity: Preserve the visible item's identity and offset across mutations..
+- Added layout-thrash-isolation: Trace layout jank to a measurable read-write sequence..

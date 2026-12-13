@@ -39,7 +39,10 @@
       "client-retry-budget",
       "intrinsic-space-reservation",
       "hydration-parity-trace",
-      "live-announcement-design"
+      "live-announcement-design",
+      "forced-color-resilience",
+      "scroll-position-continuity",
+      "layout-thrash-isolation"
     ]
   },
   "astra-defensive-review": {
