@@ -255,3 +255,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - spatial-layer-passport — Document spatial layer provenance and intended use.
 - coordinate-metadata-triage — Explain suspected coordinate mismatches without guessing a transform.
 - map-legend-reconciliation — Reconcile mapped symbols with legends and labels.
+
+### v0.46 | Cycle complete
+- cad-layer-crosswalk — Prepare a reversible crosswalk for CAD layers.
+- adjacency-tradeoff-sketch — Compare competing room adjacencies in quick zone diagrams.
+- arrival-journey-storyboard — Trace arrival journeys and pinpoint ambiguous decisions.

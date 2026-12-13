@@ -152,7 +152,10 @@
       "drawing-reference-audit",
       "spatial-layer-passport",
       "coordinate-metadata-triage",
-      "map-legend-reconciliation"
+      "map-legend-reconciliation",
+      "cad-layer-crosswalk",
+      "adjacency-tradeoff-sketch",
+      "arrival-journey-storyboard"
     ]
   }
 }

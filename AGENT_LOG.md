@@ -51,3 +51,4 @@
 2026-12-13T10:38:34Z | v0.43 | Add offline workflows for creative production decisions. | Validation deferred at owner direction.
 2026-12-13T10:38:34Z | v0.44 | Add offline workflows for creative production decisions. | Validation deferred at owner direction.
 2026-12-13T10:38:54Z | v0.45 | Extend conceptual site design and civil document coordination. | Validation deferred at owner direction.
+2026-12-13T10:38:55Z | v0.46 | Extend conceptual site design and civil document coordination. | Validation deferred at owner direction.

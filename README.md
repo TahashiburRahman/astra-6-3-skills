@@ -238,3 +238,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [spatial-layer-passport](skills/spatial-layer-passport/SKILL.md) — Document spatial layer provenance and intended use.
 - [coordinate-metadata-triage](skills/coordinate-metadata-triage/SKILL.md) — Explain suspected coordinate mismatches without guessing a transform.
 - [map-legend-reconciliation](skills/map-legend-reconciliation/SKILL.md) — Reconcile mapped symbols with legends and labels.
+
+### v0.46
+- [cad-layer-crosswalk](skills/cad-layer-crosswalk/SKILL.md) — Prepare a reversible crosswalk for CAD layers.
+- [adjacency-tradeoff-sketch](skills/adjacency-tradeoff-sketch/SKILL.md) — Compare competing room adjacencies in quick zone diagrams.
+- [arrival-journey-storyboard](skills/arrival-journey-storyboard/SKILL.md) — Trace arrival journeys and pinpoint ambiguous decisions.

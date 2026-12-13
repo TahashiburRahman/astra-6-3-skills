@@ -210,3 +210,8 @@
 - Added spatial-layer-passport: Document spatial layer provenance and intended use..
 - Added coordinate-metadata-triage: Explain suspected coordinate mismatches without guessing a transform..
 - Added map-legend-reconciliation: Reconcile mapped symbols with legends and labels..
+
+## v0.46
+- Added cad-layer-crosswalk: Prepare a reversible crosswalk for CAD layers..
+- Added adjacency-tradeoff-sketch: Compare competing room adjacencies in quick zone diagrams..
+- Added arrival-journey-storyboard: Trace arrival journeys and pinpoint ambiguous decisions..
