@@ -41,3 +41,7 @@ This compares workflow families, not every third-party skill. It is not a claim 
 [Anthropic's marketplace manifest](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) calls out browser testing, procedural art, theme styling and office/media workflows. Use these as family-level prompts only. Development v0.27 adds an original local browser-flow counterpart and separate CI log and container-build checks. No hosted connector needed for these workflows.
 
 Development v0.28 adds original counterparts for procedural art, notebook replay and theme proofing. Concrete offline benefits: seeded artwork with tested geometry and honest underfill; clean-kernel and dependency boundaries; constant-content theme comparisons. These are scoped design advantages, not benchmarks against upstream skills.
+
+## Game development
+
+Development v0.29 adds a Godot 4 skills-only plugin definition for 3D models, map layout, and scene structure. It separates asset proof, traversal proof, and scene-lifetime proof. Official Godot import and navigation docs inform the reference sheets. Owner requested skill and plugin development first; no Godot project, playable scene, engine test, or gameplay benchmark was run for this batch.

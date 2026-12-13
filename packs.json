@@ -86,5 +86,13 @@
       "notebook-run-audit",
       "browser-flow-proof"
     ]
+  },
+  "astra-godot-game-design": {
+    "description": "Godot 4 3D asset pipelines, playable map grayboxing, and reusable scene architecture.",
+    "skills": [
+      "godot-model-pipeline",
+      "godot-map-graybox",
+      "godot-scene-architecture"
+    ]
   }
 }

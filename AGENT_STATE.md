@@ -171,3 +171,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - procedural-visual-study — Generate reproducible SVG geometry around protected space without an API
 - notebook-run-audit — Check a notebook from clean state instead of trusting cached outputs
 - theme-proof-sheet — Compare visual themes on the same realistic test slice
+
+### v0.29 | Cycle complete
+- godot-model-pipeline — Create modular and character assets with correct scale pivots and fit
+- godot-map-graybox — Design and plan proof of traversable readable 3D levels
+- godot-scene-architecture — Compose replaceable Godot scenes with clear state ownership

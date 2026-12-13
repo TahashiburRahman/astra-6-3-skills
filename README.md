@@ -150,3 +150,8 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 - [procedural-visual-study](skills/procedural-visual-study/SKILL.md) — Generate reproducible SVG geometry around protected space without an API
 - [notebook-run-audit](skills/notebook-run-audit/SKILL.md) — Check a notebook from clean state instead of trusting cached outputs
 - [theme-proof-sheet](skills/theme-proof-sheet/SKILL.md) — Compare visual themes on the same realistic test slice
+
+### v0.29
+- [godot-model-pipeline](skills/godot-model-pipeline/SKILL.md) — Create modular and character assets with correct scale pivots and fit
+- [godot-map-graybox](skills/godot-map-graybox/SKILL.md) — Design and plan proof of traversable readable 3D levels
+- [godot-scene-architecture](skills/godot-scene-architecture/SKILL.md) — Compose replaceable Godot scenes with clear state ownership
