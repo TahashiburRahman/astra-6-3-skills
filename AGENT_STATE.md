@@ -41,3 +41,7 @@ Cycle in progress: none at scaffold.
 - claim-source-matrix — Audit decision-relevant claims without overstating what sources prove
 - ambiguity-cartographer — Resolve an unclear request with a check that changes the next action
 - handoff-checkpointer — Resume long work without repeating uncertain external actions
+
+### v0.2 | Cycle complete
+- crosstab-audit — Catch strict pooled-rate reversals on comparable strata
+- decision-expiry — State what would invalidate a recommendation and when to check
