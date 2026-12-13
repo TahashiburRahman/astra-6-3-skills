@@ -64,3 +64,7 @@
 ## v0.15
 - [protected-crop-planner](skills/protected-crop-planner/SKILL.md) — Compute exact display crops that preserve all specified subject boxes
 - [print-handoff-preflight](skills/print-handoff-preflight/SKILL.md) — Verify vendor requirements against the actual print export
+
+## v0.16
+- [caption-timing-preflight](skills/caption-timing-preflight/SKILL.md) — Find malformed SRT cues and timing or density warnings before playback
+- [illustration-continuity-board](skills/illustration-continuity-board/SKILL.md) — Keep distinguishing visual details consistent without freezing composition

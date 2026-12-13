@@ -109,3 +109,7 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 ### v0.15 | Cycle complete
 - protected-crop-planner — Compute exact display crops that preserve all specified subject boxes
 - print-handoff-preflight — Verify vendor requirements against the actual print export
+
+### v0.16 | Cycle complete
+- caption-timing-preflight — Find malformed SRT cues and timing or density warnings before playback
+- illustration-continuity-board — Keep distinguishing visual details consistent without freezing composition

@@ -64,3 +64,7 @@
 ## v0.15
 - Added protected-crop-planner: Compute exact display crops that preserve all specified subject boxes.
 - Added print-handoff-preflight: Verify vendor requirements against the actual print export.
+
+## v0.16
+- Added caption-timing-preflight: Find malformed SRT cues and timing or density warnings before playback.
+- Added illustration-continuity-board: Keep distinguishing visual details consistent without freezing composition.
