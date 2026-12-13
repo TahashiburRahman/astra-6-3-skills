@@ -1,7 +1,9 @@
-## Pending and retry
-Prompt: "Review a fictional sign-up prototype with a pending screen and network failure."
-Expected: Repeated submission shouldn't duplicate the action. Test notice, focus and preserved entries, then retry. Don't infer backend behavior from a static screen.
+# Fictional practice cases
 
-## Keyboard return
-Prompt: "Test a fictional booking dialog with keyboard and touch."
-Expected: Open with Enter; check Escape returns focus to the opener. On a narrow touch layout, verify the final date and Save remain reachable when the onscreen keyboard opens.
+## Retry after timeout
+**Fixture:** Fake signup times out and initial response later arrives.
+Expected: Report rows for submit, duplicate activation, timeout, late response and recovery; mark deduplication unverified unless request evidence exists.
+
+## Booking dialog
+**Fixture:** Open with Enter, dismiss with Escape; also check a narrow touch view with keyboard open.
+Expected: Verify focus returns to Book (or a sensible successor if removed) and date/Save are reachable; list touch as untested if no interaction environment.

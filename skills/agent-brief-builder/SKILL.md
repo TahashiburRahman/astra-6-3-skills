@@ -8,3 +8,5 @@ Translate the goal into independent lanes with non-overlapping deliverables. Sta
 Write each role using the [portable brief](references/agent-brief.md). Pin inputs, allowed actions, read/write scope, success checks, report format, and what warrants stopping. Name the actual model only if the selected host provides it and its identity can be verified. A brief is not an account, deployed service, or extra quota.
 
 Return copyable briefs without spawning, installing or connecting anything unless authorized and supported. Use built-in worker tooling when available; otherwise run roles sequentially and label them same-session passes. Never promise free host usage or route to another provider to avoid limits.
+
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `delegated-evidence-slice`.

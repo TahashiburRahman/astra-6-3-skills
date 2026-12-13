@@ -1,11 +1,9 @@
-## Page publishing
+# Fictional practice cases
 
-Prompt: Explain how a picture moves from the editor to a public page.
+## Publish an image
+**Fixture:** Public A, staged B, then preview, cancel or publish.
+Expected: Verify text and diagram agree A survives both preview and cancel; successful publication switches to B; no network dependency.
 
-Expected: Use a draft state, preview, publish transition and visible old-versus-new illustration. Label the architecture illustrative.
-
-## Physical system
-
-Prompt: Show a hand-cranked pencil sharpener to a class.
-
-Expected: Use an accessible schematic that links crank, gear, cutter and shavings; disclose simplifications and omit unsupported ratios.
+## Pencil sharpener
+**Fixture:** Crank, gear, cutter, shavings; actual gear ratio unspecified.
+Expected: Show four keyboard-addressable stages, simplified labels, text alternative and no invented ratio.

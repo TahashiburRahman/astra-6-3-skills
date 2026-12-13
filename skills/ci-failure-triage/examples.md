@@ -1,7 +1,11 @@
-## Test failure that wasn't a test run
-Prompt: "A fictional upgrade made CI red before collection finished."
-Expected: Identify the missing dependency from the earlier log line and distinguish startup failure from a failed test.
+## Case 1
 
-## Cancellation cascade
-Prompt: "Three fictional jobs went red."
-Expected: Separate the compiler failure from downstream cancellations; target the compiler job first.
+Prompt: Integration attempt 1 shows install exits 1 on lock mismatch, test skipped, missing XML.
+
+Expected: Install is first actionable, XML downstream. Verify same revision, manager version and flags; don't claim hosted parity.
+
+## Case 2
+
+Prompt: Lint exits 2 on config syntax; Windows build exits 1 on missing SDK; deploy canceled.
+
+Expected: Two independent blockers with separate next checks; deploy cancellation not a third cause.

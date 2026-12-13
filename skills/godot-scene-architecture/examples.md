@@ -1,7 +1,9 @@
-## Same controller, another map
-Prompt: "Organize a fictional Godot platformer so a second area doesn't require editing the player."
-Expected: Compose a second map scene through a consistent spawn/exit contract and keep input in the actor.
+# Fictional practice cases
 
-## Loading UI was attached to the wrong owner
-Prompt: "The fictional HUD disappears after replacing a map."
-Expected: Assign HUD ownership to session, not map, and plan replacement/removal checks without claiming a run.
+## Map exchange
+**Fixture:** Workshop and Rooftop maps each expose Spawn and Exit.
+Expected: Name the owners in a table with Session creating/freeing map instances; replacement checklist requiring no edits to Runner or HUD.
+
+## Skin exchange
+**Fixture:** Two characters share a default speed resource; one gets a temporary slow.
+Expected: Put slow on per-actor state and verify the second character and authored default remain unchanged.

@@ -8,3 +8,5 @@ Before editing, mark invariants: numbers and their units, named actors and actio
 Compare the final draft against the original claim by claim. Guard against turning "we expect," "up to," "by," or "if" into guarantees, and against broadening who or what a phrase refers to. Preserve exact words only where necessary (legal terms, labels, discrete commitments). If there is a real conflict between tone and certainty, make the text clear rather than more confident.
 
 Return the draft. Add a separate note only for consequential ambiguities or explicit tradeoffs; do not put editorial notes inside sendable text.
+
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `editorial-example-swap`.

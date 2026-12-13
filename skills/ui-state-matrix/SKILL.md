@@ -1,10 +1,14 @@
 ---
 name: ui-state-matrix
-description: Use when reviewing or implementing an interactive front-end flow where the happy-path mockup omits loading, failure, keyboard, or touch behavior.
+description: Use when covering interactive behavior a happy-path mockup omits.
 ---
 
-Choose one user outcome, then write a transition table: **start | input | visible response and focus | recovery | evidence**. Cover only states relevant to the flow: empty, validation, pending, failed, retry, confirmed, and cancellation. If repeat activation is possible, check that it doesn't duplicate work. Preserve eligible input across a recoverable failure.
+# UI State Matrix
 
-Test keyboard-only navigation and touch without hover. Check return focus for dismissible overlays, reachable controls when the keyboard is open, and reduced-motion behavior when animation is meaningful. Check status announcements where the surface supports them. Separate missing prototype interactivity from proven defects.
+1. Pick one outcome and write the relevant transitions as start | input | visible response and focus | recovery | evidence. Include applicable pending, failure, retry, cancellation, empty and confirmed states.
+2. Walk keyboard, touch without hover, meaningful reduced-motion behavior, and status announcements where supported. Check return focus and obscured controls when an overlay or keyboard opens.
+3. Verify duplicate activation and stale responses where applicable. Lead with the earliest blocking transition and its reproduction. Distinguish observed, prototype-only and untested; a visible confirmation cannot prove backend deduplication.
 
-Lead with the first blocker and a minimal reproduction. A static confirmation screen cannot prove the transition or backend deduplication. Mark unexercised states as untested.
+See [field guide](references/field-guide.md) for decision rules and a worked example.
+
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `live-announcement-design`.

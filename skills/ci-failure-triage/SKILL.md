@@ -1,10 +1,8 @@
 ---
 name: ci-failure-triage
-description: Use when supplied CI logs show a failed build or test and the goal is to find the first actionable cause without a hosted API.
+description: Use when tracing supplied CI logs to a first actionable failure without operating hosted CI.
 ---
 
-Find the failing job, step, command, and exit code. Trace backward to the first actionable error within its job; separate downstream cancellations and retries. Quote only sanitized error lines and don't read unrelated logs or secrets.
+Identify run/attempt, job, step, command, and exit code. Trace within the attempt to the first actionable error; distinguish skipped work and cleanup. Report sanitized locator, evidence, impact and minimal next check. Separate environment and code hypotheses. Do not change workflows, rerun hosted jobs, or deploy without authority.
 
-Classify impact as code, dependency, environment, or infrastructure; label unconfirmed causes as hypotheses. Propose the smallest authorized local check and its expected result. A green local run doesn't prove hosted parity.
-
-Return the cause if supported, a short evidence locator, and the next check or fix. Don't rerun remote jobs, change workflows, or deploy without authority.
+See [field guide](references/field-guide.md) for decision rules and failure modes.

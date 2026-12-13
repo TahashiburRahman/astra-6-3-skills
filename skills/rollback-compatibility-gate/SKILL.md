@@ -1,10 +1,8 @@
 ---
 name: rollback-compatibility-gate
-description: Use when a previous software build may not understand current persistent state.
+description: Use when deciding whether a previous build can safely operate on state already written by a newer build.
 ---
 
-# Rollback Compatibility Gate
+Pin rollback target and inventory new fields, flags, events, and representations that may already be persisted. Exercise older read and write paths on representative disposable state; check preservation after read/write round-trip and newer readers afterward. Declare blockers, gated recovery options and unknowns. Never run live rollback without authority.
 
-1. Inventory fields, events and flags introduced since the rollback target.
-2. Compare previous readers and writers against representative new records and document destructive normalization risks.
-3. Define rollback blockers and when forward recovery is safer.
+See [field guide](references/field-guide.md) for decision rules and failure modes.

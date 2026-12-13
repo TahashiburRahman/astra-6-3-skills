@@ -1,7 +1,9 @@
-## Looks fine full-width, fails in a slot
-Prompt: "Audit a fictional pricing card reused in a sidebar on a wide dashboard."
-Expected: Test the sidebar container, not just the viewport. Cite the container width where the button clips and capture the fix at that same width.
+# Fictional practice cases
 
-## Between breakpoints
-Prompt: "Here are fictional product names, including one long translated title. Audit the checkout summary layout."
-Expected: Test widths on both sides of the layout switch with the long title, verify reading order and access to the next action, and distinguish layout emulation from native testing.
+## Wide dashboard, narrow sidebar
+**Fixture:** Same 1440 px viewport, card slots 280 and 640 px, expanded plan details.
+Expected: A comparison by slot width, with original and replay screenshots for 280 px if Compare clips.
+
+## Checkout transition
+**Fixture:** Switch at 768 px; product title is 75 characters. Inspect 767 and 768 px at 100% plus supported enlargement.
+Expected: Report whether the title wraps and Continue stays reachable; record actual zoom setting and avoid implying a physical-device test.

@@ -1,10 +1,12 @@
 ---
 name: godot-scene-architecture
-description: Use when starting or restructuring a Godot game and the project needs replaceable scenes, clear state ownership, and a small reusable content layout.
+description: Use when organizing Godot scenes around replaceable content and clear ownership.
 ---
 
-Begin with one end-to-end scene that can be instanced and removed. Separate session state, player/controller, world, authored resources, and UI by lifetime. Map which node creates each one, owns the data, and frees it. Avoid autoloading disposable state.
+# Godot Scene Architecture
 
-Use reusable PackedScenes for content. Pass required references from the composing scene and use signals for events; avoid hardcoded paths into a sibling's internals. Put tunable plain data in Resources and account for shared resource instances before runtime mutation. Keep imported source under wrappers instead of directly editing regenerated content.
+1. Start with one end-to-end scene. Map each session, actor, map, resource and UI object's creator, data owner and teardown boundary.
+2. Put composition at the common owner. Pass dependencies directly or use signals for events; avoid hardcoded paths into siblings. Keep imported sources behind wrappers and isolate mutable resource state as needed.
+3. Produce a tree plus ownership table, one map replacement and one visual replacement check. Include teardown of live events and decide which state resets or survives. Read [starter shape](references/structure.md) before designing new abstractions.
 
-Plan two replacement checks: swap map and swap a visual scene without controller/HUD changes. Prefer a small scene tree over a generic framework; extend only when a second concrete use case exposes a need. See [starter shape](references/structure.md).
+See [field guide](references/field-guide.md) for decision rules and a worked example.

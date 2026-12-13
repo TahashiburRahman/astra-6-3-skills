@@ -1,7 +1,9 @@
-## Busy corner
-Prompt: "Plan a check for stutter in a fictional Godot plaza with many visible characters."
-Expected: Pin camera motion and counts, distinguish CPU, GPU, physics, and asset first-use, and propose one controlled comparison. Don't claim device FPS from a headless test.
+# Fictional practice cases
 
-## Shadow-heavy reset
-Prompt: "Choose a cheaper lighting approach for a fictional mobile arena."
-Expected: Name one lighting substitution and exact workload to replay later; mention the expected readability tradeoff and keep claims conditional.
+## Busy corner
+**Fixture:** 30 identical entities, repeatable 180° turn; renderer, resolution and target device are specified.
+Expected: Warm-route baseline and one shadow-only comparison plan with tail metric and recognizability guard.
+
+## First-use hitch
+**Fixture:** Same fictional market route stutters only the first time a gate effect appears.
+Expected: Separate cold and warm measurements; report effect timing as a lead, not a proven GPU cause.

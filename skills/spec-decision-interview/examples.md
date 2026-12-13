@@ -1,11 +1,9 @@
-## Reservations
+# Fictional practice cases
 
-Prompt: Add reservations to fictional Lark Library.
+## Lark Library reservation
+**Fixture:** Spec leaves expired holds unspecified; staff need book availability by opening.
+Expected: Ask automatic expiration vs staff release; once chosen, report a stale hold acceptance case with exact boundary and visible status.
 
-Expected: Resolve automatic expiration versus staff action and write an acceptance case for a stale reservation.
-
-## Offline editor
-
-Prompt: Specify offline editing for Moss Notes.
-
-Expected: Resolve conflicting edits explicitly, then document expected behavior when both users reconnect.
+## Moss Notes conflict
+**Fixture:** Two edits to the same paragraph sync after offline work.
+Expected: Ask one tradeoff question, retain chosen rationale and an A/B reconnection case. Until answered, mark merge policy open while continuing nonconflict requirements.

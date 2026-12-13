@@ -1,11 +1,11 @@
-## Quantity rule
+## Case 1
 
-Prompt: Allow zero quantity in drafts but not submitted orders.
+Prompt: Dashboard should show Unassigned for null owner; CSV must stay blank.
 
-Expected: Change only draft behavior and keep the submit guard.
+Expected: Dashboard null renders Unassigned, CSV null is empty, and Alex remains Alex in both.
 
-## Zoom fix
+## Case 2
 
-Prompt: Fix clipped labels at 200 percent zoom.
+Prompt: Storefront product image needs one-tap navigation while its sibling save control stays in place.
 
-Expected: Show labels wrap at high zoom while the standard layout and action order still work.
+Expected: Touch image follows existing URL once; save toggles once without navigation. DOM check finds no nested interactive controls; label touch execution separately.

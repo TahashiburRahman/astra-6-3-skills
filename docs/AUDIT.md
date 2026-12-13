@@ -2,6 +2,8 @@
 
 Frozen input: 207 skills on the pre-consolidation inventory. The audit classifies all 207: 66 KEEP, 84 DEEPEN, 53 MERGE, 4 CUT. The accepted plan retains 150. DEEPEN means useful but a candidate for greater specificity; the 30 priority improvements are tracked separately.
 
+Phase 3 implemented all redirects and retained variants, and added 30 checked priority field guides. Other DEEPEN rows are candidates for future work, not claims of completed rewrites.
+
 The [measurement CSV](AUDIT-MEASUREMENTS.csv) records bytes, numbered steps, support files, and example and lexical-overlap signals. The median was 664 bytes and 85 files were under 500 bytes; both external review measurements reproduced. Cache Invalidation Map was 349 bytes with three instructions and no supplemental files. Length alone is not quality. Shared-keyword Jaccard overlap and word-based checkability signals locate likely issues; decisions were made from workflow inputs, outputs and supporting examples. Do not interpret these heuristics as model performance.
 
 Equivalent workflows are merged when a scoped branch retains different evidence needs; read-only control review is not combined with probing or reproduction. For each MERGE, the target must carry a dedicated variant reference. A CUT has no automatic replacement.

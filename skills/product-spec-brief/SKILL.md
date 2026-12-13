@@ -1,8 +1,12 @@
 ---
 name: product-spec-brief
-description: Use when a product request needs a testable scope and acceptance criteria before development.
+description: Use when turning a product request into bounded testable scope.
 ---
 
-Identify the user, obstacle, evidence, and desired outcome. Separate observed needs from the requested implementation. Define the smallest useful flow and its empty, error, and recovery states. Name what is out of scope.
+# Product Spec Brief
 
-Write observable acceptance checks and one success measure. Identify dependencies, unresolved decisions, and who can resolve them. Do not treat a mockup or a reported pain point as proof the proposed interface will work.
+1. Record user, obstacle, evidence strength, proposed solution and desired outcome separately.
+2. Specify the smallest end-to-end behavior plus relevant empty, error and recovery states. Explicitly list exclusions, dependencies, open decisions and owners.
+3. Write acceptance checks with concrete fixtures and observable results. Give one success measure with numerator, denominator or timing window as applicable; distinguish product outcome from release acceptance. A mockup or complaint is not effectiveness evidence.
+
+See [field guide](references/field-guide.md) for decision rules and a worked example.

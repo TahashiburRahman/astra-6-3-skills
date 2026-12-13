@@ -1,7 +1,11 @@
-## Invisible character in a parser
-Prompt: "The fictional inventory parser drops the third line on Windows. Add a regression."
-Expected: Reduce the input to the lines needed and retain CRLF if it explains the behavior. Assert the actual parsed records and verify the new test fails for the expected reason before the fix.
+## Case 1
 
-## Flake is not a pass
-Prompt: "One in ten runs publishes a summary with the last item missing."
-Expected: Keep a small deterministic input and record reproduction frequency. Test the dependency ordering, not a longer sleep. Label the evidence if the failure remains intermittent.
+Prompt: April report drops a sale of 7 near midnight on Apr 30. Contract includes final day.
+
+Expected: Fixture includes next-day sale of 11; April changes 0 to 7, May includes 11 and setup proves both input rows loaded.
+
+## Case 2
+
+Prompt: UI shows numeric labels 10 before 2; service comparator already sorts numerically.
+
+Expected: Two-item fixture goes through rendering; observed order [10,2], expected [2,10]. Keep labels and count unchanged.

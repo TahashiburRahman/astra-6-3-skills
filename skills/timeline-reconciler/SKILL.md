@@ -8,3 +8,5 @@ Make a table: **Event | Event time/range | Observed or reported at | Source loca
 Order events only when their feasible windows do not overlap, or a reliable dependency independently proves precedence. List overlapping alternatives as unresolved. Report source disagreement rather than averaging times. Use the smallest time precision the sources jointly support.
 
 Lead with the order the evidence supports and the ambiguity that changes the outcome. If one missing offset or primary record could resolve it, name it.
+
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `chronology-with-unknowns`, `snapshot-delta-brief`.

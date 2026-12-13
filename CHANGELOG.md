@@ -1,9 +1,57 @@
 # Changelog
 
 ## Unreleased
+- Consolidated 53 narrow workflows into retained skills and retired four. See the [audit and full reasons](docs/AUDIT.md) and [replacement map](docs/SKILL-REDIRECTS.md).
 - Clarified source fidelity and verifiable outcomes in Audio Depth Storyboard and Silent Coverage Map.
 - Normalized the Data Join Cardinality trigger and documented its validation.
 - Added whole-library validation, explicit pack coverage, and a CI check workflow.
+
+
+<details>
+<summary>Retired and merged names</summary>
+
+- Into `agent-brief-builder`: `delegated-evidence-slice`.
+- Into `api-contract-diff`: `adapter-contract-fixtures`, `api-error-envelope`, `compatibility-version-ladder`, `serialization-compatibility-probe`.
+- Into `cache-freshness-contract`: `cache-invalidation-map`.
+- Into `claim-source-matrix`: `evidence-caption-writer`, `support-reply-factcheck`.
+- Into `configuration-drift-audit`: `configuration-example-sync`, `configuration-precedence-map`.
+- Into `coordinate-metadata-triage`: `spatial-layer-passport`.
+- Into `creator-angle-workbench`: `creator-repurpose-kit`.
+- Into `data-shape-preflight`: `encoding-loss-diagnosis`, `file-format-signature-routing`.
+- Into `decision-expiry`: `assumption-auction`.
+- Into `dependency-removal-plan`: `feature-flag-retirement`.
+- Into `domain-identity-boundaries`: `immutable-value-normalizer`.
+- Into `draft-fact-lock`: `editorial-example-swap`.
+- Into `drawing-reference-audit`: `map-legend-reconciliation`.
+- Into `godot-model-pipeline`: `godot-modular-room-kit`.
+- Into `idempotent-write-contract`: `transaction-retry-contract`.
+- Into `local-crm-opportunity-brief`: `sales-call-prep`.
+- Into `media-delivery-matrix`: `local-media-probe`.
+- Into `migration-rehearsal`: `migration-lock-budget`.
+- Into `output-contract-check`: `cli-stream-contract`, `reproducible-demo-brief`, `structured-export-contract`.
+- Into `process-runbook-capture`: `reference-to-recipe`.
+- Into `property-invariant-design`: `aggregate-invariant-tests`, `test-matrix-pruner`.
+- Into `release-impact-map`: `deploy-population-segmentation`.
+- Into `request-deadline-budget`: `client-retry-budget`.
+- Into `responsive-image-source-selection`: `intrinsic-space-reservation`.
+- Into `retrieval-practice-kit`: `contrastive-tutor`.
+- Into `roadmap-dependency-map`: `handoff-dependency-cards`.
+- Into `secure-defaults-review`: `logging-redaction-design`, `permission-state-ui-contract`.
+- Into `service-dependency-degradation`: `runtime-capability-negotiation`.
+- Into `shot-list-from-script`: `match-cut-field-plan`.
+- Into `skill-improvement-loop`: `benchmark-truth-label`, `error-to-workflow-check`.
+- Into `state-transition-table`: `archive-soft-delete-lifecycle`, `interactive-upgrade-state`.
+- Into `terrain-section-first`: `arrival-journey-storyboard`, `field-observation-brief`.
+- Into `theme-proof-sheet`: `type-only-hierarchy-test`.
+- Into `timeline-reconciler`: `chronology-with-unknowns`, `snapshot-delta-brief`.
+- Into `timezone-boundary-tracer`: `clock-seam-tests`.
+- Into `tiny-experiment-designer`: `campaign-evidence-brief`.
+- Into `ui-state-matrix`: `live-announcement-design`.
+- Into `units-and-bases-check`: `measurement-resolution-check`.
+- Into `visual-direction-brief`: `campaign-artboard-kit`.
+- Cut with no redirect: `disk-growth-forecaster`, `idea-collision-lab`, `module-boundary-carve`, `skill-chain-dispatch`.
+
+</details>
 
 ## v2.3
 - Added seven workflows and a downloadable offline HTML explainer.

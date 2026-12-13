@@ -1,7 +1,11 @@
-## Narrow scope
-Prompt: "Fact-check: Pine Library doubled attendance." The trial table reports 15 to 30 visits for Saturday workshops only.
-Expected: Partly supported. "Saturday workshop attendance rose from 15 to 30 during the trial." Cite the row, not the entire report.
+## Case 1
 
-## Count independence
-Prompt: "Two bulletins confirm the Tideglass exhibit drew 300 visitors." Both cite the organizer's provisional estimate.
-Expected: One evidence trail. Attribute the estimate to the organizer; do not use "confirm."
+Prompt: Draft says all stores cut refunds by 25%; pilot table 2 shows 40 to 30 in six stores in Q2.
+
+Expected: Mark partly supported, cite table 2, limit wording to observed pilot change; no causal attribution.
+
+## Case 2
+
+Prompt: Case study quotes 95% of responses within two days excluding weekends; log shows 88% within 48 calendar hours.
+
+Expected: Different clock definitions, not a proved numerical contradiction. Mark the claim unresolved until same denominator and time rule are checked.

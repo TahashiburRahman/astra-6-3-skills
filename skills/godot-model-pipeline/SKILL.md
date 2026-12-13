@@ -7,3 +7,5 @@ description: Use when creating or importing 3D models for Godot 4, especially ch
 2. Build the silhouette at actual gameplay size; spend detail where players can see it. Keep simple collision and stable gameplay transforms separate from visual meshes, offsets, and rigs.
 3. Export glTF/GLB from an offline tool; keep editable sources. Wrap the imported scene under a stable local gameplay or prop root so reimport does not overwrite behavior. If the model faces the wrong way, correct the visual child, not movement or collision.
 4. Deliver the asset spec and name the camera/reimport/collision proofs to run when approved. Do not call a model verified from a thumbnail. Use [import and model checklist](references/import.md) for concrete setup checks.
+
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `godot-modular-room-kit`.

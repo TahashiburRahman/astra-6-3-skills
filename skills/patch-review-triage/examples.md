@@ -1,7 +1,11 @@
-## Changed report contract
-Prompt: "Review a fictional patch that changes totals from decimal strings to numbers."
-Expected: Check documented callers for the type contract and precision loss. Prioritize an observed compatibility break over naming suggestions.
+## Case 1
 
-## Duplicate notifications under ordinary retry
-Prompt: "Review a fictional reminder handler that writes sent status after dispatch."
-Expected: Identify a plausible repeat path, cite the ordering, and ask for an assertion around the ordinary worker retry. Mark it inferred unless exercised.
+Prompt: Review a partial-update patch that defaults omitted nickname to empty; omission must preserve it.
+
+Expected: Merge-relevant finding at assignment; name-only update erases Bee. Test name-only and explicit clear separately.
+
+## Case 2
+
+Prompt: Changed behavior depends on enablePreview, but supplied environment configs omit it.
+
+Expected: Explain conditional impact and locate missing rollout evidence; do not claim confirmed current behavior.

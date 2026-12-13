@@ -1,10 +1,12 @@
 ---
 name: godot-map-graybox
-description: Use when designing or revising a playable Godot 3D map where route clarity, movement, collisions, camera clearance, and landmarks matter more than decoration.
+description: Use when blocking out a playable Godot 3D route before decoration.
 ---
 
-Write the loop in one sentence, then sketch spawn, goal, two decision points, and a recognizable landmark. Work to measured player radius, eye height, step/slope limits and estimated time between beats. Graybox one route with primitive meshes before detailing parallel routes.
+# Godot Map Graybox
 
-Keep walkability, collision, and navigation separate. Check planned NavMesh margin for the actor; a navigation path alone doesn't prove the controlled body fits. Check sight lines and recognition from actual camera heights, including corner views and transitions. Give up decoration that hides the next required action.
+1. Write the loop and sketch spawn, goal, two decisions and one recognizable landmark. Record units, actor clearance, movement limits and camera heights. Block one complete route before parallel paths.
+2. Check body traversal, collision, navigation, and camera sight lines as separate claims. Inspect approaches and turns, not only centered passages. If a required cue is obscured, fix geometry before adding decoration.
+3. Return dimensions and a traversal matrix covering spawn, doorway, seam, ramp, dead end, return and camera transitions. Use the [graybox checklist](references/map.md). Label measurements, assumptions and unexecuted checks distinctly.
 
-Hand off a traversal matrix with spawn, doorway, seam, ramp, dead end, return path and camera clipping cases. Use [graybox checklist](references/map.md). Report route, navigation, and visibility separately; if no gameplay run occurred, say so.
+See [field guide](references/field-guide.md) for decision rules and a worked example.

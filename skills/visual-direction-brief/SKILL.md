@@ -8,3 +8,5 @@ Fix the audience, intended action, output size, required content, and nonnegotia
 Design the reading order before the palette. Name the focal point, grid/margins, type hierarchy, colors, and one deliberate exclusion. Give one reason each choice serves the message or medium; avoid adjectives that don't translate into build decisions.
 
 Deliver a proof or a clear production brief. Verify dimensions, safe margins, legibility at the smallest intended view, and requirements specific to the medium (e.g. trim, folds, or mobile crops). Say which checks actually ran and propose one correction for each material failure.
+
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `campaign-artboard-kit`.

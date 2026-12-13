@@ -1,6 +1,6 @@
 # Coverage map: Astra 6.3 Skills v2.3
 
-Current release: 207 distinct skills and 13 themed definitions, plus the all-in-one bundle. v2.3 adds seven workflows for interactive explanation, design evidence, coding and specification, skill chaining, and defensive finding review. See [the comparison](SKILL-COMPARISON.md) for earlier overlaps and concrete differences. The development sections below record earlier coverage snapshots.
+Current main-branch inventory: 150 distinct skills and 13 themed definitions, plus the all-in-one bundle. v2.3 adds seven workflows for interactive explanation, design evidence, coding and specification, skill chaining, and defensive finding review. See [the comparison](SKILL-COMPARISON.md) for earlier overlaps and concrete differences. The development sections below record earlier coverage snapshots.
 
 This compares workflow families, not every third-party skill. It is not a claim of being the largest catalog or having complete coverage. Skills here are original implementations. No other projects' code or instructions were imported.
 
@@ -97,4 +97,4 @@ Development v0.39 adds product sequencing, vendor evidence comparison, and activ
 `astra-built-environment`: editable concept CAD, site massing from terrain sections, and drawing callout/revision coordination. No permit, compliance, construction, or engineering signoff claims. Pack definition authored; installation and runtime tests deferred.
 
 ### Pack membership
-All 207 skill folders are included in at least one of the 13 themed packs. The pack suite checks the whole inventory for orphaned skills and dangling references.
+All 150 skill folders are included in at least one of the 13 themed packs. The pack suite checks the whole inventory for orphaned skills and dangling references.

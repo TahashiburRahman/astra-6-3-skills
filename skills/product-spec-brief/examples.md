@@ -1,7 +1,9 @@
-## Proposed solution
-Prompt: “Add a dashboard for fictional dispatchers.”
-Expected: Define how dispatchers identify overdue orders; compare a filtered list and charts against that outcome.
+# Fictional practice cases
 
-## Failure before launch
-Prompt: “Write a spec for a fictional bulk form.”
-Expected: Specify what users see on partial success, what is retained, and what never gets duplicated.
+## Dispatch queue
+**Fixture:** Request is a dashboard; field note says delayed triage is the problem.
+Expected: Name the three-order criterion, an outcome metric, and charts excluded unless evidence changes.
+
+## Bulk registration
+**Fixture:** Rows A/C succeed; B fails validation; user retries after editing B.
+Expected: Only B is resubmitted, all statuses visible afterward, and A/C each appear exactly once.

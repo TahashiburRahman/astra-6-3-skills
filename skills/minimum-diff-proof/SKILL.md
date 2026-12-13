@@ -1,10 +1,8 @@
 ---
 name: minimum-diff-proof
-description: Use when implementing a behavior change while preserving neighboring behavior and avoiding unrelated cleanup.
+description: Use when implementing one behavior change while proving neighbors unchanged.
 ---
 
-# Minimum Diff Proof
+Name the target and protected neighbor. Change the first seam that can distinguish their inputs without bypassing validation. Explain each changed file. Show a before/after target result and stable neighbor at the existing entry point; label unverified cases.
 
-1. State one expected behavior change and a neighboring behavior that must not change; locate the existing seam. Prefer reuse, but do not remove validation or guardrails for a smaller diff.
-2. Implement the narrowest complete change. Record why each changed file is needed; leave unrelated rewriting, new abstractions and cleanup out.
-3. Check the requested behavior and the neighbor at the right entry point if permitted. Show evidence or say what remains unverified. Judge by correctness and blast radius, not line count.
+See [field guide](references/field-guide.md) for decision rules and failure modes.

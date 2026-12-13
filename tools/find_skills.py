@@ -66,7 +66,18 @@ def main():
             if not any(row["category"]==a.category for row in items.values()):
                 raise ValueError(f"unknown category: {a.category}")
             items={name:row for name,row in items.items() if row["category"]==a.category}
-        results=search(items,a.query,a.limit)
+        aliases_path=ROOT/"skill-redirects.json"
+        redirects=json.loads(aliases_path.read_text(encoding="utf-8")) if aliases_path.is_file() else {}
+        old_name=a.query.casefold().strip()
+        if old_name in redirects:
+            target=redirects[old_name]
+            if target is None:
+                print(json.dumps([{"retired":old_name,"replacement":None}]))
+                return 1
+            results=search(items,target,1)
+            results=[dict(row,redirected_from=old_name) for row in results]
+        else:
+            results=search(items,a.query,a.limit)
     except (OSError,ValueError) as err:
         p.exit(2,f"Error: {err}\n")
     print(json.dumps(results,ensure_ascii=False,indent=2))

@@ -1,7 +1,11 @@
-## Identifiers are not counts
-Prompt: "Check this fictional TSV before import." A column has 00112 and a quoted field contains an embedded newline.
-Expected: Use the tab dialect, count logical records, and flag the leading-zero identifier without converting it.
+## Case 1
 
-## Conflicting headers
-Prompt: "Join these survey records." CSV headings contain both "Region" and " region ".
-Expected: Flag the normalized collision by position. Confirm the intended join field rather than picking one silently.
+Prompt: Tab export contains 00112 and a quoted field with an embedded newline.
+
+Expected: Use tab and count logical rows including header for diagnostics. Preserve 00112 as text and don't share raw cell values.
+
+## Case 2
+
+Prompt: CSV headings are Region and ' region '; user's planned join uses region.
+
+Expected: Report normalized collision by position and block import until the join field is confirmed.

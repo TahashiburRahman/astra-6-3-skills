@@ -1,7 +1,9 @@
-## Path exists but player snags
-Prompt: "Graybox a fictional glass atrium with a narrow entrance."
-Expected: Size openings from collider clearance. Plan to exercise both actual player movement and navigation, not use one as proof of the other.
+# Fictional practice cases
 
-## Alternate camera hides the exit
-Prompt: "Design a fictional tower level viewed from overhead and shoulder cameras."
-Expected: Label distinct sight lines at junctions and plan corner/transition cases. Change balcony placement if the exit is hard to recognize.
+## Glass atrium
+**Fixture:** 0.8 m body, 0.9 m entrance, 90° turn immediately beyond.
+Expected: Document 0.05 m centered margin per side and plan diagonal traversal plus a separate navigation check.
+
+## Signal tower
+**Fixture:** Overhead camera sees exit marker; balcony eclipses it at eye height.
+Expected: Report a junction view checklist for both cameras, and a proposed geometry or landmark move with return-route replay.

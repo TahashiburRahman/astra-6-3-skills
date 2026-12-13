@@ -1,7 +1,11 @@
-## Duplicates before uniqueness
-Prompt: "Rehearse a fictional order schema adding a unique reference field."
-Expected: Include duplicate and missing values in synthetic data, demonstrate the upgrade refuses unresolved duplicates, and verify the pre-upgrade snapshot still loads.
+## Case 1
 
-## Repeat needs a policy
-Prompt: "The fictional migration copied rows once. Is retry safe?"
-Expected: Rehearse the normal entrypoint on a disposable duplicate and compare records; if repeat is intentionally refused, assert the refusal and preserved state.
+Prompt: Synthetic six-order copy backfills in two chunks; interruption occurs after first commits but before checkpoint.
+
+Expected: Rerun yields six unique destination keys, no invalid references; repeat is stable or refuses without modification. Record interrupted-run evidence.
+
+## Case 2
+
+Prompt: Restore tool reports success but no previous-build read has run.
+
+Expected: Restore unverified for rollback; check old reader plus nested IDs/refs on separate restored target.

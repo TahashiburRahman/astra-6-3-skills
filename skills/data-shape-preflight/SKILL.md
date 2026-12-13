@@ -1,10 +1,10 @@
 ---
 name: data-shape-preflight
-description: Use when receiving a CSV or TSV before an import, join, or analysis, especially if column names, row widths, or identifier preservation are uncertain.
+description: Use when checking a CSV or TSV shape before import, join, or analysis.
 ---
 
-Run `python scripts/preflight.py INPUT.csv` from this skill directory. Pass `--delimiter tab` for TSV or `--delimiter semicolon` for semicolon files instead of guessing. See [examples](examples.md). The script reads the file as UTF-8 with optional BOM and reports counts and the first 10 affected record numbers without printing header or cell values.
+From this folder run `python scripts/preflight.py INPUT.csv`; pass `--delimiter tab` or `--delimiter semicolon` when intended. Tool reads UTF-8 with optional BOM and reports counts and up to 10 affected logical record numbers without printing cells or headings. Treat parse errors, width mismatches, and header collisions as blockers. Preserve leading zeros and empties pending schema agreement. No auto-repair or onward transfer.
 
-Treat a header collision, row-width mismatch, or CSV parse failure as a blocker to a lossless import. Treat leading-zero integer-like fields as a signal to preserve the original text until the schema is agreed. Empty cells are not zero. Record numbers are logical CSV records including the header, not physical line numbers.
+See [field guide](references/field-guide.md) for decision rules and failure modes.
 
-Present the chosen delimiter, list the smallest needed fixes, and ask only about ambiguous fields that affect the result. Never auto-repair or send data elsewhere.
+For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `encoding-loss-diagnosis`, `file-format-signature-routing`.

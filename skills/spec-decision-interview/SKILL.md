@@ -1,10 +1,12 @@
 ---
 name: spec-decision-interview
-description: Use when resolving product decisions that materially change what a software spec will build or accept.
+description: Use when resolving open product choices that change software behavior or acceptance.
 ---
 
 # Spec Decision Interview
 
-1. Separate established facts, stated requirements and open forks. Read the supplied spec before asking and rank forks by impact on user outcomes, persistence or behavior.
-2. Ask one consequential question at a time when the answer cannot be inferred. Give short options, your recommendation and why it matters. Apply sensible reversible defaults only when the user permits assumptions or further discussion would not help the next step.
-3. Record chosen outcome, rationale and one acceptance example. Distinguish explicit decisions from proposed defaults. Stop once unresolved details no longer block the next agreed stage.
+1. Read the supplied spec; separate accepted facts, stated requirements, inferred defaults and open forks. Rank forks by impact and reversibility.
+2. Ask one consequential unresolved question at a time. Explain what changes between concrete options and give a recommendation. Use a reversible default only when appropriate; label it proposed until confirmed.
+3. Record the decision, owner or source, rationale and an acceptance example. Stop when remaining questions do not block the next agreed stage; leave a visible list of deferred choices.
+
+See [field guide](references/field-guide.md) for decision rules and a worked example.

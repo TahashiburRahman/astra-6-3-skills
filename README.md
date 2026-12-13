@@ -2,7 +2,7 @@
 
 ![Astra 6.3 Skills: a field guide for Codex](docs/assets/astra-63-banner.svg)
 
-**207 open-source AI agent skills and 13 themed plugin packs.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
+**150 open-source AI agent skills and 13 themed plugin packs.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
 
 [Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download v2.3](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v2.3) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
 

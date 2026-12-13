@@ -1,11 +1,9 @@
-## Mobile CTA
+# Fictional practice cases
 
-Prompt: The fictional Mica Studio hero looks fine on desktop, but the primary action may be clipped on mobile.
+## Mica Studio mobile CTA
+**Fixture:** 360×640 and 1280×800, 100% zoom, new visitor. “Book a visit” is cut at the bottom only on narrow view.
+Expected: Two matrix rows, with title visible in both and action clipped only at 360×640; replay at 360×640 after adjusting vertical spacing.
 
-Expected: Capture both sizes and identify the failed mobile cue, not a global failure.
-
-## Notice overlay
-
-Prompt: A ferry page shows an advisory before the ticket link.
-
-Expected: Show whether the advisory hides the date or action; preserve important advisory text.
+## Ferry advisory
+**Fixture:** At 390×700, the advisory must stay. The sailing date is visible, but the ticket control's hit target is covered.
+Expected: Report “date visible; action covered” and specify a same-condition tap check; do not remove the advisory.
