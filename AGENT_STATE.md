@@ -270,3 +270,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - migration-lock-budget — Separate lock-sensitive schema work from long backfills.
 - timezone-boundary-tracer — Trace calendar intent and timestamps through a scheduling path.
 - queue-replay-planner — Plan job replay without duplicating completed side effects.
+
+### v0.49 | Cycle complete
+- disk-growth-forecaster — Estimate peak overlapping local storage rather than final size alone.
+- configuration-precedence-map — Trace configuration resolution through overrides and defaults.
+- schema-drift-translator — Map schema changes with explicit reversible conversions.

@@ -10,7 +10,10 @@
       "plugin-bundle-preflight",
       "migration-lock-budget",
       "timezone-boundary-tracer",
-      "queue-replay-planner"
+      "queue-replay-planner",
+      "disk-growth-forecaster",
+      "configuration-precedence-map",
+      "schema-drift-translator"
     ]
   },
   "astra-defensive-review": {

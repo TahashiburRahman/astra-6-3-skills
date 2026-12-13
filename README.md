@@ -253,3 +253,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [migration-lock-budget](skills/migration-lock-budget/SKILL.md) — Separate lock-sensitive schema work from long backfills.
 - [timezone-boundary-tracer](skills/timezone-boundary-tracer/SKILL.md) — Trace calendar intent and timestamps through a scheduling path.
 - [queue-replay-planner](skills/queue-replay-planner/SKILL.md) — Plan job replay without duplicating completed side effects.
+
+### v0.49
+- [disk-growth-forecaster](skills/disk-growth-forecaster/SKILL.md) — Estimate peak overlapping local storage rather than final size alone.
+- [configuration-precedence-map](skills/configuration-precedence-map/SKILL.md) — Trace configuration resolution through overrides and defaults.
+- [schema-drift-translator](skills/schema-drift-translator/SKILL.md) — Map schema changes with explicit reversible conversions.
