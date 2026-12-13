@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+  <title id="title">Astra 6.3 Skills</title>
+  <desc id="desc">A field guide for coding agents, with 207 open skills and 13 themed packs.</desc>
+  <defs>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0v27" fill="none" stroke="#244039" opacity=".48"/></pattern>
+  </defs>
+  <rect width="1120" height="340" rx="28" fill="#101b1b"/>
+  <rect x="9" y="9" width="1102" height="322" rx="21" fill="none" stroke="#344f47"/>
+  <path d="M732 10h360q18 0 18 18v284q0 18-18 18H732z" fill="url(#grid)"/>
+  <path d="M760 170h275M897 45v249" stroke="#456353" stroke-dasharray="4 8"/>
+  <circle cx="897" cy="170" r="98" fill="#162e28" stroke="#527565"/>
+  <ellipse cx="897" cy="170" rx="131" ry="46" transform="rotate(-31 897 170)" fill="none" stroke="#70dba6" stroke-width="2"/>
+  <path d="m897 103 13 51 51 16-51 14-13 53-16-53-48-14 48-16z" fill="#adf6bb"/>
+  <circle cx="999" cy="104" r="8" fill="#ffd58b"/>
+  <circle cx="815" cy="241" r="5" fill="#adf6bb"/>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <text x="61" y="75" fill="#aceebc" font-size="20" font-weight="700" letter-spacing="5">COMMUNITY FIELD GUIDE / CODEX</text>
+    <text x="54" y="171" fill="#f0f8ee" font-size="76" font-weight="750" letter-spacing="-3">Astra 6.3 Skills</text>
+    <text x="61" y="215" fill="#b9cdc1" font-size="24">Practical workflows, not another prompt dump.</text>
+    <path d="M61 247h595" stroke="#456353"/>
+    <text x="61" y="285" fill="#e1f3d9" font-size="20" font-weight="600">207 skills</text>
+    <text x="233" y="285" fill="#e1f3d9" font-size="20" font-weight="600">13 themed packs</text>
+    <text x="449" y="285" fill="#e1f3d9" font-size="20" font-weight="600">MIT open source</text>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-# Coverage map: Astra Skills Lab v2.3
+# Coverage map: Astra 6.3 Skills v2.3
 
 Current release: 207 distinct skills and 13 themed definitions, plus the all-in-one bundle. v2.3 adds seven workflows for interactive explanation, design evidence, coding and specification, skill chaining, and defensive finding review. See [the comparison](SKILL-COMPARISON.md) for earlier overlaps and concrete differences. The development sections below record earlier coverage snapshots.
 
