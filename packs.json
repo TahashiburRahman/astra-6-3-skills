@@ -65,7 +65,8 @@
       "feature-flag-retirement",
       "graceful-shutdown-contract",
       "cache-freshness-contract",
-      "rollback-compatibility-gate"
+      "rollback-compatibility-gate",
+      "service-dependency-degradation"
     ]
   },
   "astra-defensive-review": {

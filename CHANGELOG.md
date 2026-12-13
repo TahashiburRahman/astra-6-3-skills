@@ -344,3 +344,6 @@
 - Added graceful-shutdown-contract: Plan admission stop and bounded draining within the termination window..
 - Added cache-freshness-contract: Set freshness guarantees across client service and origin caches..
 - Added rollback-compatibility-gate: Decide whether rollback is compatible with records already written..
+
+## v0.74
+- Added service-dependency-degradation: Preserve core application behavior during dependency failures..

@@ -344,3 +344,6 @@
 - [graceful-shutdown-contract](skills/graceful-shutdown-contract/SKILL.md) — Plan admission stop and bounded draining within the termination window.
 - [cache-freshness-contract](skills/cache-freshness-contract/SKILL.md) — Set freshness guarantees across client service and origin caches.
 - [rollback-compatibility-gate](skills/rollback-compatibility-gate/SKILL.md) — Decide whether rollback is compatible with records already written.
+
+## v0.74
+- [service-dependency-degradation](skills/service-dependency-degradation/SKILL.md) — Preserve core application behavior during dependency failures.

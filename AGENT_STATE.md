@@ -389,3 +389,6 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - graceful-shutdown-contract — Plan admission stop and bounded draining within the termination window.
 - cache-freshness-contract — Set freshness guarantees across client service and origin caches.
 - rollback-compatibility-gate — Decide whether rollback is compatible with records already written.
+
+### v0.74 | Cycle complete
+- service-dependency-degradation — Preserve core application behavior during dependency failures.
