@@ -106,3 +106,8 @@
 - [vector-export-audit](skills/vector-export-audit/SKILL.md) — Check vector assets at the real output dimensions and renderer
 - [redaction-export-proof](skills/redaction-export-proof/SKILL.md) — Verify visible and hidden exposure channels in an authorized redacted copy
 - [local-link-preflight](skills/local-link-preflight/SKILL.md) — Find broken relative file links without reaching the network
+
+## v0.25
+- [release-impact-map](skills/release-impact-map/SKILL.md) — Trace runtime changes to risky checks and a rollback trigger
+- [test-matrix-pruner](skills/test-matrix-pruner/SKILL.md) — Reduce regression runtime without removing locked interactions
+- [artifact-digest-ledger](skills/artifact-digest-ledger/SKILL.md) — Produce checksum receipts for explicitly authorized finished files

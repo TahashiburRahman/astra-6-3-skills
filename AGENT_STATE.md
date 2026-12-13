@@ -151,3 +151,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - vector-export-audit — Check vector assets at the real output dimensions and renderer
 - redaction-export-proof — Verify visible and hidden exposure channels in an authorized redacted copy
 - local-link-preflight — Find broken relative file links without reaching the network
+
+### v0.25 | Cycle complete
+- release-impact-map — Trace runtime changes to risky checks and a rollback trigger
+- test-matrix-pruner — Reduce regression runtime without removing locked interactions
+- artifact-digest-ledger — Produce checksum receipts for explicitly authorized finished files

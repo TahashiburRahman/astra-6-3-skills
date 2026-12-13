@@ -30,3 +30,4 @@
 2026-12-13T08:58:25Z | v0.23 | Replaced three common hosted workflow patterns with local-only procedures based on public tool documentation, not copied code. Format checks passed; user media and PDFs were not used. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T08:59:18Z | v0.23 evidence | Verified local literal search, page-2-only text extraction from a synthetic PDF, and ffprobe WAV metadata with only file protocol. No external service or real private data.
 2026-12-13T08:59:18Z | v0.24 | Extended offline delivery verification and exercised only the new Markdown checker with local built-in Python fixtures. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T09:10:12Z | v0.25 | Used the parallel developer lane to design risk-aware verification. Added a read-only artifact digest and ran synthetic CLI cases. | Scoped structure, manifest and included local fixture tests PASS.
