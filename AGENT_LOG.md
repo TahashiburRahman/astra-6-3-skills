@@ -31,3 +31,4 @@
 2026-12-13T08:59:18Z | v0.23 evidence | Verified local literal search, page-2-only text extraction from a synthetic PDF, and ffprobe WAV metadata with only file protocol. No external service or real private data.
 2026-12-13T08:59:18Z | v0.24 | Extended offline delivery verification and exercised only the new Markdown checker with local built-in Python fixtures. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T09:10:12Z | v0.25 | Used the parallel developer lane to design risk-aware verification. Added a read-only artifact digest and ran synthetic CLI cases. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T09:10:30Z | v0.26 | Used the parallel creator lane to turn interviews and coverage into original, portable workflows. Added a separate media handoff matrix and a curated editorial/research pack. | Scoped structure, manifest and included local fixture tests PASS.

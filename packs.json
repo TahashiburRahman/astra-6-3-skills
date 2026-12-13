@@ -59,5 +59,18 @@
       "crosstab-audit",
       "output-contract-check"
     ]
+  },
+  "astra-editorial-and-research": {
+    "description": "From sources and interviews to original drafts, checks, and creator planning.",
+    "skills": [
+      "claim-source-matrix",
+      "draft-fact-lock",
+      "interview-to-draft",
+      "local-corpus-find",
+      "offline-pdf-text-triage",
+      "shot-list-from-script",
+      "content-series-map",
+      "creator-angle-workbench"
+    ]
   }
 }

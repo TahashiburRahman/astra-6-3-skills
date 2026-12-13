@@ -111,3 +111,8 @@
 - [release-impact-map](skills/release-impact-map/SKILL.md) — Trace runtime changes to risky checks and a rollback trigger
 - [test-matrix-pruner](skills/test-matrix-pruner/SKILL.md) — Reduce regression runtime without removing locked interactions
 - [artifact-digest-ledger](skills/artifact-digest-ledger/SKILL.md) — Produce checksum receipts for explicitly authorized finished files
+
+## v0.26
+- [interview-to-draft](skills/interview-to-draft/SKILL.md) — Shape an interview into an accurate narrative without invented quotes
+- [shot-list-from-script](skills/shot-list-from-script/SKILL.md) — Reuse existing footage and prioritize needed pickup shots
+- [media-delivery-matrix](skills/media-delivery-matrix/SKILL.md) — Keep media variants and proof requirements distinct through handoff

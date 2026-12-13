@@ -111,3 +111,8 @@
 - Added release-impact-map: Trace runtime changes to risky checks and a rollback trigger.
 - Added test-matrix-pruner: Reduce regression runtime without removing locked interactions.
 - Added artifact-digest-ledger: Produce checksum receipts for explicitly authorized finished files.
+
+## v0.26
+- Added interview-to-draft: Shape an interview into an accurate narrative without invented quotes.
+- Added shot-list-from-script: Reuse existing footage and prioritize needed pickup shots.
+- Added media-delivery-matrix: Keep media variants and proof requirements distinct through handoff.

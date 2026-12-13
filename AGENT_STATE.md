@@ -156,3 +156,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - release-impact-map — Trace runtime changes to risky checks and a rollback trigger
 - test-matrix-pruner — Reduce regression runtime without removing locked interactions
 - artifact-digest-ledger — Produce checksum receipts for explicitly authorized finished files
+
+### v0.26 | Cycle complete
+- interview-to-draft — Shape an interview into an accurate narrative without invented quotes
+- shot-list-from-script — Reuse existing footage and prioritize needed pickup shots
+- media-delivery-matrix — Keep media variants and proof requirements distinct through handoff
