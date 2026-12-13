@@ -175,3 +175,8 @@
 - Added data-join-cardinality: Detect row multiplication and mismatches before a data join.
 - Added synthetic-fixture-forge: Create tiny harmless datasets that isolate one behavior.
 - Added chart-fit-selector: Choose a chart that matches the question and avoids misleading encodings.
+
+## v0.39
+- Added roadmap-dependency-map: Make product sequencing explainable without inventing delivery promises.
+- Added vendor-requirement-scorecard: Compare vendor offers against documented requirements without buying.
+- Added retrieval-practice-kit: Turn supplied lessons into recall and transfer practice.

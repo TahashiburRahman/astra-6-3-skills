@@ -203,3 +203,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [data-join-cardinality](skills/data-join-cardinality/SKILL.md) — Detect row multiplication and mismatches before a data join
 - [synthetic-fixture-forge](skills/synthetic-fixture-forge/SKILL.md) — Create tiny harmless datasets that isolate one behavior
 - [chart-fit-selector](skills/chart-fit-selector/SKILL.md) — Choose a chart that matches the question and avoids misleading encodings
+
+### v0.39
+- [roadmap-dependency-map](skills/roadmap-dependency-map/SKILL.md) — Make product sequencing explainable without inventing delivery promises
+- [vendor-requirement-scorecard](skills/vendor-requirement-scorecard/SKILL.md) — Compare vendor offers against documented requirements without buying
+- [retrieval-practice-kit](skills/retrieval-practice-kit/SKILL.md) — Turn supplied lessons into recall and transfer practice

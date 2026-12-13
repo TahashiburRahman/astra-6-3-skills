@@ -220,3 +220,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - data-join-cardinality — Detect row multiplication and mismatches before a data join
 - synthetic-fixture-forge — Create tiny harmless datasets that isolate one behavior
 - chart-fit-selector — Choose a chart that matches the question and avoids misleading encodings
+
+### v0.39 | Cycle complete
+- roadmap-dependency-map — Make product sequencing explainable without inventing delivery promises
+- vendor-requirement-scorecard — Compare vendor offers against documented requirements without buying
+- retrieval-practice-kit — Turn supplied lessons into recall and transfer practice

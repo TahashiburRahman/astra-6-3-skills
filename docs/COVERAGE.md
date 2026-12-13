@@ -88,3 +88,5 @@ This is first-pass workflow coverage, not parity with proprietary products. Thes
 These were found through [GitHub's skill-library topic](https://github.com/topics/skill-library). Discovery did not filter on a model name; output targets Astra 6.3 only.
 
 Development v0.38 adds focused data-join, synthetic fixture, and chart selection workflows. The milestone reached 100 distinct on-disk skill entrypoints; packaging and runtime validation are separate.
+
+Development v0.39 adds product sequencing, vendor evidence comparison, and active retrieval practice. All three are preparation workflows with no remote account actions.
