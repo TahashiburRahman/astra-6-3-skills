@@ -265,3 +265,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - field-observation-brief — Translate conceptual unknowns into evidence requests.
 - stakeholder-comment-disposition — Track comment decisions without silently closing conflicts.
 - handoff-dependency-cards — Map which design handoffs require which input maturity.
+
+### v0.48 | Cycle complete
+- migration-lock-budget — Separate lock-sensitive schema work from long backfills.
+- timezone-boundary-tracer — Trace calendar intent and timestamps through a scheduling path.
+- queue-replay-planner — Plan job replay without duplicating completed side effects.

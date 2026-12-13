@@ -7,7 +7,10 @@
       "data-shape-preflight",
       "benchmark-truth-label",
       "output-contract-check",
-      "plugin-bundle-preflight"
+      "plugin-bundle-preflight",
+      "migration-lock-budget",
+      "timezone-boundary-tracer",
+      "queue-replay-planner"
     ]
   },
   "astra-defensive-review": {

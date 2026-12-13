@@ -220,3 +220,8 @@
 - [field-observation-brief](skills/field-observation-brief/SKILL.md) — Translate conceptual unknowns into evidence requests.
 - [stakeholder-comment-disposition](skills/stakeholder-comment-disposition/SKILL.md) — Track comment decisions without silently closing conflicts.
 - [handoff-dependency-cards](skills/handoff-dependency-cards/SKILL.md) — Map which design handoffs require which input maturity.
+
+## v0.48
+- [migration-lock-budget](skills/migration-lock-budget/SKILL.md) — Separate lock-sensitive schema work from long backfills.
+- [timezone-boundary-tracer](skills/timezone-boundary-tracer/SKILL.md) — Trace calendar intent and timestamps through a scheduling path.
+- [queue-replay-planner](skills/queue-replay-planner/SKILL.md) — Plan job replay without duplicating completed side effects.

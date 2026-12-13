@@ -220,3 +220,8 @@
 - Added field-observation-brief: Translate conceptual unknowns into evidence requests..
 - Added stakeholder-comment-disposition: Track comment decisions without silently closing conflicts..
 - Added handoff-dependency-cards: Map which design handoffs require which input maturity..
+
+## v0.48
+- Added migration-lock-budget: Separate lock-sensitive schema work from long backfills..
+- Added timezone-boundary-tracer: Trace calendar intent and timestamps through a scheduling path..
+- Added queue-replay-planner: Plan job replay without duplicating completed side effects..
