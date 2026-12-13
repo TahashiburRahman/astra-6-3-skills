@@ -145,3 +145,8 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 - [ci-failure-triage](skills/ci-failure-triage/SKILL.md) — Find actionable failure evidence in supplied CI logs
 - [container-build-rehearsal](skills/container-build-rehearsal/SKILL.md) — Validate a trusted local build without deployment or network changes
 - [browser-flow-proof](skills/browser-flow-proof/SKILL.md) — Verify an owned local app through observable functional assertions
+
+### v0.28
+- [procedural-visual-study](skills/procedural-visual-study/SKILL.md) — Generate reproducible SVG geometry around protected space without an API
+- [notebook-run-audit](skills/notebook-run-audit/SKILL.md) — Check a notebook from clean state instead of trusting cached outputs
+- [theme-proof-sheet](skills/theme-proof-sheet/SKILL.md) — Compare visual themes on the same realistic test slice

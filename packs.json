@@ -72,5 +72,19 @@
       "content-series-map",
       "creator-angle-workbench"
     ]
+  },
+  "astra-local-production": {
+    "description": "Offline file, document, code-log and media checks with no separate API keys.",
+    "skills": [
+      "local-corpus-find",
+      "offline-pdf-text-triage",
+      "local-media-probe",
+      "local-link-preflight",
+      "artifact-digest-ledger",
+      "ci-failure-triage",
+      "container-build-rehearsal",
+      "notebook-run-audit",
+      "browser-flow-proof"
+    ]
   }
 }
