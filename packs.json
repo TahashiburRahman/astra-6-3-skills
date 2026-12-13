@@ -67,7 +67,15 @@
       "cache-freshness-contract",
       "rollback-compatibility-gate",
       "service-dependency-degradation",
-      "minimum-diff-proof"
+      "minimum-diff-proof",
+      "api-contract-diff",
+      "existing-solution-scout",
+      "keyboard-path-audit",
+      "migration-rehearsal",
+      "property-invariant-design",
+      "reproducible-demo-brief",
+      "synthetic-fixture-forge",
+      "test-matrix-pruner"
     ]
   },
   "astra-defensive-review": {
@@ -77,7 +85,9 @@
       "configuration-drift-audit",
       "dependency-trust-notes",
       "output-contract-check",
-      "defensive-finding-evidence"
+      "defensive-finding-evidence",
+      "asset-provenance-ledger",
+      "redaction-export-proof"
     ]
   },
   "astra-visual-production": {
@@ -107,7 +117,14 @@
       "symbol-family-grammar",
       "type-only-hierarchy-test",
       "first-screen-evidence",
-      "design-regression-contract"
+      "design-regression-contract",
+      "alt-text-for-purpose",
+      "contrast-pair-audit",
+      "design-token-map",
+      "media-delivery-matrix",
+      "procedural-visual-study",
+      "theme-proof-sheet",
+      "vector-export-audit"
     ]
   },
   "astra-council-and-evaluation": {
@@ -120,7 +137,14 @@
       "prompt-route-evaluator",
       "rubric-calibrator",
       "handoff-checkpointer",
-      "skill-chain-dispatch"
+      "skill-chain-dispatch",
+      "ambiguity-cartographer",
+      "assumption-auction",
+      "context-window-budget",
+      "decision-expiry",
+      "delegated-evidence-slice",
+      "idea-collision-lab",
+      "skill-catalog-query"
     ]
   },
   "astra-office-and-data": {
@@ -135,7 +159,10 @@
       "units-and-bases-check",
       "sampling-sanity",
       "missingness-pattern-map",
-      "measurement-resolution-check"
+      "measurement-resolution-check",
+      "chart-fit-selector",
+      "cross-export-answer",
+      "data-join-cardinality"
     ]
   },
   "astra-editorial-and-research": {
@@ -153,7 +180,13 @@
       "evidence-caption-writer",
       "chronology-with-unknowns",
       "editorial-example-swap",
-      "system-flow-explainer"
+      "system-flow-explainer",
+      "contrastive-tutor",
+      "literature-evidence-extract",
+      "reference-to-recipe",
+      "retrieval-practice-kit",
+      "snapshot-delta-brief",
+      "timeline-reconciler"
     ]
   },
   "astra-local-production": {
@@ -167,7 +200,8 @@
       "ci-failure-triage",
       "container-build-rehearsal",
       "notebook-run-audit",
-      "browser-flow-proof"
+      "browser-flow-proof",
+      "reversible-file-plan"
     ]
   },
   "astra-godot-game-design": {
@@ -192,7 +226,11 @@
       "release-impact-map",
       "deadline-backplan",
       "handoff-checkpointer",
-      "spec-decision-interview"
+      "spec-decision-interview",
+      "capacity-scenario-board",
+      "onboarding-role-checklist",
+      "roadmap-dependency-map",
+      "vendor-requirement-scorecard"
     ]
   },
   "astra-sales-and-support": {

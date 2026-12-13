@@ -4,7 +4,27 @@ from zipfile import ZipFile
 import json
 import unittest
 
-from build_packs import package_entries, write_pack
+from build_packs import ROOT, package_entries, write_pack
+
+
+class RepositoryPackCoverage(unittest.TestCase):
+    def test_named_packs_cover_all_repository_skills(self):
+        specs = json.loads((ROOT / "packs.json").read_text(encoding="utf-8"))
+        on_disk = {
+            path.parent.name
+            for path in (ROOT / "skills").glob("*/SKILL.md")
+            if path.is_file()
+        }
+        packed = {skill for spec in specs.values() for skill in spec["skills"]}
+
+        self.assertEqual(
+            sorted(on_disk - packed), [],
+            "Skill entrypoints missing from named packs",
+        )
+        self.assertEqual(
+            sorted(packed - on_disk), [],
+            "Named pack members without matching skill entrypoints",
+        )
 
 
 class Bundles(unittest.TestCase):

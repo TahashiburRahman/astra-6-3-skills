@@ -95,3 +95,6 @@ Development v0.39 adds product sequencing, vendor evidence comparison, and activ
 
 ### Built environment
 `astra-built-environment`: editable concept CAD, site massing from terrain sections, and drawing callout/revision coordination. No permit, compliance, construction, or engineering signoff claims. Pack definition authored; installation and runtime tests deferred.
+
+### Pack membership
+All 207 skill folders are included in at least one of the 13 themed packs. The pack suite checks the whole inventory for orphaned skills and dangling references.

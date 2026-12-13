@@ -15,7 +15,7 @@ def words(text):
 
 
 def catalog(root):
-    text=(root/"AGENT_STATE.md").read_text(encoding="utf-8")
+    text=(root/"docs"/"SKILL-HISTORY.md").read_text(encoding="utf-8")
     if "## Release ledger\n" not in text:
         raise ValueError("release ledger not found")
     groups=json.loads((root/"categories.json").read_text(encoding="utf-8"))
