@@ -136,3 +136,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - contrast-pair-audit — Compute opaque sRGB contrast without assuming a compliance result
 - keyboard-path-audit — Replay a real task using only keyboard navigation
 - design-token-map — Separate semantic roles from literals and check theme drift
+
+### v0.22 | Cycle complete
+- alt-text-for-purpose — Write image alternatives that serve the actual page context
+- api-contract-diff — Identify compatibility breaks from local schemas and fixtures
+- content-series-map — Structure a multi-part series by what the audience can practice next

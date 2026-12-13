@@ -91,3 +91,8 @@
 - [contrast-pair-audit](skills/contrast-pair-audit/SKILL.md) — Compute opaque sRGB contrast without assuming a compliance result
 - [keyboard-path-audit](skills/keyboard-path-audit/SKILL.md) — Replay a real task using only keyboard navigation
 - [design-token-map](skills/design-token-map/SKILL.md) — Separate semantic roles from literals and check theme drift
+
+## v0.22
+- [alt-text-for-purpose](skills/alt-text-for-purpose/SKILL.md) — Write image alternatives that serve the actual page context
+- [api-contract-diff](skills/api-contract-diff/SKILL.md) — Identify compatibility breaks from local schemas and fixtures
+- [content-series-map](skills/content-series-map/SKILL.md) — Structure a multi-part series by what the audience can practice next

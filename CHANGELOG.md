@@ -91,3 +91,8 @@
 - Added contrast-pair-audit: Compute opaque sRGB contrast without assuming a compliance result.
 - Added keyboard-path-audit: Replay a real task using only keyboard navigation.
 - Added design-token-map: Separate semantic roles from literals and check theme drift.
+
+## v0.22
+- Added alt-text-for-purpose: Write image alternatives that serve the actual page context.
+- Added api-contract-diff: Identify compatibility breaks from local schemas and fixtures.
+- Added content-series-map: Structure a multi-part series by what the audience can practice next.
