@@ -22,7 +22,10 @@
       "api-error-envelope",
       "optimistic-edit-reconciliation",
       "webhook-consumer-contract",
-      "compatibility-version-ladder"
+      "compatibility-version-ladder",
+      "module-boundary-carve",
+      "logging-redaction-design",
+      "transactional-event-handoff"
     ]
   },
   "astra-defensive-review": {

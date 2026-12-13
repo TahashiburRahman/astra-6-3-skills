@@ -269,3 +269,8 @@
 - Added optimistic-edit-reconciliation: Preserve local edits while resolving version conflicts deliberately..
 - Added webhook-consumer-contract: Handle delivery duplication and ordering without assuming exactly-once delivery..
 - Added compatibility-version-ladder: Sequence compatible releases before removing retired fields..
+
+## v0.58
+- Added module-boundary-carve: Choose a module seam based on independent behavior and change ownership..
+- Added logging-redaction-design: Preserve diagnostic context without logging raw payloads or secrets..
+- Added transactional-event-handoff: Plan a durable handoff between committed state and asynchronous event delivery..

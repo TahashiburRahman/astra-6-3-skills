@@ -269,3 +269,8 @@
 - [optimistic-edit-reconciliation](skills/optimistic-edit-reconciliation/SKILL.md) — Preserve local edits while resolving version conflicts deliberately.
 - [webhook-consumer-contract](skills/webhook-consumer-contract/SKILL.md) — Handle delivery duplication and ordering without assuming exactly-once delivery.
 - [compatibility-version-ladder](skills/compatibility-version-ladder/SKILL.md) — Sequence compatible releases before removing retired fields.
+
+## v0.58
+- [module-boundary-carve](skills/module-boundary-carve/SKILL.md) — Choose a module seam based on independent behavior and change ownership.
+- [logging-redaction-design](skills/logging-redaction-design/SKILL.md) — Preserve diagnostic context without logging raw payloads or secrets.
+- [transactional-event-handoff](skills/transactional-event-handoff/SKILL.md) — Plan a durable handoff between committed state and asynchronous event delivery.
