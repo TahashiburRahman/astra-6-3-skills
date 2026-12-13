@@ -1,10 +1,12 @@
 # Astra Skills Lab v2.2
 
-A private, skills-only Codex plugin for everyday tasks where the default answer is easy to get subtly wrong. No connectors, no hooks, no telemetry. Example data is fictional.
+An open-source, skills-only Codex plugin for everyday tasks where the default answer is easy to get subtly wrong. No connectors, no hooks, no telemetry. Example data is fictional.
 
-[Download v2.2](https://github.com/TahashiburRahman/astra-skills-lab/releases/tag/v2.2) (private repository). Version 2.2.0 includes 200 distinct skills, 13 themed plugin definitions, and the all-in-one bundle.
+[Download v2.2](https://github.com/TahashiburRahman/astra-skills-lab/releases/tag/v2.2) on GitHub. Version 2.2.0 includes 200 distinct skills, 13 themed plugin definitions, and the all-in-one bundle.
 
 ## Use the skills
+
+[Agent start here: AGENTS.md](AGENTS.md) routes common requests to individual skills. For a Godot level, open [godot-map-graybox](skills/godot-map-graybox/SKILL.md) and give the chat the specific link or paste its contents.
 
 Each folder in [skills/](skills/) is a standard Codex skill. To try one in a trusted local project, copy that folder into the project's `.agents/skills/` and invoke it by name (for example, `$claim-source-matrix`). To distribute them together, use the root `plugin.json` as the plugin package. See [OpenAI's plugin packaging guide](https://developers.openai.com/plugins/build/plugins) for local marketplace setup. This repository is not published to the public Plugins Directory.
 
