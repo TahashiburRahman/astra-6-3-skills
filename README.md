@@ -383,3 +383,6 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 
 ### v0.74
 - [service-dependency-degradation](skills/service-dependency-degradation/SKILL.md) — Preserve core application behavior during dependency failures.
+
+### v2.2: 200 skills
+Adds 50 software-development skills spanning frontend implementation, API contracts, persistence, compatibility, deployment, and observability. The catalog now has 200 distinct skills and 13 themed plugin definitions, plus the all-in-one bundle. Runtime and installation checks remained deferred. The v0.55 section above records an earlier checkpoint.

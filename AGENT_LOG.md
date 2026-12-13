@@ -82,3 +82,5 @@
 2026-12-13T10:44:34Z | v0.72 | Cover operational reliability, deployments, and observability. | Validation deferred at owner direction.
 2026-12-13T10:44:34Z | v0.73 | Cover operational reliability, deployments, and observability. | Validation deferred at owner direction.
 2026-12-13T10:44:35Z | v0.74 | Cover operational reliability, deployments, and observability. | Validation deferred at owner direction.
+
+2026-12-13T10:44:47Z | Authoring reopened at owner request and ended at 200 skills. Preserved milestone commits v0.56-v0.74 and set package version 2.2.0 for requested tag v2.2. Tests remained paused.

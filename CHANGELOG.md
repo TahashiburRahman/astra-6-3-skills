@@ -347,3 +347,8 @@
 
 ## v0.74
 - Added service-dependency-degradation: Preserve core application behavior during dependency failures..
+
+## v2.2
+- Expanded the library from 150 to 200 distinct skills with 50 software-development workflows.
+- Added guidance for predictable APIs, accessible frontends, data consistency, rollout safety, and operational diagnostics.
+- No execution or installation testing performed in this authoring tranche.

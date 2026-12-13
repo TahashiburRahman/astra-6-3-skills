@@ -392,3 +392,6 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 
 ### v0.74 | Cycle complete
 - service-dependency-degradation — Preserve core application behavior during dependency failures.
+
+### v2.2 | Owner-directed milestone
+- Authoring complete at 200 skills (50 additional software-development skills); package version 2.2.0.
