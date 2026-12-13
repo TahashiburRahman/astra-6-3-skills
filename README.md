@@ -213,3 +213,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [units-and-bases-check](skills/units-and-bases-check/SKILL.md) — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
 - [subtitle-localization-brief](skills/subtitle-localization-brief/SKILL.md) — Localize timed subtitles with readable cue lengths and a review queue.
 - [tiny-experiment-designer](skills/tiny-experiment-designer/SKILL.md) — Turn a vague comparison into a bounded test with an honest decision rule.
+
+### v0.41
+- [parametric-concept-model](skills/parametric-concept-model/SKILL.md) — Build editable concept models with datums, named dimensions, and clear variant checks.
+- [terrain-section-first](skills/terrain-section-first/SKILL.md) — Compare early terrain and site layouts with sections before spending time on 3D detail.
+- [drawing-reference-audit](skills/drawing-reference-audit/SKILL.md) — Find missing civil drawing callouts, ambiguous targets, and revision conflicts.

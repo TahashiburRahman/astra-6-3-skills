@@ -90,3 +90,6 @@ These were found through [GitHub's skill-library topic](https://github.com/topic
 Development v0.38 adds focused data-join, synthetic fixture, and chart selection workflows. The milestone reached 100 distinct on-disk skill entrypoints; packaging and runtime validation are separate.
 
 Development v0.39 adds product sequencing, vendor evidence comparison, and active retrieval practice. All three are preparation workflows with no remote account actions.
+
+### Built environment
+`astra-built-environment`: editable concept CAD, site massing from terrain sections, and drawing callout/revision coordination. No permit, compliance, construction, or engineering signoff claims. Pack definition authored; installation and runtime tests deferred.

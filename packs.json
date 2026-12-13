@@ -134,5 +134,13 @@
       "contract-clause-matrix",
       "task-commitment-triage"
     ]
+  },
+  "astra-built-environment": {
+    "description": "Concept CAD, terrain and site layout exploration, and civil drawing coordination; not construction design or signoff.",
+    "skills": [
+      "parametric-concept-model",
+      "terrain-section-first",
+      "drawing-reference-audit"
+    ]
   }
 }

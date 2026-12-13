@@ -46,3 +46,4 @@
 2026-12-13T10:00:55Z | v0.38 | Reached 100 distinct local workflows by filling data-analysis and synthetic QA gaps. Parallel Astra reviewers supplied edge cases; authoring-only. | Validation deferred at owner direction.
 2026-12-13T10:01:15Z | v0.39 | Expanded planning, procurement preparation and active learning on a local-only authoring pass. No accounts, vendor contact, or live execution. | Validation deferred at owner direction.
 2026-12-13T10:30:55Z | v0.40 | Close common data and production gaps where outputs can look right but hide a wrong denominator or timing constraint. | Validation deferred at owner direction.
+2026-12-13T10:34:55Z | v0.41 | Add concept modeling, site design, and civil drawing coordination as separate offline workflows. | Validation deferred at owner direction.
