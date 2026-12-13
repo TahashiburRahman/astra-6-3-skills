@@ -245,3 +245,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - motif-variation-planner — Plan distinct variations that retain musical identity.
 - audio-depth-storyboard — Design a sound scene with readable foreground and depth.
 - match-cut-field-plan — Prepare compatible framing and fallback coverage for a match cut.
+
+### v0.44 | Cycle complete
+- silent-coverage-map — Make mute-first video coverage communicate setup, action, and consequence.
+- symbol-family-grammar — Define a consistent icon grammar without relying on color.
+- type-only-hierarchy-test — Diagnose reading-order problems in typography-led designs.

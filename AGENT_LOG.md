@@ -49,3 +49,4 @@
 2026-12-13T10:34:55Z | v0.41 | Add concept modeling, site design, and civil drawing coordination as separate offline workflows. | Validation deferred at owner direction.
 2026-12-13T10:38:34Z | v0.42 | Add offline workflows for creative production decisions. | Validation deferred at owner direction.
 2026-12-13T10:38:34Z | v0.43 | Add offline workflows for creative production decisions. | Validation deferred at owner direction.
+2026-12-13T10:38:34Z | v0.44 | Add offline workflows for creative production decisions. | Validation deferred at owner direction.

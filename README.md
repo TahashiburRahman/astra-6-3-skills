@@ -228,3 +228,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [motif-variation-planner](skills/motif-variation-planner/SKILL.md) — Plan distinct variations that retain musical identity.
 - [audio-depth-storyboard](skills/audio-depth-storyboard/SKILL.md) — Design a sound scene with readable foreground and depth.
 - [match-cut-field-plan](skills/match-cut-field-plan/SKILL.md) — Prepare compatible framing and fallback coverage for a match cut.
+
+### v0.44
+- [silent-coverage-map](skills/silent-coverage-map/SKILL.md) — Make mute-first video coverage communicate setup, action, and consequence.
+- [symbol-family-grammar](skills/symbol-family-grammar/SKILL.md) — Define a consistent icon grammar without relying on color.
+- [type-only-hierarchy-test](skills/type-only-hierarchy-test/SKILL.md) — Diagnose reading-order problems in typography-led designs.

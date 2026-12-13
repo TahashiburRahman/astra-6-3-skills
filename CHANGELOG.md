@@ -200,3 +200,8 @@
 - Added motif-variation-planner: Plan distinct variations that retain musical identity..
 - Added audio-depth-storyboard: Design a sound scene with readable foreground and depth..
 - Added match-cut-field-plan: Prepare compatible framing and fallback coverage for a match cut..
+
+## v0.44
+- Added silent-coverage-map: Make mute-first video coverage communicate setup, action, and consequence..
+- Added symbol-family-grammar: Define a consistent icon grammar without relying on color..
+- Added type-only-hierarchy-test: Diagnose reading-order problems in typography-led designs..

@@ -41,7 +41,10 @@
       "foley-material-audition",
       "motif-variation-planner",
       "audio-depth-storyboard",
-      "match-cut-field-plan"
+      "match-cut-field-plan",
+      "silent-coverage-map",
+      "symbol-family-grammar",
+      "type-only-hierarchy-test"
     ]
   },
   "astra-council-and-evaluation": {
