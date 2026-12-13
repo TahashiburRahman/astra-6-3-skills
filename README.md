@@ -218,3 +218,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [parametric-concept-model](skills/parametric-concept-model/SKILL.md) — Build editable concept models with datums, named dimensions, and clear variant checks.
 - [terrain-section-first](skills/terrain-section-first/SKILL.md) — Compare early terrain and site layouts with sections before spending time on 3D detail.
 - [drawing-reference-audit](skills/drawing-reference-audit/SKILL.md) — Find missing civil drawing callouts, ambiguous targets, and revision conflicts.
+
+### v0.42
+- [contact-sheet-storyline](skills/contact-sheet-storyline/SKILL.md) — Sequence photo essays without inventing chronology.
+- [mixed-light-shot-map](skills/mixed-light-shot-map/SKILL.md) — Plan mixed-light photography with an intentional color anchor.
+- [foley-material-audition](skills/foley-material-audition/SKILL.md) — Compare practical Foley materials against the action.

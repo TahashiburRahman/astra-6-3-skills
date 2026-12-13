@@ -235,3 +235,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - parametric-concept-model — Build editable concept models with datums, named dimensions, and clear variant checks.
 - terrain-section-first — Compare early terrain and site layouts with sections before spending time on 3D detail.
 - drawing-reference-audit — Find missing civil drawing callouts, ambiguous targets, and revision conflicts.
+
+### v0.42 | Cycle complete
+- contact-sheet-storyline — Sequence photo essays without inventing chronology.
+- mixed-light-shot-map — Plan mixed-light photography with an intentional color anchor.
+- foley-material-audition — Compare practical Foley materials against the action.

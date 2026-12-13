@@ -190,3 +190,8 @@
 - Added parametric-concept-model: Build editable concept models with datums, named dimensions, and clear variant checks..
 - Added terrain-section-first: Compare early terrain and site layouts with sections before spending time on 3D detail..
 - Added drawing-reference-audit: Find missing civil drawing callouts, ambiguous targets, and revision conflicts..
+
+## v0.42
+- Added contact-sheet-storyline: Sequence photo essays without inventing chronology..
+- Added mixed-light-shot-map: Plan mixed-light photography with an intentional color anchor..
+- Added foley-material-audition: Compare practical Foley materials against the action..
