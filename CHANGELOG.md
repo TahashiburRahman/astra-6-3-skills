@@ -25,3 +25,7 @@
 ## v0.6
 - Added data-shape-preflight: Find malformed exports and ambiguous columns without emitting data.
 - Added assumption-auction: Spend a limited verification budget on uncertainties that change the decision.
+
+## v0.7
+- Added prompt-route-evaluator: Develop positive and negative routing fixtures without pretending they ran.
+- Added snapshot-delta-brief: Brief only verified changes between comparable snapshots.

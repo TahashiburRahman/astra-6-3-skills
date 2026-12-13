@@ -6,3 +6,4 @@
 2026-12-13T07:37:28Z | v0.4 | Picked backward scheduling and benchmark labeling to expose hidden constraints and avoid overstating test evidence. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T07:38:14Z | v0.5 | Picked a non-mutating rename dry run and a user-facing delivery check. Both favor verification before claims. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T07:39:01Z | v0.6 | Picked a shape-only import guard and a verification triage skill to help limited-time work without exposing sample records. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T07:40:04Z | v0.7 | Picked two ways to stop overclaiming after a small change: trigger boundary fixtures and comparison of dated snapshots. | Scoped structure, manifest and included local fixture tests PASS.

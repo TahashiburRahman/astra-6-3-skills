@@ -25,3 +25,7 @@
 ## v0.6
 - [data-shape-preflight](skills/data-shape-preflight/SKILL.md) — Find malformed exports and ambiguous columns without emitting data
 - [assumption-auction](skills/assumption-auction/SKILL.md) — Spend a limited verification budget on uncertainties that change the decision
+
+## v0.7
+- [prompt-route-evaluator](skills/prompt-route-evaluator/SKILL.md) — Develop positive and negative routing fixtures without pretending they ran
+- [snapshot-delta-brief](skills/snapshot-delta-brief/SKILL.md) — Brief only verified changes between comparable snapshots

@@ -62,3 +62,7 @@ Cycle in progress: none at scaffold.
 ### v0.6 | Cycle complete
 - data-shape-preflight — Find malformed exports and ambiguous columns without emitting data
 - assumption-auction — Spend a limited verification budget on uncertainties that change the decision
+
+### v0.7 | Cycle complete
+- prompt-route-evaluator — Develop positive and negative routing fixtures without pretending they ran
+- snapshot-delta-brief — Brief only verified changes between comparable snapshots
