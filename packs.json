@@ -149,7 +149,10 @@
     "skills": [
       "parametric-concept-model",
       "terrain-section-first",
-      "drawing-reference-audit"
+      "drawing-reference-audit",
+      "spatial-layer-passport",
+      "coordinate-metadata-triage",
+      "map-legend-reconciliation"
     ]
   }
 }

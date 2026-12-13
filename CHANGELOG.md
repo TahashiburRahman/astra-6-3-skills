@@ -205,3 +205,8 @@
 - Added silent-coverage-map: Make mute-first video coverage communicate setup, action, and consequence..
 - Added symbol-family-grammar: Define a consistent icon grammar without relying on color..
 - Added type-only-hierarchy-test: Diagnose reading-order problems in typography-led designs..
+
+## v0.45
+- Added spatial-layer-passport: Document spatial layer provenance and intended use..
+- Added coordinate-metadata-triage: Explain suspected coordinate mismatches without guessing a transform..
+- Added map-legend-reconciliation: Reconcile mapped symbols with legends and labels..

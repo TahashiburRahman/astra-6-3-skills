@@ -250,3 +250,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - silent-coverage-map — Make mute-first video coverage communicate setup, action, and consequence.
 - symbol-family-grammar — Define a consistent icon grammar without relying on color.
 - type-only-hierarchy-test — Diagnose reading-order problems in typography-led designs.
+
+### v0.45 | Cycle complete
+- spatial-layer-passport — Document spatial layer provenance and intended use.
+- coordinate-metadata-triage — Explain suspected coordinate mismatches without guessing a transform.
+- map-legend-reconciliation — Reconcile mapped symbols with legends and labels.

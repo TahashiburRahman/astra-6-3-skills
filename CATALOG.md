@@ -205,3 +205,8 @@
 - [silent-coverage-map](skills/silent-coverage-map/SKILL.md) — Make mute-first video coverage communicate setup, action, and consequence.
 - [symbol-family-grammar](skills/symbol-family-grammar/SKILL.md) — Define a consistent icon grammar without relying on color.
 - [type-only-hierarchy-test](skills/type-only-hierarchy-test/SKILL.md) — Diagnose reading-order problems in typography-led designs.
+
+## v0.45
+- [spatial-layer-passport](skills/spatial-layer-passport/SKILL.md) — Document spatial layer provenance and intended use.
+- [coordinate-metadata-triage](skills/coordinate-metadata-triage/SKILL.md) — Explain suspected coordinate mismatches without guessing a transform.
+- [map-legend-reconciliation](skills/map-legend-reconciliation/SKILL.md) — Reconcile mapped symbols with legends and labels.
