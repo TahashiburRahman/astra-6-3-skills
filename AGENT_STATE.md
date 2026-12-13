@@ -353,3 +353,6 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - client-bundle-boundary — Move optional code off the critical path without avoidable request waterfalls.
 - motion-alternative-design — Keep the meaning of transitions while replacing unnecessary movement.
 - stale-response-reconciliation — Scope async results to the user intent that produced them.
+
+### v0.66 | Cycle complete
+- responsive-image-source-selection — Match image display sizes and resource choices instead of shipping a universal asset.

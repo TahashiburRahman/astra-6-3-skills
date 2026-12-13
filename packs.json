@@ -45,7 +45,8 @@
       "layout-thrash-isolation",
       "client-bundle-boundary",
       "motion-alternative-design",
-      "stale-response-reconciliation"
+      "stale-response-reconciliation",
+      "responsive-image-source-selection"
     ]
   },
   "astra-defensive-review": {

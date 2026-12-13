@@ -308,3 +308,6 @@
 - [client-bundle-boundary](skills/client-bundle-boundary/SKILL.md) — Move optional code off the critical path without avoidable request waterfalls.
 - [motion-alternative-design](skills/motion-alternative-design/SKILL.md) — Keep the meaning of transitions while replacing unnecessary movement.
 - [stale-response-reconciliation](skills/stale-response-reconciliation/SKILL.md) — Scope async results to the user intent that produced them.
+
+## v0.66
+- [responsive-image-source-selection](skills/responsive-image-source-selection/SKILL.md) — Match image display sizes and resource choices instead of shipping a universal asset.

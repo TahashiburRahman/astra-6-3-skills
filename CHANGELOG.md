@@ -308,3 +308,6 @@
 - Added client-bundle-boundary: Move optional code off the critical path without avoidable request waterfalls..
 - Added motion-alternative-design: Keep the meaning of transitions while replacing unnecessary movement..
 - Added stale-response-reconciliation: Scope async results to the user intent that produced them..
+
+## v0.66
+- Added responsive-image-source-selection: Match image display sizes and resource choices instead of shipping a universal asset..
