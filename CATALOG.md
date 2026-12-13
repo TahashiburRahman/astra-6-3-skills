@@ -264,3 +264,8 @@
 - [stable-cursor-pagination](skills/stable-cursor-pagination/SKILL.md) — Design cursors with deterministic ordering and explicit consistency semantics.
 - [idempotent-write-contract](skills/idempotent-write-contract/SKILL.md) — Specify repeated-write behavior with durable operation identity.
 - [api-error-envelope](skills/api-error-envelope/SKILL.md) — Separate stable error codes from mutable human language and details.
+
+## v0.57
+- [optimistic-edit-reconciliation](skills/optimistic-edit-reconciliation/SKILL.md) — Preserve local edits while resolving version conflicts deliberately.
+- [webhook-consumer-contract](skills/webhook-consumer-contract/SKILL.md) — Handle delivery duplication and ordering without assuming exactly-once delivery.
+- [compatibility-version-ladder](skills/compatibility-version-ladder/SKILL.md) — Sequence compatible releases before removing retired fields.

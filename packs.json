@@ -19,7 +19,10 @@
       "dependency-removal-plan",
       "stable-cursor-pagination",
       "idempotent-write-contract",
-      "api-error-envelope"
+      "api-error-envelope",
+      "optimistic-edit-reconciliation",
+      "webhook-consumer-contract",
+      "compatibility-version-ladder"
     ]
   },
   "astra-defensive-review": {

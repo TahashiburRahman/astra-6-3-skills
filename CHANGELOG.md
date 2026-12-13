@@ -264,3 +264,8 @@
 - Added stable-cursor-pagination: Design cursors with deterministic ordering and explicit consistency semantics..
 - Added idempotent-write-contract: Specify repeated-write behavior with durable operation identity..
 - Added api-error-envelope: Separate stable error codes from mutable human language and details..
+
+## v0.57
+- Added optimistic-edit-reconciliation: Preserve local edits while resolving version conflicts deliberately..
+- Added webhook-consumer-contract: Handle delivery duplication and ordering without assuming exactly-once delivery..
+- Added compatibility-version-ladder: Sequence compatible releases before removing retired fields..

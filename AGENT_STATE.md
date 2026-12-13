@@ -309,3 +309,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - stable-cursor-pagination — Design cursors with deterministic ordering and explicit consistency semantics.
 - idempotent-write-contract — Specify repeated-write behavior with durable operation identity.
 - api-error-envelope — Separate stable error codes from mutable human language and details.
+
+### v0.57 | Cycle complete
+- optimistic-edit-reconciliation — Preserve local edits while resolving version conflicts deliberately.
+- webhook-consumer-contract — Handle delivery duplication and ordering without assuming exactly-once delivery.
+- compatibility-version-ladder — Sequence compatible releases before removing retired fields.
