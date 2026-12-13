@@ -176,3 +176,7 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - godot-model-pipeline — Create modular and character assets with correct scale pivots and fit
 - godot-map-graybox — Design and plan proof of traversable readable 3D levels
 - godot-scene-architecture — Compose replaceable Godot scenes with clear state ownership
+
+### v0.30 | Cycle complete
+- godot-lighting-language — Make level atmosphere support readable routes and renderer fallbacks
+- godot-frame-budget — Plan or interpret comparable measurements for 3D scene cost

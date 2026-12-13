@@ -45,3 +45,5 @@ Development v0.28 adds original counterparts for procedural art, notebook replay
 ## Game development
 
 Development v0.29 adds a Godot 4 skills-only plugin definition for 3D models, map layout, and scene structure. It separates asset proof, traversal proof, and scene-lifetime proof. Official Godot import and navigation docs inform the reference sheets. Owner requested skill and plugin development first; no Godot project, playable scene, engine test, or gameplay benchmark was run for this batch.
+
+Development v0.30 extends the Godot pack with level lighting language and a frame-time measurement protocol. No engine/device tests were requested for this phase.

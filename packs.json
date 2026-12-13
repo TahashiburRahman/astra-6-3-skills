@@ -92,7 +92,9 @@
     "skills": [
       "godot-model-pipeline",
       "godot-map-graybox",
-      "godot-scene-architecture"
+      "godot-scene-architecture",
+      "godot-lighting-language",
+      "godot-frame-budget"
     ]
   }
 }

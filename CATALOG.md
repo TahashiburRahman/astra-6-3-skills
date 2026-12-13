@@ -131,3 +131,7 @@
 - [godot-model-pipeline](skills/godot-model-pipeline/SKILL.md) — Create modular and character assets with correct scale pivots and fit
 - [godot-map-graybox](skills/godot-map-graybox/SKILL.md) — Design and plan proof of traversable readable 3D levels
 - [godot-scene-architecture](skills/godot-scene-architecture/SKILL.md) — Compose replaceable Godot scenes with clear state ownership
+
+## v0.30
+- [godot-lighting-language](skills/godot-lighting-language/SKILL.md) — Make level atmosphere support readable routes and renderer fallbacks
+- [godot-frame-budget](skills/godot-frame-budget/SKILL.md) — Plan or interpret comparable measurements for 3D scene cost

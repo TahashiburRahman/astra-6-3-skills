@@ -131,3 +131,7 @@
 - Added godot-model-pipeline: Create modular and character assets with correct scale pivots and fit.
 - Added godot-map-graybox: Design and plan proof of traversable readable 3D levels.
 - Added godot-scene-architecture: Compose replaceable Godot scenes with clear state ownership.
+
+## v0.30
+- Added godot-lighting-language: Make level atmosphere support readable routes and renderer fallbacks.
+- Added godot-frame-budget: Plan or interpret comparable measurements for 3D scene cost.
