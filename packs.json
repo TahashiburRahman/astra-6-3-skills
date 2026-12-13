@@ -49,7 +49,10 @@
       "responsive-image-source-selection",
       "decimal-policy-map",
       "transaction-retry-contract",
-      "compound-index-query-fit"
+      "compound-index-query-fit",
+      "state-transition-table",
+      "domain-identity-boundaries",
+      "clock-seam-tests"
     ]
   },
   "astra-defensive-review": {

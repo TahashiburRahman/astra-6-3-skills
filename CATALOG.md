@@ -316,3 +316,8 @@
 - [decimal-policy-map](skills/decimal-policy-map/SKILL.md) — Make precision, rounding and unit policy executable.
 - [transaction-retry-contract](skills/transaction-retry-contract/SKILL.md) — Prevent partial effects and duplication across transaction retries.
 - [compound-index-query-fit](skills/compound-index-query-fit/SKILL.md) — Connect index choices to predicates, sorting and data distribution.
+
+## v0.68
+- [state-transition-table](skills/state-transition-table/SKILL.md) — Turn scattered branching into an explicit transition contract.
+- [domain-identity-boundaries](skills/domain-identity-boundaries/SKILL.md) — Separate stable entity identity from display fields and foreign identifiers.
+- [clock-seam-tests](skills/clock-seam-tests/SKILL.md) — Design deterministic tests at precise time boundaries.

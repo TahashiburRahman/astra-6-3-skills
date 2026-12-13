@@ -361,3 +361,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - decimal-policy-map — Make precision, rounding and unit policy executable.
 - transaction-retry-contract — Prevent partial effects and duplication across transaction retries.
 - compound-index-query-fit — Connect index choices to predicates, sorting and data distribution.
+
+### v0.68 | Cycle complete
+- state-transition-table — Turn scattered branching into an explicit transition contract.
+- domain-identity-boundaries — Separate stable entity identity from display fields and foreign identifiers.
+- clock-seam-tests — Design deterministic tests at precise time boundaries.

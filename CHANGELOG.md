@@ -316,3 +316,8 @@
 - Added decimal-policy-map: Make precision, rounding and unit policy executable..
 - Added transaction-retry-contract: Prevent partial effects and duplication across transaction retries..
 - Added compound-index-query-fit: Connect index choices to predicates, sorting and data distribution..
+
+## v0.68
+- Added state-transition-table: Turn scattered branching into an explicit transition contract..
+- Added domain-identity-boundaries: Separate stable entity identity from display fields and foreign identifiers..
+- Added clock-seam-tests: Design deterministic tests at precise time boundaries..
