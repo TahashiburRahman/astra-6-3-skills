@@ -255,3 +255,7 @@
 - Added campaign-artboard-kit: Draft an editable campaign artboard family using local assets..
 - Added offline-course-path: Build a course-like path without account or enrollment requirements..
 - Added local-crm-opportunity-brief: Turn pipeline records into an evidence-backed opportunity and next-step list..
+
+## v0.55
+- Added calendar-export-window-finder: Find candidate meeting times from supplied schedules without sending invitations..
+- Added local-kpi-report-builder: Produce a reproducible KPI brief from local sources without querying a service..

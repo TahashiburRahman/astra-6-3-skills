@@ -255,3 +255,7 @@
 - [campaign-artboard-kit](skills/campaign-artboard-kit/SKILL.md) — Draft an editable campaign artboard family using local assets.
 - [offline-course-path](skills/offline-course-path/SKILL.md) — Build a course-like path without account or enrollment requirements.
 - [local-crm-opportunity-brief](skills/local-crm-opportunity-brief/SKILL.md) — Turn pipeline records into an evidence-backed opportunity and next-step list.
+
+## v0.55
+- [calendar-export-window-finder](skills/calendar-export-window-finder/SKILL.md) — Find candidate meeting times from supplied schedules without sending invitations.
+- [local-kpi-report-builder](skills/local-kpi-report-builder/SKILL.md) — Produce a reproducible KPI brief from local sources without querying a service.
