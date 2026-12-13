@@ -66,3 +66,7 @@ Cycle in progress: none at scaffold.
 ### v0.7 | Cycle complete
 - prompt-route-evaluator — Develop positive and negative routing fixtures without pretending they ran
 - snapshot-delta-brief — Brief only verified changes between comparable snapshots
+
+### v0.8 | Cycle complete
+- timeline-reconciler — Separate occurrence from observation and avoid false event ordering
+- rubric-calibrator — Separate mandatory gates, missing evidence and subjective scores

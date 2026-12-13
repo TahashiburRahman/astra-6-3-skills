@@ -1,0 +1,12 @@
+{
+  "name": "astra-lab-local",
+  "interface": {"displayName": "Astra Skills Lab"},
+  "plugins": [
+    {
+      "name": "astra-skills-lab",
+      "source": {"source": "local", "path": "./"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}

@@ -7,3 +7,5 @@
 2026-12-13T07:38:14Z | v0.5 | Picked a non-mutating rename dry run and a user-facing delivery check. Both favor verification before claims. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T07:39:01Z | v0.6 | Picked a shape-only import guard and a verification triage skill to help limited-time work without exposing sample records. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T07:40:04Z | v0.7 | Picked two ways to stop overclaiming after a small change: trigger boundary fixtures and comparison of dated snapshots. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T07:40:55Z | Packaging | v0.7 portable manifest installed in a clean Codex CLI profile with only its two new skills. Root-local marketplace source also installed a synthetic fixture. No live model routing was tested.
+2026-12-13T07:40:55Z | v0.8 | Picked timestamp reconciliation and rubric calibration. Included the isolated-tested root marketplace recipe. | Scoped structure, manifest and included local fixture tests PASS.

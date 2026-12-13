@@ -29,3 +29,7 @@
 ## v0.7
 - Added prompt-route-evaluator: Develop positive and negative routing fixtures without pretending they ran.
 - Added snapshot-delta-brief: Brief only verified changes between comparable snapshots.
+
+## v0.8
+- Added timeline-reconciler: Separate occurrence from observation and avoid false event ordering.
+- Added rubric-calibrator: Separate mandatory gates, missing evidence and subjective scores.

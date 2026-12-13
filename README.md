@@ -39,3 +39,9 @@ Run the scoped checks with `python tools/check_cycle.py skills/<skill-name>` (Py
 ### v0.7
 - [prompt-route-evaluator](skills/prompt-route-evaluator/SKILL.md) — Develop positive and negative routing fixtures without pretending they ran
 - [snapshot-delta-brief](skills/snapshot-delta-brief/SKILL.md) — Brief only verified changes between comparable snapshots
+
+The repo also includes a private local marketplace entry. From the parent folder of a trusted clone run `codex plugin marketplace add ./astra-skills-lab`, then `codex plugin add astra-skills-lab@astra-lab-local` in a Codex CLI with plugin support. This is an opt-in local install; no accounts, connectors, or global publication are involved.
+
+### v0.8
+- [timeline-reconciler](skills/timeline-reconciler/SKILL.md) — Separate occurrence from observation and avoid false event ordering
+- [rubric-calibrator](skills/rubric-calibrator/SKILL.md) — Separate mandatory gates, missing evidence and subjective scores

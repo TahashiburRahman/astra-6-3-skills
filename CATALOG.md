@@ -29,3 +29,7 @@
 ## v0.7
 - [prompt-route-evaluator](skills/prompt-route-evaluator/SKILL.md) — Develop positive and negative routing fixtures without pretending they ran
 - [snapshot-delta-brief](skills/snapshot-delta-brief/SKILL.md) — Brief only verified changes between comparable snapshots
+
+## v0.8
+- [timeline-reconciler](skills/timeline-reconciler/SKILL.md) — Separate occurrence from observation and avoid false event ordering
+- [rubric-calibrator](skills/rubric-calibrator/SKILL.md) — Separate mandatory gates, missing evidence and subjective scores
