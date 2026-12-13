@@ -15,6 +15,8 @@ def check(root, files):
         path=(root/name).resolve()
         if not path.is_relative_to(root) or path.suffix.lower() not in (".md",".markdown"):
             raise ValueError("Markdown input must be inside root")
+        if not path.is_file():
+            raise ValueError("expected a regular Markdown input file")
         fence=None
         for i,line in enumerate(path.read_text(encoding="utf-8").splitlines(),1):
             f=FENCE.match(line)

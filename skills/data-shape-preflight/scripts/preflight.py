@@ -50,6 +50,8 @@ def main():
     p.add_argument("--delimiter", choices=DIALECTS, default="comma")
     args = p.parse_args()
     try:
+        if not args.file.is_file():
+            raise ValueError("expected a regular input file")
         with args.file.open(encoding="utf-8-sig", newline="") as source:
             result = audit(source, DIALECTS[args.delimiter])
     except (OSError, UnicodeError, ValueError, csv.Error) as err:

@@ -69,6 +69,8 @@ def main():
     p.add_argument("--max-line",type=positive)
     a = p.parse_args()
     try:
+        if not a.file.is_file():
+            raise ValueError("expected a regular input file")
         report = check(a.file.read_text(encoding="utf-8-sig"),a.max_cps,a.max_line)
     except (OSError,ValueError) as err:
         p.exit(2,f"Error: {err}\n")

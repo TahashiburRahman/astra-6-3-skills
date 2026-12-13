@@ -5,7 +5,11 @@ import vm from 'node:vm';
 
 const html = fs.readFileSync(new URL('../skills/system-flow-explainer/assets/image-update-flow.html', import.meta.url), 'utf8');
 assert.equal((html.match(/<script>/g) || []).length, 1);
-assert.doesNotMatch(html, /\b(?:src|href)\s*=\s*["'](?:https?:)?\/\//i);
+assert.match(html, /http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"/);
+assert.doesNotMatch(html, /\b(?:src|srcset|href|action|poster)\s*=|@import\b|\burl\s*\(/i);
+assert.equal((html.match(/<button type="button"/g) || []).length, 7);
+assert.match(html, /button:focus-visible[^{}]*\{outline:3px solid var\(--sky\);outline-offset:3px\}/);
+assert.match(html, /id="announcement" role="status" aria-live="polite"/);
 assert.doesNotMatch(html, /\b(?:fetch|XMLHttpRequest|WebSocket|EventSource)\b/);
 class Element {
   attributes = new Map();
@@ -33,21 +37,33 @@ const figures = Array.from({length: 2}, () => {
 const document = {getElementById: (k) => ids[k], querySelectorAll: (q) =>
   q === '[data-step]' ? steps : figures};
 vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/)[1], {document}, {timeout: 1000});
+const old = 'Original: Hill path', replacement = 'Replacement: Quiet coast';
 const expectState = (step, draft, site) => {
   assert.equal(ids.progress.textContent, `Step ${step + 1} of 4`);
   assert.equal(ids['draft-state'].textContent, draft);
   assert.equal(ids['public-state'].textContent, site);
   assert.deepEqual(steps.map((el, i) => el.attributes.has('aria-current') ? i : null)
     .filter(i => i !== null), [step]);
-  assert.ok(ids.announcement.textContent.includes(site));
+  assert.ok(ids.announcement.textContent.includes(`Draft: ${draft}. Public page: ${site}.`));
+  assert.equal(ids.previous.disabled, step === 0);
+  assert.equal(ids.next.disabled, step === 3);
+  for (const [i, caption] of [draft, site].entries()) {
+    assert.equal(figures[i].querySelector('.sky').attributes.get('fill'),
+      caption === old ? '#b1d9d0' : '#b9d9fb');
+  }
 };
-const old = 'Original: Hill path', replacement = 'Replacement: Quiet coast';
-steps[0].click(); expectState(0, old, old); assert.ok(ids.previous.disabled);
+steps[0].click(); expectState(0, old, old);
+ids.previous.click(); expectState(0, old, old);
 steps[1].click(); expectState(1, replacement, old);
 ids.next.click(); expectState(2, replacement, old);
 ids.next.click(); expectState(3, replacement, replacement);
-assert.ok(ids.next.disabled); assert.equal(focused, steps[3]);
+assert.equal(focused, steps[3]);
+ids.next.click(); expectState(3, replacement, replacement);
 ids.previous.click(); expectState(2, replacement, old);
+ids.previous.click(); expectState(1, replacement, old);
+ids.previous.click(); expectState(0, old, old);
+assert.equal(focused, steps[0]);
+steps[3].click(); expectState(3, replacement, replacement);
 ids.restart.click(); expectState(0, old, old);
 assert.equal(focused, steps[0]);
-console.log('PASS offline explainer state, focus handlers, and external-resource check (DOM test double)');
+console.log('PASS offline explainer transitions, SVG/caption states, focus handlers, and static offline checks (DOM test double, not a browser)');

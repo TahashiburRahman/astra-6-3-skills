@@ -56,8 +56,10 @@ def main():
     parser.add_argument("file", type=Path)
     args = parser.parse_args()
     try:
+        if not args.file.is_file():
+            raise ValueError("expected a regular input file")
         result = summarize(json.loads(args.file.read_text(encoding="utf-8")))
-    except (OSError, ValueError) as err:
+    except (OSError, ValueError, RecursionError) as err:
         parser.exit(2, f"Error: {err}\n")
     print(json.dumps(result, indent=2))
     return int(result["disposition"] == "hold")

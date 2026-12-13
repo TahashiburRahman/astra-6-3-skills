@@ -72,8 +72,10 @@ def main():
     parser.add_argument("file", type=Path)
     args = parser.parse_args()
     try:
+        if not args.file.is_file():
+            raise ValueError("expected a regular input file")
         result = build(json.loads(args.file.read_text(encoding="utf-8")))
-    except (OSError, ValueError, OverflowError) as exc:
+    except (OSError, ValueError, OverflowError, RecursionError) as exc:
         parser.exit(2, f"Error: {exc}\n")
     print(json.dumps(result, indent=2))
 

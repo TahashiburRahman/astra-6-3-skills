@@ -54,8 +54,10 @@ def main():
     parser.add_argument("file", type=Path)
     args = parser.parse_args()
     try:
+        if not args.file.is_file():
+            raise ValueError("expected a regular input file")
         report = plan(json.loads(args.file.read_text(encoding="utf-8")))
-    except (OSError, ValueError) as exc:
+    except (OSError, ValueError, RecursionError) as exc:
         parser.exit(2, f"Error: {exc}\n")
     print(json.dumps(report, indent=2))
     return int(any(item["status"] != "fit" for item in report.values()))

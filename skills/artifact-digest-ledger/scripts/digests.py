@@ -38,7 +38,7 @@ def main():
     a=p.parse_args()
     try:
         result=digest(a.root.resolve(strict=True),a.files)
-    except (OSError,ValueError) as err:
+    except (OSError,ValueError,RuntimeError) as err:
         p.exit(2,f"Error: {err}\n")
     print(json.dumps(result,indent=2))
 
