@@ -100,3 +100,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - visual-direction-brief — Translate a mood into specific production choices and proof checks
 - ui-state-matrix — Verify critical transitions, recovery and keyboard or touch behavior
 - responsive-layout-audit — Find where real content breaks across viewport and container widths
+
+### v0.14 | Cycle complete
+- photo-retouch-proof — Correct photos non-destructively and verify the actual export
+- rough-cut-diagnostic — Find the smallest video edit that restores comprehension
+- motion-graphics-cue-sheet — Plan readable motion timing and a steady fallback

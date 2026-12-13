@@ -55,3 +55,8 @@
 - Added visual-direction-brief: Translate a mood into specific production choices and proof checks.
 - Added ui-state-matrix: Verify critical transitions, recovery and keyboard or touch behavior.
 - Added responsive-layout-audit: Find where real content breaks across viewport and container widths.
+
+## v0.14
+- Added photo-retouch-proof: Correct photos non-destructively and verify the actual export.
+- Added rough-cut-diagnostic: Find the smallest video edit that restores comprehension.
+- Added motion-graphics-cue-sheet: Plan readable motion timing and a steady fallback.

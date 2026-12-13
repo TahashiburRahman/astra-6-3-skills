@@ -69,3 +69,8 @@ Council inspiration: [team-attention/agent-council](https://github.com/team-atte
 - [visual-direction-brief](skills/visual-direction-brief/SKILL.md) — Translate a mood into specific production choices and proof checks
 - [ui-state-matrix](skills/ui-state-matrix/SKILL.md) — Verify critical transitions, recovery and keyboard or touch behavior
 - [responsive-layout-audit](skills/responsive-layout-audit/SKILL.md) — Find where real content breaks across viewport and container widths
+
+### v0.14
+- [photo-retouch-proof](skills/photo-retouch-proof/SKILL.md) — Correct photos non-destructively and verify the actual export
+- [rough-cut-diagnostic](skills/rough-cut-diagnostic/SKILL.md) — Find the smallest video edit that restores comprehension
+- [motion-graphics-cue-sheet](skills/motion-graphics-cue-sheet/SKILL.md) — Plan readable motion timing and a steady fallback
