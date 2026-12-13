@@ -324,3 +324,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - csv-import-preview — Design imports that show proposed changes before mutating records.
 - archive-soft-delete-lifecycle — Define archive restore and purge semantics before implementing deletion.
 - file-format-signature-routing — Route files by trustworthy format evidence and reject ambiguity safely.
+
+### v0.60 | Cycle complete
+- runtime-capability-negotiation — Design explicit feature detection and usable degradation.
+- cli-stream-contract — Keep machine output, user diagnostics and exit outcomes predictable.
+- configuration-example-sync — Prevent examples from drifting away from declared config behavior.

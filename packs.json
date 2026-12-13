@@ -28,7 +28,10 @@
       "transactional-event-handoff",
       "csv-import-preview",
       "archive-soft-delete-lifecycle",
-      "file-format-signature-routing"
+      "file-format-signature-routing",
+      "runtime-capability-negotiation",
+      "cli-stream-contract",
+      "configuration-example-sync"
     ]
   },
   "astra-defensive-review": {

@@ -315,3 +315,8 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [csv-import-preview](skills/csv-import-preview/SKILL.md) — Design imports that show proposed changes before mutating records.
 - [archive-soft-delete-lifecycle](skills/archive-soft-delete-lifecycle/SKILL.md) — Define archive restore and purge semantics before implementing deletion.
 - [file-format-signature-routing](skills/file-format-signature-routing/SKILL.md) — Route files by trustworthy format evidence and reject ambiguity safely.
+
+### v0.60
+- [runtime-capability-negotiation](skills/runtime-capability-negotiation/SKILL.md) — Design explicit feature detection and usable degradation.
+- [cli-stream-contract](skills/cli-stream-contract/SKILL.md) — Keep machine output, user diagnostics and exit outcomes predictable.
+- [configuration-example-sync](skills/configuration-example-sync/SKILL.md) — Prevent examples from drifting away from declared config behavior.

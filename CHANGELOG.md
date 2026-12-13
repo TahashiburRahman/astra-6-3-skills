@@ -279,3 +279,8 @@
 - Added csv-import-preview: Design imports that show proposed changes before mutating records..
 - Added archive-soft-delete-lifecycle: Define archive restore and purge semantics before implementing deletion..
 - Added file-format-signature-routing: Route files by trustworthy format evidence and reject ambiguity safely..
+
+## v0.60
+- Added runtime-capability-negotiation: Design explicit feature detection and usable degradation..
+- Added cli-stream-contract: Keep machine output, user diagnostics and exit outcomes predictable..
+- Added configuration-example-sync: Prevent examples from drifting away from declared config behavior..
