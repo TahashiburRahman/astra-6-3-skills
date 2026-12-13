@@ -1,4 +1,6 @@
-# Coverage map: free, local-first skills
+# Coverage map: Astra Skills Lab v2.2
+
+Current release: 200 distinct skills and 13 themed definitions, plus the all-in-one bundle. v2.2 adds 50 software-development workflows covering frontend, API contracts, persistence, compatibility, deployment, and observability. The development sections below record earlier coverage snapshots.
 
 This compares workflow families, not every third-party skill. It is not a claim of being the largest catalog or having complete coverage. Skills here are original implementations. No other projects' code or instructions were imported.
 

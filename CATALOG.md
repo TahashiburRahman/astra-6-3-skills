@@ -1,4 +1,6 @@
-# Skill catalog
+# Skill catalog · v2.2
+
+200 distinct skills. The headings below record when each skill was added, not its current version.
 
 ## v0.1
 - [claim-source-matrix](skills/claim-source-matrix/SKILL.md) — Audit decision-relevant claims without overstating what sources prove

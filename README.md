@@ -1,10 +1,14 @@
-# Astra Skills Lab
+# Astra Skills Lab v2.2
 
 A private, skills-only Codex plugin for everyday tasks where the default answer is easy to get subtly wrong. No connectors, no hooks, no telemetry. Example data is fictional.
+
+[Download v2.2](https://github.com/TahashiburRahman/astra-skills-lab/releases/tag/v2.2) (private repository). Version 2.2.0 includes 200 distinct skills, 13 themed plugin definitions, and the all-in-one bundle.
 
 ## Use the skills
 
 Each folder in [skills/](skills/) is a standard Codex skill. To try one in a trusted local project, copy that folder into the project's `.agents/skills/` and invoke it by name (for example, `$claim-source-matrix`). To distribute them together, use the root `plugin.json` as the plugin package. See [OpenAI's plugin packaging guide](https://developers.openai.com/plugins/build/plugins) for local marketplace setup. This repository is not published to the public Plugins Directory.
+
+For a one-off demo in a regular ChatGPT chat, paste the contents of a single skill’s `SKILL.md` and ask ChatGPT to follow it for your task. This does not install the plugin or make its local scripts available. Native skill uploading in ChatGPT is limited to [eligible workspaces](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 Run the scoped checks with `python tools/check_cycle.py skills/<skill-name>` (PyYAML required for the validator only). Scripted skills use the Python standard library. Structural checks and deterministic fixtures do not measure model answer quality.
 
@@ -85,7 +89,7 @@ Council inspiration: [team-attention/agent-council](https://github.com/team-atte
 
 ## Development batch
 
-Versions after v0.16 are untagged development milestones. Hourly checkpoints may reach main; that does not make them releases. From v0.29 onward, runtime checks were deferred during authoring. The code and skills are MIT-licensed with no paid add-ons; normal host usage limits still apply.
+The v0.17–v0.74 entries below are untagged development checkpoints. v2.2 is the current tagged release. Runtime and installation checks were deferred during authoring from v0.29 onward. The code and skills are MIT-licensed with no paid add-ons; normal host usage limits still apply.
 
 ### v0.17
 - [error-to-workflow-check](skills/error-to-workflow-check/SKILL.md) — Turn a verified mistake into a narrow, testable safeguard
