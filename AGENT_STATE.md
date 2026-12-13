@@ -36,3 +36,8 @@ Cycle in progress: none at scaffold.
 - saturation-stop-rule — detect diminishing returns during open-ended review
 
 ## Release ledger
+
+### v0.1 | Cycle complete
+- claim-source-matrix — Audit decision-relevant claims without overstating what sources prove
+- ambiguity-cartographer — Resolve an unclear request with a check that changes the next action
+- handoff-checkpointer — Resume long work without repeating uncertain external actions

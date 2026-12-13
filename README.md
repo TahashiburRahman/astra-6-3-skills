@@ -9,3 +9,8 @@ Each folder in [skills/](skills/) is a standard Codex skill. To try one in a tru
 Run the scoped checks with `python tools/check_cycle.py skills/<skill-name>` (PyYAML required for the validator only). Scripted skills use the Python standard library. Structural checks and deterministic fixtures do not measure model answer quality.
 
 ## Release index
+
+### v0.1
+- [claim-source-matrix](skills/claim-source-matrix/SKILL.md) — Audit decision-relevant claims without overstating what sources prove
+- [ambiguity-cartographer](skills/ambiguity-cartographer/SKILL.md) — Resolve an unclear request with a check that changes the next action
+- [handoff-checkpointer](skills/handoff-checkpointer/SKILL.md) — Resume long work without repeating uncertain external actions
