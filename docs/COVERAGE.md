@@ -55,3 +55,22 @@ Development v0.31–v0.32 adds original local-first counterparts for product spe
 Development v0.33 adds campaign evidence planning, bookkeeping exception lists, and contract clause matrices. The latter two support human review, not legal/accounting decisions or posting. No external accounts or paid APIs.
 
 Development v0.34 adds role onboarding, capacity planning, and small-business job intake. No employee ranking, access changes, staffing actions, or customer commitments are automated.
+
+### Owner-supplied business categories: development v0.35
+
+| Family | Local-first work now represented | Deliberate boundary / remaining gap |
+|---|---|---|
+| Sales | Discovery and call prep | No CRM, automatic outreach or full forecasting |
+| Marketing | Campaign framing, measurable evidence, creator repurposing | No ad account, SEO crawl or campaign scheduling |
+| Product | Feature specs and research themes | No external backlog or customer study |
+| Legal | Clause extraction and qualified review questions | No legal opinion, negotiation or signing |
+| Finance | Reconciliation exceptions, spreadsheet formula audit | No accounting decisions, postings, tax or advising |
+| Support | Ticket priority and reply fact-check | No ticket actions or sends |
+| People | Role onboarding | No employment decisions or ranking |
+| Operations | Runbooks and capacity scenarios | No vendor contact or deployment |
+| Productivity | Commitment triage, deadlines and handoffs | No unrequested automation or memory changes |
+| Enterprise search | Cross-export and local text search | No live connector access |
+| Small business | Job intake and local business bundle | No commitments, pricing authorization or payments |
+| Research | Evidence extraction for safe observational studies | No genomics engineering, target selection or clinical advice |
+
+This is first-pass workflow coverage, not parity with proprietary products. These authoring milestones were not exercised on real business data or external services.

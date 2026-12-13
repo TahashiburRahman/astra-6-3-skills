@@ -200,3 +200,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - onboarding-role-checklist — Create role-based onboarding milestones with approval gates
 - capacity-scenario-board — Compare workload to constrained operating capacity by time window
 - small-business-job-intake — Create a bounded work order and expose scope changes before commitment
+
+### v0.35 | Cycle complete
+- task-commitment-triage — Turn notes into a clear list without inventing commitments
+- cross-export-answer — Answer across supplied files while preserving scope and source provenance
+- literature-evidence-extract — Extract comparable evidence from safe observational literature

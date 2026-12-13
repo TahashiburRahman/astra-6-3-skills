@@ -155,3 +155,8 @@
 - Added onboarding-role-checklist: Create role-based onboarding milestones with approval gates.
 - Added capacity-scenario-board: Compare workload to constrained operating capacity by time window.
 - Added small-business-job-intake: Create a bounded work order and expose scope changes before commitment.
+
+## v0.35
+- Added task-commitment-triage: Turn notes into a clear list without inventing commitments.
+- Added cross-export-answer: Answer across supplied files while preserving scope and source provenance.
+- Added literature-evidence-extract: Extract comparable evidence from safe observational literature.

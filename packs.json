@@ -117,5 +117,19 @@
       "claim-source-matrix",
       "draft-fact-lock"
     ]
+  },
+  "astra-small-business-workbench": {
+    "description": "Local sales, support, marketing, intake, and review preparation for small teams.",
+    "skills": [
+      "sales-call-prep",
+      "support-ticket-triage",
+      "support-reply-factcheck",
+      "campaign-evidence-brief",
+      "small-business-job-intake",
+      "process-runbook-capture",
+      "reconciliation-exception-list",
+      "contract-clause-matrix",
+      "task-commitment-triage"
+    ]
   }
 }

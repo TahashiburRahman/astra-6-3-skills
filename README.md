@@ -179,3 +179,8 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 - [onboarding-role-checklist](skills/onboarding-role-checklist/SKILL.md) — Create role-based onboarding milestones with approval gates
 - [capacity-scenario-board](skills/capacity-scenario-board/SKILL.md) — Compare workload to constrained operating capacity by time window
 - [small-business-job-intake](skills/small-business-job-intake/SKILL.md) — Create a bounded work order and expose scope changes before commitment
+
+### v0.35
+- [task-commitment-triage](skills/task-commitment-triage/SKILL.md) — Turn notes into a clear list without inventing commitments
+- [cross-export-answer](skills/cross-export-answer/SKILL.md) — Answer across supplied files while preserving scope and source provenance
+- [literature-evidence-extract](skills/literature-evidence-extract/SKILL.md) — Extract comparable evidence from safe observational literature
