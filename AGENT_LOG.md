@@ -21,3 +21,4 @@
 2026-12-13T08:35:24Z | Owner stopped incremental publication. Local development starts at v0.16. One development-only batch push is scheduled at 18:55 Dhaka.
 2026-12-13T08:35:24Z | Development setup shell quoting failed before writing files; restarted the scaffold with a heredoc. No remote writes.
 2026-12-13T08:35:24Z | v0.17 | Built assistant workflow improvement, audio editing, and defensive dependency review locally. An Astra 6.3 worker drafted the independent audio lane. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T08:36:19Z | v0.18 | Added four themed plug-in bundle definitions and a deterministic standard-layout packager. Four synthetic tests covered archive members, manifest, license, repeatability, symlink refusal and no overwrites. | Scoped structure, manifest and included local fixture tests PASS.

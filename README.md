@@ -91,3 +91,10 @@ Versions after v0.16 are tested development milestones, not released versions. T
 - [error-to-workflow-check](skills/error-to-workflow-check/SKILL.md) — Turn a verified mistake into a narrow, testable safeguard
 - [audio-dialogue-edit](skills/audio-dialogue-edit/SKILL.md) — Improve recorded speech without changing meaning or fabricating words
 - [dependency-trust-notes](skills/dependency-trust-notes/SKILL.md) — Review package provenance and permissions before adopting a dependency
+
+### Optional themed plugin bundles
+
+The original Astra Skills Lab plugin still includes all skills. For a smaller install, use the Developer Workbench, Defensive Review, Visual Production, or Council and Evaluation bundle. From a GitHub checkout with its MIT LICENSE, run `python tools/build_packs.py --out ./local-build`; omit bundle names to build all four or supply specific names from [packs.json](packs.json). Each archive has the host manifest at its root. Extract it into a separate plugin folder and use a local marketplace to install it. Normal host limits apply.
+
+### v0.18
+- [plugin-bundle-preflight](skills/plugin-bundle-preflight/SKILL.md) — Prove a skill bundle is scoped, portable, and loadable without overstating tests

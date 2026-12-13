@@ -73,3 +73,6 @@
 - [error-to-workflow-check](skills/error-to-workflow-check/SKILL.md) — Turn a verified mistake into a narrow, testable safeguard
 - [audio-dialogue-edit](skills/audio-dialogue-edit/SKILL.md) — Improve recorded speech without changing meaning or fabricating words
 - [dependency-trust-notes](skills/dependency-trust-notes/SKILL.md) — Review package provenance and permissions before adopting a dependency
+
+## v0.18
+- [plugin-bundle-preflight](skills/plugin-bundle-preflight/SKILL.md) — Prove a skill bundle is scoped, portable, and loadable without overstating tests

@@ -73,3 +73,6 @@
 - Added error-to-workflow-check: Turn a verified mistake into a narrow, testable safeguard.
 - Added audio-dialogue-edit: Improve recorded speech without changing meaning or fabricating words.
 - Added dependency-trust-notes: Review package provenance and permissions before adopting a dependency.
+
+## v0.18
+- Added plugin-bundle-preflight: Prove a skill bundle is scoped, portable, and loadable without overstating tests.

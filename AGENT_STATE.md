@@ -118,3 +118,6 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - error-to-workflow-check — Turn a verified mistake into a narrow, testable safeguard
 - audio-dialogue-edit — Improve recorded speech without changing meaning or fabricating words
 - dependency-trust-notes — Review package provenance and permissions before adopting a dependency
+
+### v0.18 | Cycle complete
+- plugin-bundle-preflight — Prove a skill bundle is scoped, portable, and loadable without overstating tests

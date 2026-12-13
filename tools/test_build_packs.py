@@ -1,0 +1,56 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
+import json
+import unittest
+
+from build_packs import package_entries, write_pack
+
+
+class Bundles(unittest.TestCase):
+    def setUp(self):
+        self.temp=TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root=Path(self.temp.name)
+        for name in ("included","excluded"):
+            path=self.root/"skills"/name
+            path.mkdir(parents=True)
+            (path/"SKILL.md").write_text(name)
+            (path/".local-secret-mock.txt").write_text("fake")
+        (self.root/"VERSION").write_text("0.18.0\n")
+        (self.root/"LICENSE").write_text("synthetic license fixture")
+        self.spec={"description":"A fictional tool pack","skills":["included"]}
+
+    def test_exact_allowlist_manifest_license_and_reproducibility(self):
+        entries=package_entries(self.root,"astra-test",self.spec)
+        a,b=(self.root/name for name in ("a.zip","b.zip"))
+        write_pack(a,entries)
+        write_pack(b,entries)
+        self.assertEqual(a.read_bytes(),b.read_bytes())
+        with ZipFile(a) as z:
+            self.assertEqual(z.namelist(),["LICENSE","plugin.json","skills/included/SKILL.md"])
+            self.assertEqual(json.loads(z.read("plugin.json"))["version"],"0.18.0")
+            self.assertIn(b"license",z.read("LICENSE"))
+
+    def test_reject_missing_license_and_unlisted_paths(self):
+        with self.assertRaises(ValueError):
+            package_entries(self.root,"astra-test",{**self.spec,"skills":["../other"]})
+        (self.root/"LICENSE").unlink()
+        with self.assertRaises(ValueError):
+            package_entries(self.root,"astra-test",self.spec)
+
+    def test_symlink_refused(self):
+        (self.root/"skills"/"included"/"outside.txt").symlink_to(self.root/"VERSION")
+        with self.assertRaises(ValueError):
+            package_entries(self.root,"astra-test",self.spec)
+
+    def test_no_overwrite(self):
+        out=self.root/"existing.zip"
+        out.write_text("preserve")
+        with self.assertRaises(FileExistsError):
+            write_pack(out,{})
+        self.assertEqual(out.read_text(),"preserve")
+
+
+if __name__=="__main__":
+    unittest.main()
