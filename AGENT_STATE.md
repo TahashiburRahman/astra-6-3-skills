@@ -141,3 +141,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - alt-text-for-purpose — Write image alternatives that serve the actual page context
 - api-contract-diff — Identify compatibility breaks from local schemas and fixtures
 - content-series-map — Structure a multi-part series by what the audience can practice next
+
+### v0.23 | Cycle complete
+- local-corpus-find — Retrieve exact source passages from approved local text files
+- offline-pdf-text-triage — Extract or verify PDF text locally and flag OCR uncertainty
+- local-media-probe — Check export metadata locally without a hosted inspection API

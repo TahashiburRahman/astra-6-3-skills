@@ -29,3 +29,5 @@ This compares workflow families, not every third-party skill. It is not a claim 
 - **Development v0.21:** Added color contrast math, keyboard-only audit, and design-token mapping. Full accessibility conformance and assistive-technology behavior require separate validation.
 
 - **Development v0.22:** Added context-specific text alternatives, offline API compatibility checks and creator learning sequences.
+
+- **Development v0.23:** Added offline corpus search, PDF text triage and local media probing. Public source references identify optional engines; no third-party code was copied.

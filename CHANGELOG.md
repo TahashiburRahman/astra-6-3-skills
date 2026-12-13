@@ -96,3 +96,8 @@
 - Added alt-text-for-purpose: Write image alternatives that serve the actual page context.
 - Added api-contract-diff: Identify compatibility breaks from local schemas and fixtures.
 - Added content-series-map: Structure a multi-part series by what the audience can practice next.
+
+## v0.23
+- Added local-corpus-find: Retrieve exact source passages from approved local text files.
+- Added offline-pdf-text-triage: Extract or verify PDF text locally and flag OCR uncertainty.
+- Added local-media-probe: Check export metadata locally without a hosted inspection API.

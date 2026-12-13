@@ -96,3 +96,8 @@
 - [alt-text-for-purpose](skills/alt-text-for-purpose/SKILL.md) — Write image alternatives that serve the actual page context
 - [api-contract-diff](skills/api-contract-diff/SKILL.md) — Identify compatibility breaks from local schemas and fixtures
 - [content-series-map](skills/content-series-map/SKILL.md) — Structure a multi-part series by what the audience can practice next
+
+## v0.23
+- [local-corpus-find](skills/local-corpus-find/SKILL.md) — Retrieve exact source passages from approved local text files
+- [offline-pdf-text-triage](skills/offline-pdf-text-triage/SKILL.md) — Extract or verify PDF text locally and flag OCR uncertainty
+- [local-media-probe](skills/local-media-probe/SKILL.md) — Check export metadata locally without a hosted inspection API
