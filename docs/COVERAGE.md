@@ -35,3 +35,7 @@ This compares workflow families, not every third-party skill. It is not a claim 
 - **Development v0.24:** Added vector export checks, defensive redaction proof, and offline Markdown local-link preflight.
 
 - **Development v0.25–v0.26:** Added release risk mapping, test coverage reduction, artifact receipts, interview and production planning, and a sixth editorial/research plugin pack.
+
+## Open-catalog gap pass
+
+[Anthropic's marketplace manifest](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) calls out browser testing, procedural art, theme styling and office/media workflows. Use these as family-level prompts only. Development v0.27 adds an original local browser-flow counterpart and separate CI log and container-build checks. No hosted connector needed for these workflows.

@@ -161,3 +161,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - interview-to-draft — Shape an interview into an accurate narrative without invented quotes
 - shot-list-from-script — Reuse existing footage and prioritize needed pickup shots
 - media-delivery-matrix — Keep media variants and proof requirements distinct through handoff
+
+### v0.27 | Cycle complete
+- ci-failure-triage — Find actionable failure evidence in supplied CI logs
+- container-build-rehearsal — Validate a trusted local build without deployment or network changes
+- browser-flow-proof — Verify an owned local app through observable functional assertions

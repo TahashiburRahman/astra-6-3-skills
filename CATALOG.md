@@ -116,3 +116,8 @@
 - [interview-to-draft](skills/interview-to-draft/SKILL.md) — Shape an interview into an accurate narrative without invented quotes
 - [shot-list-from-script](skills/shot-list-from-script/SKILL.md) — Reuse existing footage and prioritize needed pickup shots
 - [media-delivery-matrix](skills/media-delivery-matrix/SKILL.md) — Keep media variants and proof requirements distinct through handoff
+
+## v0.27
+- [ci-failure-triage](skills/ci-failure-triage/SKILL.md) — Find actionable failure evidence in supplied CI logs
+- [container-build-rehearsal](skills/container-build-rehearsal/SKILL.md) — Validate a trusted local build without deployment or network changes
+- [browser-flow-proof](skills/browser-flow-proof/SKILL.md) — Verify an owned local app through observable functional assertions

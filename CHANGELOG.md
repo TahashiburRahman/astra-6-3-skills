@@ -116,3 +116,8 @@
 - Added interview-to-draft: Shape an interview into an accurate narrative without invented quotes.
 - Added shot-list-from-script: Reuse existing footage and prioritize needed pickup shots.
 - Added media-delivery-matrix: Keep media variants and proof requirements distinct through handoff.
+
+## v0.27
+- Added ci-failure-triage: Find actionable failure evidence in supplied CI logs.
+- Added container-build-rehearsal: Validate a trusted local build without deployment or network changes.
+- Added browser-flow-proof: Verify an owned local app through observable functional assertions.
