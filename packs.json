@@ -25,7 +25,10 @@
       "compatibility-version-ladder",
       "module-boundary-carve",
       "logging-redaction-design",
-      "transactional-event-handoff"
+      "transactional-event-handoff",
+      "csv-import-preview",
+      "archive-soft-delete-lifecycle",
+      "file-format-signature-routing"
     ]
   },
   "astra-defensive-review": {

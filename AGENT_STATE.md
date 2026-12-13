@@ -319,3 +319,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - module-boundary-carve — Choose a module seam based on independent behavior and change ownership.
 - logging-redaction-design — Preserve diagnostic context without logging raw payloads or secrets.
 - transactional-event-handoff — Plan a durable handoff between committed state and asynchronous event delivery.
+
+### v0.59 | Cycle complete
+- csv-import-preview — Design imports that show proposed changes before mutating records.
+- archive-soft-delete-lifecycle — Define archive restore and purge semantics before implementing deletion.
+- file-format-signature-routing — Route files by trustworthy format evidence and reject ambiguity safely.

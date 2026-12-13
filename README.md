@@ -310,3 +310,8 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [module-boundary-carve](skills/module-boundary-carve/SKILL.md) — Choose a module seam based on independent behavior and change ownership.
 - [logging-redaction-design](skills/logging-redaction-design/SKILL.md) — Preserve diagnostic context without logging raw payloads or secrets.
 - [transactional-event-handoff](skills/transactional-event-handoff/SKILL.md) — Plan a durable handoff between committed state and asynchronous event delivery.
+
+### v0.59
+- [csv-import-preview](skills/csv-import-preview/SKILL.md) — Design imports that show proposed changes before mutating records.
+- [archive-soft-delete-lifecycle](skills/archive-soft-delete-lifecycle/SKILL.md) — Define archive restore and purge semantics before implementing deletion.
+- [file-format-signature-routing](skills/file-format-signature-routing/SKILL.md) — Route files by trustworthy format evidence and reject ambiguity safely.
