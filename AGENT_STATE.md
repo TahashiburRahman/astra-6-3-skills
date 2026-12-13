@@ -91,3 +91,7 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 
 ### v0.11 | Cycle complete
 - council-review — Resolve important disagreements with independent lenses and evidence-weighted synthesis
+
+### v0.12 | Cycle complete
+- skill-improvement-loop — Test a candidate skill against its baseline before proposing promotion
+- agent-brief-builder — Create reusable bounded worker roles without paid add-ons

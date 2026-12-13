@@ -46,3 +46,7 @@
 
 ## v0.11
 - [council-review](skills/council-review/SKILL.md) — Resolve important disagreements with independent lenses and evidence-weighted synthesis
+
+## v0.12
+- [skill-improvement-loop](skills/skill-improvement-loop/SKILL.md) — Test a candidate skill against its baseline before proposing promotion
+- [agent-brief-builder](skills/agent-brief-builder/SKILL.md) — Create reusable bounded worker roles without paid add-ons

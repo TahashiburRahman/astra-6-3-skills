@@ -46,3 +46,7 @@
 
 ## v0.11
 - Added council-review: Resolve important disagreements with independent lenses and evidence-weighted synthesis.
+
+## v0.12
+- Added skill-improvement-loop: Test a candidate skill against its baseline before proposing promotion.
+- Added agent-brief-builder: Create reusable bounded worker roles without paid add-ons.
