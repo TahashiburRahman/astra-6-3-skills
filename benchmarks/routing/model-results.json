@@ -1,0 +1,44 @@
+{
+  "skills": 150,
+  "source_counts": {
+    "benchmark-authored": 409,
+    "example + clarification": 15,
+    "example verbatim (outer quotes removed)": 26
+  },
+  "positives": {
+    "total": 450,
+    "top1": 447,
+    "top3": 447,
+    "abstain": 3
+  },
+  "near_misses": {
+    "total": 300,
+    "unique_queries": 200,
+    "correct_neighbor": 300,
+    "false_anchor": 0,
+    "other_skill": 0,
+    "abstain": 0
+  },
+  "collisions": [
+    {
+      "expected": "artifact-digest-ledger",
+      "predicted": null,
+      "count": 1,
+      "example": "Make a checksum receipt for two fictional ZIPs."
+    },
+    {
+      "expected": "interview-to-draft",
+      "predicted": null,
+      "count": 1,
+      "example": "Write the opening from a fictional baker who said ‘we nearly doubled orders.’"
+    },
+    {
+      "expected": "offline-pdf-text-triage",
+      "predicted": null,
+      "count": 1,
+      "example": "Find the expiry condition on page 3 of a fictional certificate."
+    }
+  ],
+  "false_anchor_examples": [],
+  "mode": "external-predictions"
+}

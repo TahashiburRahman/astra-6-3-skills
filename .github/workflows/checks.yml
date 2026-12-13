@@ -17,7 +17,7 @@ jobs:
       - run: python -m pip install PyYAML==6.0.3
       - run: python tools/check_cycle.py skills
       - run: |
-          find tools skills -type f -name 'test_*.py' ! -path 'tools/test_build_packs.py' -print0 |
+          find tools skills benchmarks -type f -name 'test_*.py' ! -path 'tools/test_build_packs.py' -print0 |
             sort -z | xargs -0 -r -n 1 python
       - run: python tools/test_build_packs.py
       - run: node tools/check_offline_explainer.mjs

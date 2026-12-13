@@ -1,0 +1,524 @@
+{
+  "cases": 18,
+  "repeats_per_arm": 3,
+  "responses": 162,
+  "arms": {
+    "none": {
+      "run_means": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "overall_mean": 100.0,
+      "population_sd": 0.0
+    },
+    "generic": {
+      "run_means": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "overall_mean": 100.0,
+      "population_sd": 0.0
+    },
+    "skill": {
+      "run_means": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "overall_mean": 100.0,
+      "population_sd": 0.0
+    }
+  },
+  "did_not_beat_generic": [
+    "minimum-diff-proof",
+    "data-join-cardinality",
+    "handoff-checkpointer",
+    "minimum-diff-proof",
+    "minimal-regression-case",
+    "patch-review-triage",
+    "ci-failure-triage",
+    "migration-rehearsal",
+    "rollback-compatibility-gate",
+    "data-shape-preflight",
+    "output-contract-check",
+    "spreadsheet-formula-audit",
+    "crosstab-audit",
+    "claim-source-matrix",
+    "deadline-backplan",
+    "first-screen-evidence",
+    "ui-state-matrix",
+    "decision-expiry"
+  ],
+  "per_case": [
+    {
+      "id": "R01",
+      "skill": "minimum-diff-proof",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "R02",
+      "skill": "data-join-cardinality",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "R03",
+      "skill": "handoff-checkpointer",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C01",
+      "skill": "minimum-diff-proof",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C02",
+      "skill": "minimal-regression-case",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C03",
+      "skill": "patch-review-triage",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C04",
+      "skill": "ci-failure-triage",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C05",
+      "skill": "migration-rehearsal",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C06",
+      "skill": "rollback-compatibility-gate",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C07",
+      "skill": "data-shape-preflight",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "C08",
+      "skill": "output-contract-check",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P01",
+      "skill": "spreadsheet-formula-audit",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P02",
+      "skill": "crosstab-audit",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P03",
+      "skill": "claim-source-matrix",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P04",
+      "skill": "deadline-backplan",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P05",
+      "skill": "first-screen-evidence",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P06",
+      "skill": "ui-state-matrix",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    },
+    {
+      "id": "P07",
+      "skill": "decision-expiry",
+      "scores": {
+        "none": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "generic": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "skill": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "means": {
+        "none": 100.0,
+        "generic": 100.0,
+        "skill": 100.0
+      }
+    }
+  ]
+}

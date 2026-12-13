@@ -23,3 +23,30 @@ Four fresh fictional tasks were run in three conditions: no skill, prior skill t
 The revised answers passed 4/4 at 80/100, with zero critical flags. The prior answers also passed these clearer cases. That matters: the original low scores weren't proof the earlier skills were unusable. This small text-only retest does not demonstrate general model superiority or replace an artifact-level test.
 
 The Data Join Cardinality description was normalized to the repository's trigger format. The full validator now passes for all 207 skill directories and the root manifest.
+
+## v3 Remastered: repeated objective comparison
+
+```sh
+python tools/hard_benchmark.py prepare --work ./benchmark-inputs
+python tools/hard_benchmark.py score --work benchmarks/hard/runs --repeats 3
+```
+
+Eighteen new, independently sourced fictional tasks include a Python slice patch with six hidden-in-runner cases, a formula range and reference repair, join and CSV edge cases, and measured clipping and hit interception. The exact-answer scorer and all nine run files are in [benchmarks/hard](../benchmarks/hard). Preparing inputs does not call a model. The recorded run used separate agent sessions for each arm and repeat, with no score keys supplied to the runners. The skill arm saw the relevant entry and field guide, not the benchmark answers. Runners could calculate from the synthetic inputs; they did not run the supplied artifacts. The scorer executed the restricted Python slice expression over six cases.
+
+| Condition | Three run means | Overall mean | Population SD across run means |
+| --- | --- | ---: | ---: |
+| No skill | 100 / 100 / 100 | 100 | 0 |
+| Generic verification instruction | 100 / 100 / 100 | 100 | 0 |
+| Astra skill | 100 / 100 / 100 | 100 | 0 |
+
+Total: 162 answers. **No skill beat the generic baseline on this instrument.** The new fixtures are objectively checkable and were repeated, but all arms saturated the measure. This establishes correct outputs for these cases, not that skill text improved them. Answers with omitted real-world steps can still score highly if those steps were not measured. No Claude Code or cross-model run was performed.
+
+Mark these tested skills for **discriminating task rework**, not evidence-free removal: `minimum-diff-proof`, `minimal-regression-case`, `patch-review-triage`, `ci-failure-triage`, `migration-rehearsal`, `rollback-compatibility-gate`, `data-shape-preflight`, `data-join-cardinality`, `output-contract-check`, `spreadsheet-formula-audit`, `crosstab-audit`, `claim-source-matrix`, `deadline-backplan`, `first-screen-evidence`, `ui-state-matrix`, `decision-expiry`, and `handoff-checkpointer`. A useful next experiment gives the agent an underspecified repo task and grades the changed artifact with hidden tests, without naming the checks in the prompt.
+
+## Routing on the 150-skill inventory
+
+The [routing fixtures and tools](../benchmarks/routing/README.md) cover 450 positive prompts (three per skill) and 300 directed near misses (using 200 distinct reused queries). The lexical baseline routed 249/450 top-1 and 323/450 top-3; for near misses it routed 136/300 to the intended neighbor, eight to the anchor that should not trigger, and 156 to other skills.
+
+A model-assisted routing run loaded all 150 descriptions and predicted up to three IDs on each blind prompt in three independent shards. It routed **447/450 top-1** and **447/450 top-3**; 3 abstained. For directed near misses: 300 to the intended neighbor, 0 to the wrong anchor, 0 to other skills, and 0 abstentions. This is one pass with supplied descriptions, not Codex automatic discovery telemetry.
+
+Observed model collisions (intended → selected): `artifact-digest-ledger` → `abstain` (1), `interview-to-draft` → `abstain` (1), `offline-pdf-text-triage` → `abstain` (1). See the complete [results](../benchmarks/routing/model-results.json).
