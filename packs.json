@@ -115,7 +115,10 @@
       "godot-map-graybox",
       "godot-scene-architecture",
       "godot-lighting-language",
-      "godot-frame-budget"
+      "godot-frame-budget",
+      "godot-save-shape-review",
+      "godot-input-context-map",
+      "godot-modular-room-kit"
     ]
   },
   "astra-product-and-operations": {

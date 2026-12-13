@@ -280,3 +280,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - batch-resume-checkpoint — Resume durable work units without trusting partial outputs.
 - encoding-loss-diagnosis — Tell recoverable decoding errors from irreversible loss.
 - dependency-removal-plan — Plan staged removal based on all actual uses.
+
+### v0.51 | Cycle complete
+- godot-save-shape-review — Plan resilient save records independent of scene-tree paths.
+- godot-input-context-map — Prevent one control from leaking across input contexts.
+- godot-modular-room-kit — Specify modular room connections and visual variations.

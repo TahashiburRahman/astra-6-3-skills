@@ -235,3 +235,8 @@
 - [batch-resume-checkpoint](skills/batch-resume-checkpoint/SKILL.md) — Resume durable work units without trusting partial outputs.
 - [encoding-loss-diagnosis](skills/encoding-loss-diagnosis/SKILL.md) — Tell recoverable decoding errors from irreversible loss.
 - [dependency-removal-plan](skills/dependency-removal-plan/SKILL.md) — Plan staged removal based on all actual uses.
+
+## v0.51
+- [godot-save-shape-review](skills/godot-save-shape-review/SKILL.md) — Plan resilient save records independent of scene-tree paths.
+- [godot-input-context-map](skills/godot-input-context-map/SKILL.md) — Prevent one control from leaking across input contexts.
+- [godot-modular-room-kit](skills/godot-modular-room-kit/SKILL.md) — Specify modular room connections and visual variations.

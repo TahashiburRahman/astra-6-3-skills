@@ -235,3 +235,8 @@
 - Added batch-resume-checkpoint: Resume durable work units without trusting partial outputs..
 - Added encoding-loss-diagnosis: Tell recoverable decoding errors from irreversible loss..
 - Added dependency-removal-plan: Plan staged removal based on all actual uses..
+
+## v0.51
+- Added godot-save-shape-review: Plan resilient save records independent of scene-tree paths..
+- Added godot-input-context-map: Prevent one control from leaking across input contexts..
+- Added godot-modular-room-kit: Specify modular room connections and visual variations..
