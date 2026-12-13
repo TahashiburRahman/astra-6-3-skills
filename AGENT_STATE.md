@@ -275,3 +275,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - disk-growth-forecaster — Estimate peak overlapping local storage rather than final size alone.
 - configuration-precedence-map — Trace configuration resolution through overrides and defaults.
 - schema-drift-translator — Map schema changes with explicit reversible conversions.
+
+### v0.50 | Cycle complete
+- batch-resume-checkpoint — Resume durable work units without trusting partial outputs.
+- encoding-loss-diagnosis — Tell recoverable decoding errors from irreversible loss.
+- dependency-removal-plan — Plan staged removal based on all actual uses.

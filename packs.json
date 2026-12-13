@@ -13,7 +13,10 @@
       "queue-replay-planner",
       "disk-growth-forecaster",
       "configuration-precedence-map",
-      "schema-drift-translator"
+      "schema-drift-translator",
+      "batch-resume-checkpoint",
+      "encoding-loss-diagnosis",
+      "dependency-removal-plan"
     ]
   },
   "astra-defensive-review": {

@@ -258,3 +258,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [disk-growth-forecaster](skills/disk-growth-forecaster/SKILL.md) — Estimate peak overlapping local storage rather than final size alone.
 - [configuration-precedence-map](skills/configuration-precedence-map/SKILL.md) — Trace configuration resolution through overrides and defaults.
 - [schema-drift-translator](skills/schema-drift-translator/SKILL.md) — Map schema changes with explicit reversible conversions.
+
+### v0.50
+- [batch-resume-checkpoint](skills/batch-resume-checkpoint/SKILL.md) — Resume durable work units without trusting partial outputs.
+- [encoding-loss-diagnosis](skills/encoding-loss-diagnosis/SKILL.md) — Tell recoverable decoding errors from irreversible loss.
+- [dependency-removal-plan](skills/dependency-removal-plan/SKILL.md) — Plan staged removal based on all actual uses.

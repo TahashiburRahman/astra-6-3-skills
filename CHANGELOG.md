@@ -230,3 +230,8 @@
 - Added disk-growth-forecaster: Estimate peak overlapping local storage rather than final size alone..
 - Added configuration-precedence-map: Trace configuration resolution through overrides and defaults..
 - Added schema-drift-translator: Map schema changes with explicit reversible conversions..
+
+## v0.50
+- Added batch-resume-checkpoint: Resume durable work units without trusting partial outputs..
+- Added encoding-loss-diagnosis: Tell recoverable decoding errors from irreversible loss..
+- Added dependency-removal-plan: Plan staged removal based on all actual uses..
