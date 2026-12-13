@@ -338,3 +338,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 ### v0.62 | Cycle complete
 - immutable-value-normalizer — Separate display representations from safe canonical identities.
 - client-retry-budget — Bound retries to reduce hangs and avoid repeating non-idempotent operations.
+
+### v0.63 | Cycle complete
+- intrinsic-space-reservation — Reserve correct space for lazy media and fallbacks.
+- hydration-parity-trace — Find the smallest cause of inconsistent initial rendering.
+- live-announcement-design — Design useful status announcements without repeated speech.

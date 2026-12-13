@@ -293,3 +293,8 @@
 ## v0.62
 - Added immutable-value-normalizer: Separate display representations from safe canonical identities..
 - Added client-retry-budget: Bound retries to reduce hangs and avoid repeating non-idempotent operations..
+
+## v0.63
+- Added intrinsic-space-reservation: Reserve correct space for lazy media and fallbacks..
+- Added hydration-parity-trace: Find the smallest cause of inconsistent initial rendering..
+- Added live-announcement-design: Design useful status announcements without repeated speech..

@@ -293,3 +293,8 @@
 ## v0.62
 - [immutable-value-normalizer](skills/immutable-value-normalizer/SKILL.md) — Separate display representations from safe canonical identities.
 - [client-retry-budget](skills/client-retry-budget/SKILL.md) — Bound retries to reduce hangs and avoid repeating non-idempotent operations.
+
+## v0.63
+- [intrinsic-space-reservation](skills/intrinsic-space-reservation/SKILL.md) — Reserve correct space for lazy media and fallbacks.
+- [hydration-parity-trace](skills/hydration-parity-trace/SKILL.md) — Find the smallest cause of inconsistent initial rendering.
+- [live-announcement-design](skills/live-announcement-design/SKILL.md) — Design useful status announcements without repeated speech.

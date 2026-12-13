@@ -36,7 +36,10 @@
       "structured-export-contract",
       "permission-state-ui-contract",
       "immutable-value-normalizer",
-      "client-retry-budget"
+      "client-retry-budget",
+      "intrinsic-space-reservation",
+      "hydration-parity-trace",
+      "live-announcement-design"
     ]
   },
   "astra-defensive-review": {
