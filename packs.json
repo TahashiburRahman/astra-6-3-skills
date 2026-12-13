@@ -1,18 +1,63 @@
 {
   "astra-developer-workbench": {
     "description": "Debugging, patch review, schema preflight, and release verification for developers.",
-    "skills": ["minimal-regression-case", "patch-review-triage", "data-shape-preflight", "benchmark-truth-label", "output-contract-check", "plugin-bundle-preflight"]
+    "skills": [
+      "minimal-regression-case",
+      "patch-review-triage",
+      "data-shape-preflight",
+      "benchmark-truth-label",
+      "output-contract-check",
+      "plugin-bundle-preflight"
+    ]
   },
   "astra-defensive-review": {
     "description": "Read-only review of authorized code, redacted configuration, and dependency provenance.",
-    "skills": ["secure-defaults-review", "configuration-drift-audit", "dependency-trust-notes", "output-contract-check"]
+    "skills": [
+      "secure-defaults-review",
+      "configuration-drift-audit",
+      "dependency-trust-notes",
+      "output-contract-check"
+    ]
   },
   "astra-visual-production": {
     "description": "Commercial and creative visual production from concept through delivery proof.",
-    "skills": ["visual-direction-brief", "responsive-layout-audit", "ui-state-matrix", "photo-retouch-proof", "rough-cut-diagnostic", "caption-timing-preflight", "audio-dialogue-edit", "motion-graphics-cue-sheet", "print-handoff-preflight", "protected-crop-planner", "illustration-continuity-board", "creator-angle-workbench", "creator-repurpose-kit"]
+    "skills": [
+      "visual-direction-brief",
+      "responsive-layout-audit",
+      "ui-state-matrix",
+      "photo-retouch-proof",
+      "rough-cut-diagnostic",
+      "caption-timing-preflight",
+      "audio-dialogue-edit",
+      "motion-graphics-cue-sheet",
+      "print-handoff-preflight",
+      "protected-crop-planner",
+      "illustration-continuity-board",
+      "creator-angle-workbench",
+      "creator-repurpose-kit"
+    ]
   },
   "astra-council-and-evaluation": {
     "description": "Scope worker roles, compare independent reviews and evaluate candidate skills.",
-    "skills": ["council-review", "agent-brief-builder", "skill-improvement-loop", "error-to-workflow-check", "prompt-route-evaluator", "rubric-calibrator", "handoff-checkpointer"]
+    "skills": [
+      "council-review",
+      "agent-brief-builder",
+      "skill-improvement-loop",
+      "error-to-workflow-check",
+      "prompt-route-evaluator",
+      "rubric-calibrator",
+      "handoff-checkpointer"
+    ]
+  },
+  "astra-office-and-data": {
+    "description": "Proof documents, audit formulas, plan decks, and verify the source data.",
+    "skills": [
+      "document-structure-proof",
+      "spreadsheet-formula-audit",
+      "presentation-storyboard",
+      "data-shape-preflight",
+      "crosstab-audit",
+      "output-contract-check"
+    ]
   }
 }

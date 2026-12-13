@@ -81,3 +81,8 @@
 - Added migration-rehearsal: Verify a migration and its rollback on a disposable synthetic copy.
 - Added asset-provenance-ledger: Track source, license evidence and unknowns for creative assets.
 - Added reproducible-demo-brief: Give reviewers a version-pinned demo they can replay independently.
+
+## v0.20
+- Added document-structure-proof: Check structure and layout in the actual delivery export.
+- Added spreadsheet-formula-audit: Trace critical formulas and compare them with simple independent calculations.
+- Added presentation-storyboard: Build a timed deck around the audience decision and visible evidence.

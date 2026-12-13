@@ -81,3 +81,8 @@
 - [migration-rehearsal](skills/migration-rehearsal/SKILL.md) — Verify a migration and its rollback on a disposable synthetic copy
 - [asset-provenance-ledger](skills/asset-provenance-ledger/SKILL.md) — Track source, license evidence and unknowns for creative assets
 - [reproducible-demo-brief](skills/reproducible-demo-brief/SKILL.md) — Give reviewers a version-pinned demo they can replay independently
+
+## v0.20
+- [document-structure-proof](skills/document-structure-proof/SKILL.md) — Check structure and layout in the actual delivery export
+- [spreadsheet-formula-audit](skills/spreadsheet-formula-audit/SKILL.md) — Trace critical formulas and compare them with simple independent calculations
+- [presentation-storyboard](skills/presentation-storyboard/SKILL.md) — Build a timed deck around the audience decision and visible evidence

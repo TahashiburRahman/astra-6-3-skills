@@ -126,3 +126,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - migration-rehearsal — Verify a migration and its rollback on a disposable synthetic copy
 - asset-provenance-ledger — Track source, license evidence and unknowns for creative assets
 - reproducible-demo-brief — Give reviewers a version-pinned demo they can replay independently
+
+### v0.20 | Cycle complete
+- document-structure-proof — Check structure and layout in the actual delivery export
+- spreadsheet-formula-audit — Trace critical formulas and compare them with simple independent calculations
+- presentation-storyboard — Build a timed deck around the audience decision and visible evidence

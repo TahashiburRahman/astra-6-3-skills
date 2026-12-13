@@ -1,0 +1,27 @@
+# Coverage map: free, local-first skills
+
+This compares workflow families, not every third-party skill. It is not a claim of being the largest catalog or having complete coverage. Skills here are original implementations. No other projects' code or instructions were imported.
+
+## Public references for coverage research
+
+- [OpenAI Codex Skills Catalog](https://github.com/openai/skills): examples of native skill packaging and practical workflows.
+- [Anthropic public skills catalog](https://github.com/anthropics/skills): comparable high-level examples across office, creative, and development work.
+- [Agent Council](https://github.com/team-attention/agent-council): one parallel-review pattern, implemented here without external agent CLIs.
+
+## Coverage at development v0.20
+
+| Family | Original workflows present | Good gaps to fill |
+|---|---|---|
+| Programming and tests | Functional regression, patch triage, migration rehearsal | API contracts, release impact, test matrix |
+| Defensive engineering | Secure default review, redacted config drift, dependency trust | Secure logging practices, defensive records, backup proof |
+| Front-end and accessibility | UI transition matrix, responsive layout audit | Keyboard navigation audit, contrast calculator |
+| Graphic and print | Responsive crop geometry, design brief, print proof, illustration continuity | Vector handoff, design tokens |
+| Video, photo and audio | Rough-cut review, caption timing, retouch, dialogue and motion | Color handoff, asset export delivery |
+| Creator and writing | Angles, repurposing, fact preservation, asset provenance | Content series, interview-to-draft |
+| Data and office | Crosstab, data shape, formula review, document proof and presentation storyboard | PDF redaction verification, chart choice, joins |
+| Research and decisions | Claim evidence, timelines, ambiguity, expiring decisions | Search plan, decision constraints, source conflict |
+| Learning | Contrastive tutoring | Retrieval practice, code reading |
+| Agent workflows | Council, agent briefs, handoff, error checks, candidate skill testing | Independence audits, routing conflict triage |
+| Delivery and packaging | Output contract, benchmark labels, reproducible demo, plugin preflight | Platform test matrix, evidence archive |
+
+**Cost boundary:** Every package is skills-only and needs no separate API key or paid add-on. Some optional steps use local software and an AI host's normal access or usage limits. No requirement to install or use third-party agents.
