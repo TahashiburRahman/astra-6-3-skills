@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>How a page image update works · Astra Skills Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#10181a;--panel:#172326;--border:#385256;--paper:#f0f6f1;--muted:#b9ceca;--mint:#8ef2bf;--sky:#a8dcff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font:1rem/1.5 system-ui,sans-serif}
+main{width:min(64rem,100% - 2rem);margin:2.5rem auto 4rem}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.06;max-width:18ch;margin:.6rem 0 1rem;letter-spacing:-.04em}
+.eyebrow{color:var(--mint);font-size:.82rem;letter-spacing:.12em;font-weight:700;text-transform:uppercase}
+.lede{max-width:55ch;color:var(--muted)}
+nav{margin:1.5rem 0}
+ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem}
+button{min-height:44px;background:var(--panel);color:var(--paper);border:1px solid var(--border);border-radius:.65rem;padding:.65rem .85rem;font:inherit;cursor:pointer;text-align:left}
+button[aria-current="step"]{background:var(--mint);color:#10271e;border-color:var(--mint);font-weight:750}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+button:disabled{opacity:.52;cursor:default}
+li button{width:100%}
+.stage{border:1px solid var(--border);border-radius:1rem;background:var(--panel);padding:clamp(1rem,3vw,1.65rem)}
+.stage h2{font-size:1.48rem;margin-bottom:.4rem}
+.stage p{color:var(--muted);max-width:62ch}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.15rem 0}
+figure{margin:0;border:1px solid var(--border);border-radius:.8rem;overflow:hidden}
+svg{display:block;width:100%;height:auto}
+figcaption{padding:.75rem}
+figcaption strong{display:block}
+figcaption span{color:var(--muted);font-size:.92rem}
+.actions{display:flex;gap:.65rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.actions div{display:flex;gap:.55rem}
+.footnote{font-size:.88rem;margin-top:1rem;color:var(--muted)}
+@media(max-width:37rem){main{margin-top:1.5rem}ol{grid-template-columns:repeat(2,minmax(0,1fr))}.compare{gap:.55rem}figcaption{padding:.55rem}li button{padding:.6rem}}
+@media(max-width:25rem){.compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">Astra Skills Lab / Offline explainer</p>
+<h1>When does a new page image go live?</h1>
+<p class="lede">Step through a fictional page editor. Watch the draft and public page side by side to see why previewing a change is not the same as publishing it.</p>
+</header>
+<nav aria-label="Walkthrough steps">
+<ol>
+<li><button type="button" data-step="0" aria-controls="stage" aria-current="step">1. Choose</button></li>
+<li><button type="button" data-step="1" aria-controls="stage">2. Edit draft</button></li>
+<li><button type="button" data-step="2" aria-controls="stage">3. Preview</button></li>
+<li><button type="button" data-step="3" aria-controls="stage">4. Publish</button></li>
+</ol>
+</nav>
+<section class="stage" id="stage" aria-labelledby="step-title">
+<p id="progress" class="eyebrow">Step 1 of 4</p>
+<h2 id="step-title">Choose a replacement</h2>
+<p id="explanation">The media library holds a new picture. Choosing it alone does not change the draft or what visitors see.</p>
+<div class="compare">
+<figure>
+<svg viewBox="0 0 340 155" aria-hidden="true" focusable="false"><rect class="sky" width="340" height="155" fill="#b1d9d0"/><circle class="sun" cx="253" cy="46" r="23" fill="#f0c879"/><path class="ridge" d="M0 129L87 51l51 60 41-34 54 51 40-30 67 37v20H0z" fill="#345c51"/></svg>
+<figcaption><strong>Editor draft</strong><span id="draft-state">Original: Hill path</span></figcaption>
+</figure>
+<figure>
+<svg viewBox="0 0 340 155" aria-hidden="true" focusable="false"><rect class="sky" width="340" height="155" fill="#b1d9d0"/><circle class="sun" cx="253" cy="46" r="23" fill="#f0c879"/><path class="ridge" d="M0 129L87 51l51 60 41-34 54 51 40-30 67 37v20H0z" fill="#345c51"/></svg>
+<figcaption><strong>Public page</strong><span id="public-state">Original: Hill path</span></figcaption>
+</figure>
+</div>
+<p id="announcement" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+<div class="actions">
+<div><button type="button" id="previous" disabled>Back</button><button type="button" id="next">Next: Edit draft</button></div>
+<button type="button" id="restart">Start over</button>
+</div>
+<noscript><p>Summary: choose an image, edit the draft, preview it, then publish. The public picture changes only after publish in this example.</p></noscript>
+</section>
+<p class="footnote">Illustrative only. No real site, upload, storage, or network calls. Actual editor behavior depends on the product.</p>
+</main>
+<script>
+(() => {
+  const states = [
+    ["Choose a replacement", "The media library holds a new picture. Choosing it alone does not change the draft or what visitors see.", false, false],
+    ["Change the image in the draft", "The draft now points to the new image. The public page still shows the original.", true, false],
+    ["Preview before publishing", "Check the new picture and layout in the draft. If anything looks wrong, go back. The public page is still unchanged.", true, false],
+    ["Publish the verified change", "Publishing copies the approved draft to the public page in this simplified example. In a real editor, verify the live page separately.", true, true]
+  ];
+  const labels = ["Choose", "Edit draft", "Preview", "Publish"];
+  const sketches = document.querySelectorAll("figure svg");
+  const buttons = Array.from(document.querySelectorAll("[data-step]"));
+  const $ = (id) => document.getElementById(id);
+  let step = 0;
+  function picture(index, changed) {
+    const sketch = sketches[index];
+    sketch.querySelector(".sky").setAttribute("fill", changed ? "#b9d9fb" : "#b1d9d0");
+    sketch.querySelector(".sun").setAttribute("fill", changed ? "#f6ab9d" : "#f0c879");
+    sketch.querySelector(".ridge").setAttribute("fill", changed ? "#365d83" : "#345c51");
+    sketch.querySelector(".ridge").setAttribute("d", changed ?
+      "M0 107q58-33 117 0t112 0 111 0v48H0z" : "M0 129L87 51l51 60 41-34 54 51 40-30 67 37v20H0z");
+    return changed ? "Replacement: Quiet coast" : "Original: Hill path";
+  }
+  function show(index) {
+    step = Math.max(0, Math.min(states.length - 1, index));
+    const [title, description, draftChanged, publicChanged] = states[step];
+    $("progress").textContent = `Step ${step+1} of ${states.length}`;
+    $("step-title").textContent = title;
+    $("explanation").textContent = description;
+    const draft = picture(0, draftChanged), published = picture(1, publicChanged);
+    $("draft-state").textContent = draft;
+    $("public-state").textContent = published;
+    $("announcement").textContent = `Step ${step+1}: ${title}. Draft: ${draft}. Public page: ${published}.`;
+    buttons.forEach((b, i) => i === step ? b.setAttribute("aria-current", "step") : b.removeAttribute("aria-current"));
+    $("previous").disabled = step === 0;
+    $("next").disabled = step === 3;
+    $("next").textContent = step === 3 ? "Complete" : `Next: ${labels[step+1]}`;
+  }
+  buttons.forEach(b => b.addEventListener("click", () => show(Number(b.dataset.step))));
+  $("previous").addEventListener("click", () => { show(step-1); if(step === 0) buttons[0].focus(); });
+  $("next").addEventListener("click", () => { show(step+1); if(step === 3) buttons[3].focus(); });
+  $("restart").addEventListener("click", () => { show(0); buttons[0].focus(); });
+})();
+</script>
+</body>
+</html>

@@ -84,3 +84,6 @@
 2026-12-13T10:44:35Z | v0.74 | Cover operational reliability, deployments, and observability. | Validation deferred at owner direction.
 
 2026-12-13T10:44:47Z | Authoring reopened at owner request and ended at 200 skills. Preserved milestone commits v0.56-v0.74 and set package version 2.2.0 for requested tag v2.2. Tests remained paused.
+
+## v2.3
+Compared seven public projects with v2.2 and filled seven distinct workflow gaps. Validated the new skill structures and manifest, archive integrity for 13 themed packs, and the explainer logic with a local DOM test double. No model head-to-head or native plugin install claimed.

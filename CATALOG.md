@@ -1,6 +1,6 @@
-# Skill catalog · v2.2
+# Skill catalog · v2.3
 
-200 distinct skills. The headings below record when each skill was added, not its current version.
+207 distinct skills. The headings below record when each skill was added, not its current version.
 
 ## v0.1
 - [claim-source-matrix](skills/claim-source-matrix/SKILL.md) — Audit decision-relevant claims without overstating what sources prove
@@ -349,3 +349,14 @@
 
 ## v0.74
 - [service-dependency-degradation](skills/service-dependency-degradation/SKILL.md) — Preserve core application behavior during dependency failures.
+
+
+## v2.3 additions
+
+- [system-flow-explainer](skills/system-flow-explainer/SKILL.md) — Build a self-contained interactive explainer with truthful state changes.
+- [first-screen-evidence](skills/first-screen-evidence/SKILL.md) — Gate the first screen with comparable evidence rather than generic style preferences.
+- [design-regression-contract](skills/design-regression-contract/SKILL.md) — Define testable design invariants and intentional exceptions before editing.
+- [minimum-diff-proof](skills/minimum-diff-proof/SKILL.md) — Prove that a narrow patch fully solves the request without overbuilding.
+- [skill-chain-dispatch](skills/skill-chain-dispatch/SKILL.md) — Compose a small sequence of verified handoffs without external automation.
+- [spec-decision-interview](skills/spec-decision-interview/SKILL.md) — Turn implementation-changing decisions into observable acceptance examples.
+- [defensive-finding-evidence](skills/defensive-finding-evidence/SKILL.md) — Make defensive review findings traceable, bounded, and ready for remediation.

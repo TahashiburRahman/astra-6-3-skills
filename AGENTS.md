@@ -1,6 +1,12 @@
 # Astra Skills Lab: guide for AI agents
 
-This repository contains 200 reusable workflows. Start with [CATALOG.md](CATALOG.md) to find a task by name or [docs/COVERAGE.md](docs/COVERAGE.md) to browse by topic. A skill lives in `skills/<name>/SKILL.md`; examples are in the same folder. Open the full skill and only the references relevant to the current task. Do not load the full catalog into a prompt.
+This repository contains 207 reusable workflows. Start with [CATALOG.md](CATALOG.md) to find a task by name or [docs/COVERAGE.md](docs/COVERAGE.md) to browse by topic. A skill lives in `skills/<name>/SKILL.md`; examples are in the same folder. Open the full skill and only the references relevant to the current task. Do not load the full catalog into a prompt.
+
+## Turn ideas into deliverables
+
+- Explain a process as a one-file interactive diagram: [system-flow-explainer](skills/system-flow-explainer/SKILL.md).
+- Fix a single behavior without widening the patch: [minimum-diff-proof](skills/minimum-diff-proof/SKILL.md).
+- Check the entry screen before redesigning a whole site: [first-screen-evidence](skills/first-screen-evidence/SKILL.md).
 
 ## Start here for Godot 4
 

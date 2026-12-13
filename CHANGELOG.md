@@ -352,3 +352,8 @@
 - Expanded the library from 150 to 200 distinct skills with 50 software-development workflows.
 - Added guidance for predictable APIs, accessible frontends, data consistency, rollout safety, and operational diagnostics.
 - No execution or installation testing performed in this authoring tranche.
+
+## v2.3
+- Seven new workflows and one downloadable, interactive single-file explainer.
+- Added first-screen checks, design regression contracts, minimal patch evidence, staged skill handoffs, decision interviews, and defensive finding evidence.
+- Kept all new workflows skill-only, without connectors or hooks. Updated the matching themed packs.

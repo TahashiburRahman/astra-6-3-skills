@@ -1,8 +1,14 @@
-# Astra Skills Lab v2.2
+# Astra Skills Lab v2.3
 
 An open-source, skills-only Codex plugin for everyday tasks where the default answer is easy to get subtly wrong. No connectors, no hooks, no telemetry. Example data is fictional.
 
-[Download v2.2](https://github.com/TahashiburRahman/astra-skills-lab/releases/tag/v2.2) on GitHub. Version 2.2.0 includes 200 distinct skills, 13 themed plugin definitions, and the all-in-one bundle.
+[Download v2.3](https://github.com/TahashiburRahman/astra-skills-lab/releases/tag/v2.3) on GitHub. Version 2.3.0 includes 207 distinct skills, 13 themed plugin definitions, and the all-in-one bundle.
+
+## Try v2.3
+
+Download [the example HTML file](skills/system-flow-explainer/assets/image-update-flow.html) and open it locally in a browser. It shows what changes in a fictional page editor before and after publish. It needs no API, installation, or network access.
+
+[Seven-repository comparison](docs/SKILL-COMPARISON.md) explains which gaps v2.3 filled and which comparisons have not been measured.
 
 ## Use the skills
 
@@ -91,7 +97,7 @@ Council inspiration: [team-attention/agent-council](https://github.com/team-atte
 
 ## Development batch
 
-The v0.17–v0.74 entries below are untagged development checkpoints. v2.2 is the current tagged release. Runtime and installation checks were deferred during authoring from v0.29 onward. The code and skills are MIT-licensed with no paid add-ons; normal host usage limits still apply.
+The v0.17–v0.74 entries below are untagged development checkpoints. v2.2 is the earlier 200-skill release. Many v0.29–v2.2 entries were authored while runtime and installation checks were paused; see the v2.3 release notes for separately verified work. The code and skills are MIT-licensed with no paid add-ons; normal host usage limits still apply.
 
 ### v0.17
 - [error-to-workflow-check](skills/error-to-workflow-check/SKILL.md) — Turn a verified mistake into a narrow, testable safeguard
@@ -391,4 +397,15 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [service-dependency-degradation](skills/service-dependency-degradation/SKILL.md) — Preserve core application behavior during dependency failures.
 
 ### v2.2: 200 skills
-Adds 50 software-development skills spanning frontend implementation, API contracts, persistence, compatibility, deployment, and observability. The catalog now has 200 distinct skills and 13 themed plugin definitions, plus the all-in-one bundle. Runtime and installation checks remained deferred. The v0.55 section above records an earlier checkpoint.
+Adds 50 software-development skills spanning frontend implementation, API contracts, persistence, compatibility, deployment, and observability. That release included 200 distinct skills and 13 themed plugin definitions, plus the all-in-one bundle. Runtime and installation checks remained deferred. The v0.55 section above records an earlier checkpoint.
+
+
+## v2.3 additions
+
+- [system-flow-explainer](skills/system-flow-explainer/SKILL.md) — Build a self-contained interactive explainer with truthful state changes.
+- [first-screen-evidence](skills/first-screen-evidence/SKILL.md) — Gate the first screen with comparable evidence rather than generic style preferences.
+- [design-regression-contract](skills/design-regression-contract/SKILL.md) — Define testable design invariants and intentional exceptions before editing.
+- [minimum-diff-proof](skills/minimum-diff-proof/SKILL.md) — Prove that a narrow patch fully solves the request without overbuilding.
+- [skill-chain-dispatch](skills/skill-chain-dispatch/SKILL.md) — Compose a small sequence of verified handoffs without external automation.
+- [spec-decision-interview](skills/spec-decision-interview/SKILL.md) — Turn implementation-changing decisions into observable acceptance examples.
+- [defensive-finding-evidence](skills/defensive-finding-evidence/SKILL.md) — Make defensive review findings traceable, bounded, and ready for remediation.

@@ -47,7 +47,7 @@ def package_entries(root, pack, spec):
                 continue
             if member.is_symlink():
                 raise ValueError(f"symlink in skill: {name}")
-            if member.is_file() and member.suffix.lower() in ALLOWED:
+            if member.is_file() and (member.suffix.lower() in ALLOWED or (member.suffix.lower() == ".html" and relative.parts[0] == "assets")):
                 entries[member.relative_to(root).as_posix()]=member.read_bytes()
         if f"skills/{name}/SKILL.md" not in entries:
             raise ValueError(f"missing entrypoint: {name}")

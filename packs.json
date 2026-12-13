@@ -66,7 +66,8 @@
       "graceful-shutdown-contract",
       "cache-freshness-contract",
       "rollback-compatibility-gate",
-      "service-dependency-degradation"
+      "service-dependency-degradation",
+      "minimum-diff-proof"
     ]
   },
   "astra-defensive-review": {
@@ -75,7 +76,8 @@
       "secure-defaults-review",
       "configuration-drift-audit",
       "dependency-trust-notes",
-      "output-contract-check"
+      "output-contract-check",
+      "defensive-finding-evidence"
     ]
   },
   "astra-visual-production": {
@@ -103,7 +105,9 @@
       "match-cut-field-plan",
       "silent-coverage-map",
       "symbol-family-grammar",
-      "type-only-hierarchy-test"
+      "type-only-hierarchy-test",
+      "first-screen-evidence",
+      "design-regression-contract"
     ]
   },
   "astra-council-and-evaluation": {
@@ -115,7 +119,8 @@
       "error-to-workflow-check",
       "prompt-route-evaluator",
       "rubric-calibrator",
-      "handoff-checkpointer"
+      "handoff-checkpointer",
+      "skill-chain-dispatch"
     ]
   },
   "astra-office-and-data": {
@@ -147,7 +152,8 @@
       "tiny-experiment-designer",
       "evidence-caption-writer",
       "chronology-with-unknowns",
-      "editorial-example-swap"
+      "editorial-example-swap",
+      "system-flow-explainer"
     ]
   },
   "astra-local-production": {
@@ -185,7 +191,8 @@
       "process-runbook-capture",
       "release-impact-map",
       "deadline-backplan",
-      "handoff-checkpointer"
+      "handoff-checkpointer",
+      "spec-decision-interview"
     ]
   },
   "astra-sales-and-support": {

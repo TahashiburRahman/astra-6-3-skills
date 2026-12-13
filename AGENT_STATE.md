@@ -395,3 +395,13 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 
 ### v2.2 | Owner-directed milestone
 - Authoring complete at 200 skills (50 additional software-development skills); package version 2.2.0.
+
+
+### v2.3 | Comparison-driven release
+- system-flow-explainer — Build a self-contained interactive explainer with truthful state changes.
+- first-screen-evidence — Gate the first screen with comparable evidence rather than generic style preferences.
+- design-regression-contract — Define testable design invariants and intentional exceptions before editing.
+- minimum-diff-proof — Prove that a narrow patch fully solves the request without overbuilding.
+- skill-chain-dispatch — Compose a small sequence of verified handoffs without external automation.
+- spec-decision-interview — Turn implementation-changing decisions into observable acceptance examples.
+- defensive-finding-evidence — Make defensive review findings traceable, bounded, and ready for remediation.
