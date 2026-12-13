@@ -195,3 +195,8 @@
 - [contact-sheet-storyline](skills/contact-sheet-storyline/SKILL.md) — Sequence photo essays without inventing chronology.
 - [mixed-light-shot-map](skills/mixed-light-shot-map/SKILL.md) — Plan mixed-light photography with an intentional color anchor.
 - [foley-material-audition](skills/foley-material-audition/SKILL.md) — Compare practical Foley materials against the action.
+
+## v0.43
+- [motif-variation-planner](skills/motif-variation-planner/SKILL.md) — Plan distinct variations that retain musical identity.
+- [audio-depth-storyboard](skills/audio-depth-storyboard/SKILL.md) — Design a sound scene with readable foreground and depth.
+- [match-cut-field-plan](skills/match-cut-field-plan/SKILL.md) — Prepare compatible framing and fallback coverage for a match cut.

@@ -240,3 +240,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - contact-sheet-storyline — Sequence photo essays without inventing chronology.
 - mixed-light-shot-map — Plan mixed-light photography with an intentional color anchor.
 - foley-material-audition — Compare practical Foley materials against the action.
+
+### v0.43 | Cycle complete
+- motif-variation-planner — Plan distinct variations that retain musical identity.
+- audio-depth-storyboard — Design a sound scene with readable foreground and depth.
+- match-cut-field-plan — Prepare compatible framing and fallback coverage for a match cut.

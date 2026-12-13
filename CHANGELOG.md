@@ -195,3 +195,8 @@
 - Added contact-sheet-storyline: Sequence photo essays without inventing chronology..
 - Added mixed-light-shot-map: Plan mixed-light photography with an intentional color anchor..
 - Added foley-material-audition: Compare practical Foley materials against the action..
+
+## v0.43
+- Added motif-variation-planner: Plan distinct variations that retain musical identity..
+- Added audio-depth-storyboard: Design a sound scene with readable foreground and depth..
+- Added match-cut-field-plan: Prepare compatible framing and fallback coverage for a match cut..
