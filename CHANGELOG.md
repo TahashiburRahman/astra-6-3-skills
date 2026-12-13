@@ -160,3 +160,8 @@
 - Added task-commitment-triage: Turn notes into a clear list without inventing commitments.
 - Added cross-export-answer: Answer across supplied files while preserving scope and source provenance.
 - Added literature-evidence-extract: Extract comparable evidence from safe observational literature.
+
+## v0.36
+- Added context-window-budget: Keep evidence small without dropping the facts that drive the next action.
+- Added existing-solution-scout: Check existing options against exact needs before rebuilding.
+- Added delegated-evidence-slice: Provide just enough authorized evidence for independent subagent work.

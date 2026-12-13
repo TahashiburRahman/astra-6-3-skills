@@ -41,3 +41,4 @@
 2026-12-13T09:42:25Z | v0.33 | Wrote separate campaign, bookkeeping, and contract issue-spotting workflows with human decisions retained. No external calls, no regulated recommendations. | Validation deferred at owner direction.
 2026-12-13T09:42:39Z | v0.34 | Filled people onboarding, operations capacity, and small-business work intake with local-first workflows. No hiring decisions, access provisioning or messages. | Validation deferred at owner direction.
 2026-12-13T09:42:59Z | v0.35 | Added personal task triage, permission-scoped export search, and non-sensitive open research appraisal. No connected accounts or dual-use biology workflows. | Validation deferred at owner direction.
+2026-12-13T09:55:12Z | v0.36 | Read ECC's public catalog for workflow gaps. Original prompt-level counterparts only, targeted to GPT-6.3 Astra in Codex; no hooks, installs, provider integrations or upstream source copied. | Validation deferred at owner direction.

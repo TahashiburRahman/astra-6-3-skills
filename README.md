@@ -184,3 +184,10 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 - [task-commitment-triage](skills/task-commitment-triage/SKILL.md) — Turn notes into a clear list without inventing commitments
 - [cross-export-answer](skills/cross-export-answer/SKILL.md) — Answer across supplied files while preserving scope and source provenance
 - [literature-evidence-extract](skills/literature-evidence-extract/SKILL.md) — Extract comparable evidence from safe observational literature
+
+**Target:** This lab is designed for GPT-6.3 Astra in Codex. Other hosts and models are outside this project’s compatibility scope.
+
+### v0.36
+- [context-window-budget](skills/context-window-budget/SKILL.md) — Keep evidence small without dropping the facts that drive the next action
+- [existing-solution-scout](skills/existing-solution-scout/SKILL.md) — Check existing options against exact needs before rebuilding
+- [delegated-evidence-slice](skills/delegated-evidence-slice/SKILL.md) — Provide just enough authorized evidence for independent subagent work

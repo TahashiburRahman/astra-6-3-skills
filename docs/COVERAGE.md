@@ -74,3 +74,7 @@ Development v0.34 adds role onboarding, capacity planning, and small-business jo
 | Research | Evidence extraction for safe observational studies | No genomics engineering, target selection or clinical advice |
 
 This is first-pass workflow coverage, not parity with proprietary products. These authoring milestones were not exercised on real business data or external services.
+
+## Astra 6.3-only target
+
+[affaan-m/ECC](https://github.com/affaan-m/ecc) documents research-first development, strategic context compaction, and iterative retrieval among its workflow families. Development v0.36 adds independently written, prompt-driven counterparts for local option scouting, context budgeting, and delegating evidence slices. No ECC hooks, installation, model switching, copied implementation, or compatibility promise for other platforms.
