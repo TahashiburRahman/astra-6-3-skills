@@ -18,3 +18,8 @@ Run the scoped checks with `python tools/check_cycle.py skills/<skill-name>` (Py
 ### v0.2
 - [crosstab-audit](skills/crosstab-audit/SKILL.md) — Catch strict pooled-rate reversals on comparable strata
 - [decision-expiry](skills/decision-expiry/SKILL.md) — State what would invalidate a recommendation and when to check
+
+### v0.3
+- [idea-collision-lab](skills/idea-collision-lab/SKILL.md) — Generate distinct ideas by transferring rules from other domains
+- [contrastive-tutor](skills/contrastive-tutor/SKILL.md) — Diagnose a misconception with a one-variable problem pair
+- [draft-fact-lock](skills/draft-fact-lock/SKILL.md) — Improve tone without changing claims or commitments

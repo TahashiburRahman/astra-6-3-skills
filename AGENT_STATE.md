@@ -45,3 +45,8 @@ Cycle in progress: none at scaffold.
 ### v0.2 | Cycle complete
 - crosstab-audit — Catch strict pooled-rate reversals on comparable strata
 - decision-expiry — State what would invalidate a recommendation and when to check
+
+### v0.3 | Cycle complete
+- idea-collision-lab — Generate distinct ideas by transferring rules from other domains
+- contrastive-tutor — Diagnose a misconception with a one-variable problem pair
+- draft-fact-lock — Improve tone without changing claims or commitments
