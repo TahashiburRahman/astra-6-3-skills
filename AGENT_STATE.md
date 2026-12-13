@@ -290,3 +290,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - sampling-sanity — Identify missing groups and selection bias before summarizing a sample.
 - missingness-pattern-map — Distinguish unknown, not applicable, and observed zero.
 - measurement-resolution-check — Prevent false precision in rounded or coarse measurements.
+
+### v0.53 | Cycle complete
+- evidence-caption-writer — Write captions that separate observation from explanation.
+- chronology-with-unknowns — Order supported events without inventing missing dates.
+- editorial-example-swap — Rewrite examples with fictional data and preserved reasoning.

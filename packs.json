@@ -94,7 +94,10 @@
       "shot-list-from-script",
       "content-series-map",
       "creator-angle-workbench",
-      "tiny-experiment-designer"
+      "tiny-experiment-designer",
+      "evidence-caption-writer",
+      "chronology-with-unknowns",
+      "editorial-example-swap"
     ]
   },
   "astra-local-production": {

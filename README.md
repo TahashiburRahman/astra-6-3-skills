@@ -273,3 +273,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [sampling-sanity](skills/sampling-sanity/SKILL.md) — Identify missing groups and selection bias before summarizing a sample.
 - [missingness-pattern-map](skills/missingness-pattern-map/SKILL.md) — Distinguish unknown, not applicable, and observed zero.
 - [measurement-resolution-check](skills/measurement-resolution-check/SKILL.md) — Prevent false precision in rounded or coarse measurements.
+
+### v0.53
+- [evidence-caption-writer](skills/evidence-caption-writer/SKILL.md) — Write captions that separate observation from explanation.
+- [chronology-with-unknowns](skills/chronology-with-unknowns/SKILL.md) — Order supported events without inventing missing dates.
+- [editorial-example-swap](skills/editorial-example-swap/SKILL.md) — Rewrite examples with fictional data and preserved reasoning.

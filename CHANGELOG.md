@@ -245,3 +245,8 @@
 - Added sampling-sanity: Identify missing groups and selection bias before summarizing a sample..
 - Added missingness-pattern-map: Distinguish unknown, not applicable, and observed zero..
 - Added measurement-resolution-check: Prevent false precision in rounded or coarse measurements..
+
+## v0.53
+- Added evidence-caption-writer: Write captions that separate observation from explanation..
+- Added chronology-with-unknowns: Order supported events without inventing missing dates..
+- Added editorial-example-swap: Rewrite examples with fictional data and preserved reasoning..
