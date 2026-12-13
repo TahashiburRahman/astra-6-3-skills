@@ -334,3 +334,7 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - interactive-upgrade-state — Define update progress and recovery with explicit state transitions.
 - structured-export-contract — Specify export grain, escaping, versions and parseable metadata.
 - permission-state-ui-contract — Represent consent, denial and revocation as distinct product states.
+
+### v0.62 | Cycle complete
+- immutable-value-normalizer — Separate display representations from safe canonical identities.
+- client-retry-budget — Bound retries to reduce hangs and avoid repeating non-idempotent operations.

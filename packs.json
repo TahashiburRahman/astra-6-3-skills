@@ -34,7 +34,9 @@
       "configuration-example-sync",
       "interactive-upgrade-state",
       "structured-export-contract",
-      "permission-state-ui-contract"
+      "permission-state-ui-contract",
+      "immutable-value-normalizer",
+      "client-retry-budget"
     ]
   },
   "astra-defensive-review": {

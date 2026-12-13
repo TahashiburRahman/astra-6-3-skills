@@ -289,3 +289,7 @@
 - Added interactive-upgrade-state: Define update progress and recovery with explicit state transitions..
 - Added structured-export-contract: Specify export grain, escaping, versions and parseable metadata..
 - Added permission-state-ui-contract: Represent consent, denial and revocation as distinct product states..
+
+## v0.62
+- Added immutable-value-normalizer: Separate display representations from safe canonical identities..
+- Added client-retry-budget: Bound retries to reduce hangs and avoid repeating non-idempotent operations..

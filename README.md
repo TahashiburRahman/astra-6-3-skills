@@ -325,3 +325,7 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [interactive-upgrade-state](skills/interactive-upgrade-state/SKILL.md) — Define update progress and recovery with explicit state transitions.
 - [structured-export-contract](skills/structured-export-contract/SKILL.md) — Specify export grain, escaping, versions and parseable metadata.
 - [permission-state-ui-contract](skills/permission-state-ui-contract/SKILL.md) — Represent consent, denial and revocation as distinct product states.
+
+### v0.62
+- [immutable-value-normalizer](skills/immutable-value-normalizer/SKILL.md) — Separate display representations from safe canonical identities.
+- [client-retry-budget](skills/client-retry-budget/SKILL.md) — Bound retries to reduce hangs and avoid repeating non-idempotent operations.
