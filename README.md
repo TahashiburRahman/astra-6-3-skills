@@ -287,3 +287,11 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 ### v0.55
 - [calendar-export-window-finder](skills/calendar-export-window-finder/SKILL.md) — Find candidate meeting times from supplied schedules without sending invitations.
 - [local-kpi-report-builder](skills/local-kpi-report-builder/SKILL.md) — Produce a reproducible KPI brief from local sources without querying a service.
+
+### 150-skill development milestone
+
+v0.55 reaches 150 distinct Codex skills and 13 themed plugin definitions, plus the all-in-one bundle. The catalog includes development, AI workflows, design and media, Godot, built environment, business, and data. Three standout workflows are Council Review for independent perspectives, Godot Map Graybox for playable layouts, and Drawing Reference Audit for evidence-backed coordination.
+
+The Local Catalog Alternatives pack covers editable campaign artboards, independent study paths, local CRM review, calendar-export scheduling, and static KPI reports. These are original offline counterparts inspired by the [public OpenAI plugin overview](https://openai.com/business/plugins/), not clones or replacements for live accounts, services, or the full catalog. No separate API or paid add-on is needed for these workflows; Codex access and its usual limits still apply.
+
+Authoring stopped at the requested cap. Runtime and installation tests remained paused; hourly checkpoints are not tagged releases.
