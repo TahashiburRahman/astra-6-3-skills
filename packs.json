@@ -59,7 +59,10 @@
       "aggregate-invariant-tests",
       "request-deadline-budget",
       "telemetry-label-budget",
-      "trace-gap-locator"
+      "trace-gap-locator",
+      "alert-action-contract",
+      "deploy-population-segmentation",
+      "feature-flag-retirement"
     ]
   },
   "astra-defensive-review": {

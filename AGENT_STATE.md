@@ -379,3 +379,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - request-deadline-budget — Distribute a single deadline across the downstream critical path.
 - telemetry-label-budget — Bound metric dimensions without losing useful splits.
 - trace-gap-locator — Locate likely instrumentation gaps without confusing absence with sampling.
+
+### v0.72 | Cycle complete
+- alert-action-contract — Design actionable alerts tied to user impact and recovery.
+- deploy-population-segmentation — Specify a rollout cohort and meaningful expansion gates.
+- feature-flag-retirement — Remove completed rollout branching safely and in the right order.

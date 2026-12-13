@@ -370,3 +370,8 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [request-deadline-budget](skills/request-deadline-budget/SKILL.md) — Distribute a single deadline across the downstream critical path.
 - [telemetry-label-budget](skills/telemetry-label-budget/SKILL.md) — Bound metric dimensions without losing useful splits.
 - [trace-gap-locator](skills/trace-gap-locator/SKILL.md) — Locate likely instrumentation gaps without confusing absence with sampling.
+
+### v0.72
+- [alert-action-contract](skills/alert-action-contract/SKILL.md) — Design actionable alerts tied to user impact and recovery.
+- [deploy-population-segmentation](skills/deploy-population-segmentation/SKILL.md) — Specify a rollout cohort and meaningful expansion gates.
+- [feature-flag-retirement](skills/feature-flag-retirement/SKILL.md) — Remove completed rollout branching safely and in the right order.

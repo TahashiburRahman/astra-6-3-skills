@@ -334,3 +334,8 @@
 - Added request-deadline-budget: Distribute a single deadline across the downstream critical path..
 - Added telemetry-label-budget: Bound metric dimensions without losing useful splits..
 - Added trace-gap-locator: Locate likely instrumentation gaps without confusing absence with sampling..
+
+## v0.72
+- Added alert-action-contract: Design actionable alerts tied to user impact and recovery..
+- Added deploy-population-segmentation: Specify a rollout cohort and meaningful expansion gates..
+- Added feature-flag-retirement: Remove completed rollout branching safely and in the right order..
