@@ -81,3 +81,10 @@ Cycle in progress: none at scaffold.
 - minimal-regression-case — Reduce a functional bug to a regression at the real entry point
 - secure-defaults-review — Audit authorized code for defensive policy invariants and least privilege
 - creator-angle-workbench — Find a source-backed hook and useful audience payoff
+
+Note: the five candidate lines immediately before v0.9 are backlog ideas, not shipped skills. Only entries below a version added by that cycle count.
+
+### v0.10 | Cycle complete
+- configuration-drift-audit — Compare allowed redacted settings and report drift without values
+- patch-review-triage — Prioritize observable correctness and compatibility risks in code reviews
+- creator-repurpose-kit — Adapt approved evidence across formats without strengthening claims

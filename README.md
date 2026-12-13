@@ -50,3 +50,8 @@ The repo also includes a private local marketplace entry. From the parent folder
 - [minimal-regression-case](skills/minimal-regression-case/SKILL.md) — Reduce a functional bug to a regression at the real entry point
 - [secure-defaults-review](skills/secure-defaults-review/SKILL.md) — Audit authorized code for defensive policy invariants and least privilege
 - [creator-angle-workbench](skills/creator-angle-workbench/SKILL.md) — Find a source-backed hook and useful audience payoff
+
+### v0.10
+- [configuration-drift-audit](skills/configuration-drift-audit/SKILL.md) — Compare allowed redacted settings and report drift without values
+- [patch-review-triage](skills/patch-review-triage/SKILL.md) — Prioritize observable correctness and compatibility risks in code reviews
+- [creator-repurpose-kit](skills/creator-repurpose-kit/SKILL.md) — Adapt approved evidence across formats without strengthening claims

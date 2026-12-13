@@ -38,3 +38,8 @@
 - Added minimal-regression-case: Reduce a functional bug to a regression at the real entry point.
 - Added secure-defaults-review: Audit authorized code for defensive policy invariants and least privilege.
 - Added creator-angle-workbench: Find a source-backed hook and useful audience payoff.
+
+## v0.10
+- Added configuration-drift-audit: Compare allowed redacted settings and report drift without values.
+- Added patch-review-triage: Prioritize observable correctness and compatibility risks in code reviews.
+- Added creator-repurpose-kit: Adapt approved evidence across formats without strengthening claims.
