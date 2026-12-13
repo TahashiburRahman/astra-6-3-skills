@@ -1,0 +1,38 @@
+Current version: 0.0.0 (see last release ledger block after initialization).
+Cycle in progress: none at scaffold.
+
+## Backlog (choose against the ledger)
+- claim-source-matrix — evidence support, contradictions and scope
+- ambiguity-cartographer — pick a discriminating check before interrupting
+- handoff-checkpointer — save resumable facts rather than transcript
+- crosstab-audit — detect denominator and aggregation errors
+- deadline-backplan — subtract real lead times from a fixed constraint
+- reversible-file-plan — dry-run collision-safe bulk rename plans
+- synthetic-fixture-forge — create minimum synthetic edge cases
+- decision-expiry — define conditions that invalidate a decision
+- changelog-for-humans — convert observable behavior, not commit titles
+- contrastive-tutor — isolate and repair one specific misconception
+- workflow-fallback-map — switch paths on state evidence
+- units-and-bases-check — distinguish percentages, points, and base values
+- dependency-slice — extract only what a handoff needs to execute
+- rubric-calibrator — distinguish pass/fail gates from taste
+- idea-collision-lab — combine two distant mechanisms without derivative output
+- negative-space-review — find what's missing without inflating scope
+- prompt-route-evaluator — test useful and negative trigger cases
+- output-contract-check — validate requirements at the actual delivery surface
+- assumption-auction — allocate verification effort by decision impact
+- message-load-editor — make one clear action visible at mobile width
+- sampling-sanity — expose selection and uneven observations
+- tiny-experiment-designer — formulate the smallest useful comparison
+- benchmark-truth-label — distinguish inputs, runs, and validated claims
+- draft-fact-lock — edit tone without quietly changing numbers or promises
+- timeline-reconciler — separate event, observation, and report dates
+- replay-ledger — separate completed action from attempted and unverifiable
+- snapshot-delta-brief — summarize changed decisions rather than all history
+- falsifiable-plan — define what outcome would make the plan wrong
+- data-shape-preflight — surface malformed or ambiguous tabular fields
+- meeting-decision-receipt — capture owners, next action and explicit dissent
+- analogue-transfer — borrow a mechanism with an explicit limit
+- saturation-stop-rule — detect diminishing returns during open-ended review
+
+## Release ledger
