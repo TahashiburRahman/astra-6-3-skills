@@ -362,3 +362,6 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [adapter-contract-fixtures](skills/adapter-contract-fixtures/SKILL.md) — Isolate provider representation at a tested adapter boundary.
 - [serialization-compatibility-probe](skills/serialization-compatibility-probe/SKILL.md) — Design format evolution checks across mixed versions.
 - [cache-invalidation-map](skills/cache-invalidation-map/SKILL.md) — Invalidate relevant cache entries without clearing unrelated content.
+
+### v0.70
+- [aggregate-invariant-tests](skills/aggregate-invariant-tests/SKILL.md) — Define independent invariants for derived totals.

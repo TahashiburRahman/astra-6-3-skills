@@ -371,3 +371,6 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - adapter-contract-fixtures — Isolate provider representation at a tested adapter boundary.
 - serialization-compatibility-probe — Design format evolution checks across mixed versions.
 - cache-invalidation-map — Invalidate relevant cache entries without clearing unrelated content.
+
+### v0.70 | Cycle complete
+- aggregate-invariant-tests — Define independent invariants for derived totals.

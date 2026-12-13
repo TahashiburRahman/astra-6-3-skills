@@ -55,7 +55,8 @@
       "clock-seam-tests",
       "adapter-contract-fixtures",
       "serialization-compatibility-probe",
-      "cache-invalidation-map"
+      "cache-invalidation-map",
+      "aggregate-invariant-tests"
     ]
   },
   "astra-defensive-review": {

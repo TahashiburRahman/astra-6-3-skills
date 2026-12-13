@@ -326,3 +326,6 @@
 - Added adapter-contract-fixtures: Isolate provider representation at a tested adapter boundary..
 - Added serialization-compatibility-probe: Design format evolution checks across mixed versions..
 - Added cache-invalidation-map: Invalidate relevant cache entries without clearing unrelated content..
+
+## v0.70
+- Added aggregate-invariant-tests: Define independent invariants for derived totals..
