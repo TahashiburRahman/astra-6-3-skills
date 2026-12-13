@@ -1,0 +1,1255 @@
+{
+  "skills": 150,
+  "source_counts": {
+    "benchmark-authored": 409,
+    "example + clarification": 15,
+    "example verbatim (outer quotes removed)": 26
+  },
+  "positives": {
+    "total": 450,
+    "top1": 248,
+    "top3": 323,
+    "abstain": 1
+  },
+  "near_misses": {
+    "total": 300,
+    "unique_queries": 200,
+    "correct_neighbor": 135,
+    "false_anchor": 8,
+    "other_skill": 157,
+    "abstain": 0
+  },
+  "collisions": [
+    {
+      "expected": "audio-depth-storyboard",
+      "predicted": "artifact-digest-ledger",
+      "count": 2,
+      "example": "Plan the audio for a fictional waiting room from a seat beside the entrance. Use only a close zipper at 0.5 s, a wall clock across the room, and muffled traffic outside. The zipper must read clearly."
+    },
+    {
+      "expected": "configuration-drift-audit",
+      "predicted": "secure-defaults-review",
+      "count": 2,
+      "example": "Compare the fictional demo service defaults to this redacted effective snapshot."
+    },
+    {
+      "expected": "dependency-trust-notes",
+      "predicted": "local-kpi-report-builder",
+      "count": 2,
+      "example": "Should our fictional report generator add a package to format dates?"
+    },
+    {
+      "expected": "request-deadline-budget",
+      "predicted": "deadline-backplan",
+      "count": 2,
+      "example": "Allocate one 800 ms deadline through three dependencies, reserving a response buffer and bounding retries."
+    },
+    {
+      "expected": "adjacency-tradeoff-sketch",
+      "predicted": "drawing-reference-audit",
+      "count": 1,
+      "example": "Which way should we group exam rooms and reception before drawing a clinic layout? Show two options and their tradeoffs."
+    },
+    {
+      "expected": "adjacency-tradeoff-sketch",
+      "predicted": "procedural-visual-study",
+      "count": 1,
+      "example": "Compare two zoning diagrams for a library where sorting must touch returns and study rooms need quiet."
+    },
+    {
+      "expected": "alert-action-contract",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "A backlog warning fires every night but the on-call person never knows what to do; design the actual notification and threshold."
+    },
+    {
+      "expected": "alert-action-contract",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "Decide which replication lag needs a page rather than a dashboard check, and say who acts and how."
+    },
+    {
+      "expected": "alt-text-for-purpose",
+      "predicted": "chart-fit-selector",
+      "count": 1,
+      "example": "This chart next to a paragraph shows a Saturday dip. Write a screen-reader alternative that adds only what the paragraph misses."
+    },
+    {
+      "expected": "alt-text-for-purpose",
+      "predicted": "idempotent-write-contract",
+      "count": 1,
+      "example": "The team photo on our About page is decoration, but the same photo on a news story identifies award winners. Write the image alternatives."
+    },
+    {
+      "expected": "ambiguity-cartographer",
+      "predicted": "chart-fit-selector",
+      "count": 1,
+      "example": "A teammate says make the export lighter; the ticket mentions a 10 MB upload limit and a dark chart. Interpret the request without a round-trip if the evidence settles it."
+    },
+    {
+      "expected": "ambiguity-cartographer",
+      "predicted": "existing-solution-scout",
+      "count": 1,
+      "example": "Someone asked for a cleaner report and supplied conflicting examples. Can you check existing evidence and ask only the decisive question?"
+    },
+    {
+      "expected": "ambiguity-cartographer",
+      "predicted": "request-deadline-budget",
+      "count": 1,
+      "example": "The request says remove old accounts but doesn't say whether to hide or delete; identify the plausible meanings and what can be decided safely."
+    },
+    {
+      "expected": "api-contract-diff",
+      "predicted": "content-series-map",
+      "count": 1,
+      "example": "Old checkout clients expect an array of errors and the beta uses a map. Describe what breaks across callers before we deploy."
+    },
+    {
+      "expected": "asset-provenance-ledger",
+      "predicted": "motion-graphics-cue-sheet",
+      "count": 1,
+      "example": "Assemble a release record for stock B-roll, brand graphics and a commissioned track, without assuming that a source URL grants permission."
+    },
+    {
+      "expected": "audio-depth-storyboard",
+      "predicted": "content-series-map",
+      "count": 1,
+      "example": "Map positions and entry beats of a kettle, a hall radio and a street bicycle from the seated character's listening perspective."
+    },
+    {
+      "expected": "audio-dialogue-edit",
+      "predicted": "ambiguity-cartographer",
+      "count": 1,
+      "example": "Polish audible speech in this video, preserve the speaker's uncertainty and mark where trimming a pause could change intent."
+    },
+    {
+      "expected": "audio-dialogue-edit",
+      "predicted": "interview-to-draft",
+      "count": 1,
+      "example": "Plan how to remove the worst background hum and long pauses in this recorded interview without changing what the guest said."
+    },
+    {
+      "expected": "batch-resume-checkpoint",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "A local image converter crashes halfway through 2,000 files. Design the restart state so nobody gets half-written outputs or repeated finished jobs."
+    },
+    {
+      "expected": "batch-resume-checkpoint",
+      "predicted": "offline-pdf-text-triage",
+      "count": 1,
+      "example": "The PDF renderer died after writing page 80. Specify when it can safely record progress and when it must redo a page."
+    },
+    {
+      "expected": "browser-flow-proof",
+      "predicted": "local-corpus-find",
+      "count": 1,
+      "example": "Verify a fictional notes app autosaves a local draft."
+    },
+    {
+      "expected": "cache-freshness-contract",
+      "predicted": "idempotent-write-contract",
+      "count": 1,
+      "example": "The pricing service may serve an old product label for minutes. Set read-after-write expectations by layer and identify ownership of purge."
+    },
+    {
+      "expected": "cad-layer-crosswalk",
+      "predicted": "vector-export-audit",
+      "count": 1,
+      "example": "Before we export, compare the survey firm's layers with ours and mark names that collapse more than one meaning."
+    },
+    {
+      "expected": "calendar-export-window-finder",
+      "predicted": "capacity-scenario-board",
+      "count": 1,
+      "example": "This takeout of three calendars contains all-day blocks. Return overlapping times free for a planning call."
+    },
+    {
+      "expected": "calendar-export-window-finder",
+      "predicted": "local-corpus-find",
+      "count": 1,
+      "example": "Find 45-minute candidate slots from the private ICS files I saved here; don't connect to the accounts or send invites."
+    },
+    {
+      "expected": "capacity-scenario-board",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "We have 12 workers on paper but many are reassigned from 1 to 3; check whether the incoming workload fits by hour."
+    },
+    {
+      "expected": "caption-timing-preflight",
+      "predicted": "media-delivery-matrix",
+      "count": 1,
+      "example": "Preflight a fictional trailer track at the delivery brief's 18 characters per second. Check the supplied SRT timings and cue density, not translation."
+    },
+    {
+      "expected": "chart-fit-selector",
+      "predicted": "units-and-bases-check",
+      "count": 1,
+      "example": "We want to compare signups across sites of very different size. Pick a graph and explain whether totals or rates should lead."
+    },
+    {
+      "expected": "chart-fit-selector",
+      "predicted": "visual-direction-brief",
+      "count": 1,
+      "example": "Which visual encoding fits this change in grouped arrival times, and should the axis start at zero?"
+    },
+    {
+      "expected": "ci-failure-triage",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "A matrix job reports lint, install and coverage errors across retries. Identify the earliest actionable cause from excerpts."
+    },
+    {
+      "expected": "client-bundle-boundary",
+      "predicted": "chart-fit-selector",
+      "count": 1,
+      "example": "A homepage ships a heavy chart editor that almost nobody opens. Design the lazy loading boundary and startup budget."
+    },
+    {
+      "expected": "client-bundle-boundary",
+      "predicted": "godot-map-graybox",
+      "count": 1,
+      "example": "Move optional admin map code out of the main user route without making the first click feel unresponsive."
+    },
+    {
+      "expected": "client-bundle-boundary",
+      "predicted": "offline-pdf-text-triage",
+      "count": 1,
+      "example": "The optional PDF viewer drives initial JS payload; decide what belongs in a separate chunk and what failure states to cover."
+    },
+    {
+      "expected": "compound-index-query-fit",
+      "predicted": "caption-timing-preflight",
+      "count": 1,
+      "example": "For queries selecting workspace and status with many date ranges, which column ordering matches the actual access patterns?"
+    },
+    {
+      "expected": "contact-sheet-storyline",
+      "predicted": "godot-frame-budget",
+      "count": 1,
+      "example": "Sequence these bakery photos into a gallery with an establishing frame, stronger details and a closing image."
+    },
+    {
+      "expected": "contact-sheet-storyline",
+      "predicted": "photo-retouch-proof",
+      "count": 1,
+      "example": "I have 20 images from a bike repair day. Choose a photo essay order, mark repeats and explain where the story loses energy."
+    },
+    {
+      "expected": "content-series-map",
+      "predicted": "audio-dialogue-edit",
+      "count": 1,
+      "example": "Plan five fictional tutorial videos leading to a first clean podcast edit."
+    },
+    {
+      "expected": "content-series-map",
+      "predicted": "creator-angle-workbench",
+      "count": 1,
+      "example": "Lay out a newsletter sequence with prerequisite knowledge, a concrete win per issue and bridges into later installments."
+    },
+    {
+      "expected": "content-series-map",
+      "predicted": "retrieval-practice-kit",
+      "count": 1,
+      "example": "Plan six short posts that teach an audience to choose, plant and care for a balcony herb garden rather than repeating one how-to."
+    },
+    {
+      "expected": "context-window-budget",
+      "predicted": "agent-brief-builder",
+      "count": 1,
+      "example": "The agent loaded all docs but only needs to answer one question. Target the smallest useful slice and record critical assumptions."
+    },
+    {
+      "expected": "contract-clause-matrix",
+      "predicted": "secure-defaults-review",
+      "count": 1,
+      "example": "Organize this supplied agreement into obligations, dates and section references so a lawyer can review the uncertain parts."
+    },
+    {
+      "expected": "contract-clause-matrix",
+      "predicted": "state-transition-table",
+      "count": 1,
+      "example": "Make a table of renewal, confidentiality and termination clauses, noting missing exhibits for counsel without telling me whether to sign."
+    },
+    {
+      "expected": "contrast-pair-audit",
+      "predicted": "minimum-diff-proof",
+      "count": 1,
+      "example": "Compare fictional black type on a white background against a minimum of 7:1."
+    },
+    {
+      "expected": "coordinate-metadata-triage",
+      "predicted": "units-and-bases-check",
+      "count": 1,
+      "example": "Why do survey points jump thousands of units relative to the basemap? Check datum, CRS and units from the supplied files."
+    },
+    {
+      "expected": "council-review",
+      "predicted": "secure-defaults-review",
+      "count": 1,
+      "example": "Review these two migration proposals independently for reliability, maintainability and decision quality; reconcile disagreements explicitly."
+    },
+    {
+      "expected": "cross-export-answer",
+      "predicted": "defensive-finding-evidence",
+      "count": 1,
+      "example": "Answer why the launch scope changed using the supplied files and distinguish direct evidence from someone's recollection."
+    },
+    {
+      "expected": "crosstab-audit",
+      "predicted": "state-transition-table",
+      "count": 1,
+      "example": "Compare total pass rates and each age band in the supplied contingency table; identify where pooling could mislead."
+    },
+    {
+      "expected": "csv-import-preview",
+      "predicted": "alt-text-for-purpose",
+      "count": 1,
+      "example": "Our form needs to show how each uploaded column maps to a product field and what will be rejected without writing yet."
+    },
+    {
+      "expected": "csv-import-preview",
+      "predicted": "spreadsheet-formula-audit",
+      "count": 1,
+      "example": "Design the spreadsheet upload preview before users commit; it must highlight bad rows and duplicate SKUs and allow cancellation."
+    },
+    {
+      "expected": "data-shape-preflight",
+      "predicted": "interview-to-draft",
+      "count": 1,
+      "example": "Before analysis, profile delimiters, header width and malformed quotes in these two table exports."
+    },
+    {
+      "expected": "deadline-backplan",
+      "predicted": "artifact-digest-ledger",
+      "count": 1,
+      "example": "Tell me the latest start for each step so we can submit at noon despite shipping and sign-off dependencies."
+    },
+    {
+      "expected": "deadline-backplan",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "Print at 17:00 +06. Writing takes 90 min, design 40, final review 30 after both."
+    },
+    {
+      "expected": "decimal-policy-map",
+      "predicted": null,
+      "count": 1,
+      "example": "Three recipients split 100 cents; define rounding and how to handle the leftover cent consistently."
+    },
+    {
+      "expected": "decimal-policy-map",
+      "predicted": "document-structure-proof",
+      "count": 1,
+      "example": "Two systems disagree by a cent on a discount. Document when to round intermediate amounts and how examples should reconcile."
+    },
+    {
+      "expected": "decimal-policy-map",
+      "predicted": "ui-state-matrix",
+      "count": 1,
+      "example": "Set one precision rule for invoice line amounts, totals and displayed money across backend and UI."
+    },
+    {
+      "expected": "decision-expiry",
+      "predicted": "state-transition-table",
+      "count": 1,
+      "example": "We picked the cheaper tool at 12 runs a month. State the break-even assumption and when to revisit."
+    },
+    {
+      "expected": "decision-expiry",
+      "predicted": "vendor-requirement-scorecard",
+      "count": 1,
+      "example": "Give this interim vendor choice an explicit review date and reopen trigger if volume exceeds current estimates."
+    },
+    {
+      "expected": "defensive-finding-evidence",
+      "predicted": "idempotent-write-contract",
+      "count": 1,
+      "example": "An internal finding says backups omit encryption. Check exactly what the provided configuration proves and write a bounded finding."
+    },
+    {
+      "expected": "defensive-finding-evidence",
+      "predicted": "vector-export-audit",
+      "count": 1,
+      "example": "A reviewer says the export endpoint lacks its required access check. Compare the supplied authorization evidence without attempting exploitation."
+    },
+    {
+      "expected": "dependency-removal-plan",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "We want to stop shipping this package completely. Find callers, design a temporary adapter and define what proves it is gone."
+    },
+    {
+      "expected": "dependency-removal-plan",
+      "predicted": "plugin-bundle-preflight",
+      "count": 1,
+      "example": "Retire a plugin that is referenced by our build and tests; sequence deletions and fallbacks without disrupting releases."
+    },
+    {
+      "expected": "design-regression-contract",
+      "predicted": "existing-solution-scout",
+      "count": 1,
+      "example": "Define which interaction cues and hierarchy must survive a visual modernization of the existing editor."
+    },
+    {
+      "expected": "design-regression-contract",
+      "predicted": "first-screen-evidence",
+      "count": 1,
+      "example": "Refresh this checkout but prove the same quick scan path, primary action and error visibility hold before and after."
+    },
+    {
+      "expected": "design-regression-contract",
+      "predicted": "local-corpus-find",
+      "count": 1,
+      "example": "Update colors for a fictional ledger without making the balance harder to find."
+    },
+    {
+      "expected": "design-token-map",
+      "predicted": "contrast-pair-audit",
+      "count": 1,
+      "example": "Normalize gray colors in a fictional dashboard, where the same value serves border and muted text."
+    },
+    {
+      "expected": "design-token-map",
+      "predicted": "theme-proof-sheet",
+      "count": 1,
+      "example": "Separate semantic colors for borders and muted text even though they currently share the same raw hex across themes."
+    },
+    {
+      "expected": "document-structure-proof",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "Check that the handbook uses real headings, meaningful lists and a usable reading order after export."
+    },
+    {
+      "expected": "domain-identity-boundaries",
+      "predicted": "asset-provenance-ledger",
+      "count": 1,
+      "example": "The same ID labels a project and a sales lead in different systems. Define which namespace and ownership rules prevent collisions."
+    },
+    {
+      "expected": "domain-identity-boundaries",
+      "predicted": "cross-export-answer",
+      "count": 1,
+      "example": "Users can change their public handle; propose durable record identifiers and separate display names from cross-system IDs."
+    },
+    {
+      "expected": "draft-fact-lock",
+      "predicted": "presentation-storyboard",
+      "count": 1,
+      "example": "Make this memo shorter; don't accidentally change an estimate into a guaranteed outcome or add new claims."
+    },
+    {
+      "expected": "draft-fact-lock",
+      "predicted": "silent-coverage-map",
+      "count": 1,
+      "example": "Make this warm and direct: We expect 18 kits to ship by Friday if the safety inspection clears."
+    },
+    {
+      "expected": "drawing-reference-audit",
+      "predicted": "secure-defaults-review",
+      "count": 1,
+      "example": "Review supplied plan callouts against detail sheets and identify revision labels that do not match the register."
+    },
+    {
+      "expected": "foley-material-audition",
+      "predicted": "asset-provenance-ledger",
+      "count": 1,
+      "example": "For a science-fiction prop latch, compare three practical sources we can record and select by texture, not loudness."
+    },
+    {
+      "expected": "forced-color-resilience",
+      "predicted": "browser-flow-proof",
+      "count": 1,
+      "example": "Selected chips look identical when the browser substitutes system colors. What CSS behavior should change?"
+    },
+    {
+      "expected": "forced-color-resilience",
+      "predicted": "contrast-pair-audit",
+      "count": 1,
+      "example": "A map pin disappears in Windows High Contrast. Suggest system-compatible boundary and state fixes and verification."
+    },
+    {
+      "expected": "godot-frame-budget",
+      "predicted": "godot-model-pipeline",
+      "count": 1,
+      "example": "A Godot game stutters when many actors enter view. Identify CPU and GPU measurements before cutting visuals."
+    },
+    {
+      "expected": "godot-input-context-map",
+      "predicted": "godot-frame-budget",
+      "count": 1,
+      "example": "Plan how a Godot project switches from joystick-driven movement to menu focus without carrying a pressed button across contexts."
+    },
+    {
+      "expected": "godot-save-shape-review",
+      "predicted": "godot-frame-budget",
+      "count": 1,
+      "example": "Older Godot saves store node names. Plan stable keys, versioning and fallback behavior for missing references."
+    },
+    {
+      "expected": "godot-save-shape-review",
+      "predicted": "godot-scene-architecture",
+      "count": 1,
+      "example": "A Godot level is being renamed. Review how existing saves should refer to it without storing fragile scene paths."
+    },
+    {
+      "expected": "graceful-shutdown-contract",
+      "predicted": "deadline-backplan",
+      "count": 1,
+      "example": "During rolling restart, stop accepting traffic but safely finish or hand off existing requests within a deadline."
+    },
+    {
+      "expected": "graceful-shutdown-contract",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "Specify what this service does when it receives a termination signal during an in-flight report job."
+    },
+    {
+      "expected": "handoff-checkpointer",
+      "predicted": "media-delivery-matrix",
+      "count": 1,
+      "example": "Checkpoint a file delivery after the upload timed out."
+    },
+    {
+      "expected": "handoff-checkpointer",
+      "predicted": "release-impact-map",
+      "count": 1,
+      "example": "We need to transfer a partially finished docs release; capture what really shipped, what remains and what must not be attempted twice."
+    },
+    {
+      "expected": "handoff-checkpointer",
+      "predicted": "state-transition-table",
+      "count": 1,
+      "example": "The import operator's shift is ending during an uncertain write. Record state another operator can verify before resuming."
+    },
+    {
+      "expected": "idempotent-write-contract",
+      "predicted": "api-contract-diff",
+      "count": 1,
+      "example": "Plan an API contract for retryable refund creation in a test system when the caller times out after a successful commit."
+    },
+    {
+      "expected": "idempotent-write-contract",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "A create-order response was lost. Design retries so submitting the same operation cannot create a second order."
+    },
+    {
+      "expected": "illustration-continuity-board",
+      "predicted": "dependency-removal-plan",
+      "count": 1,
+      "example": "Plan four fictional illustrated panels with the same courier in changing weather."
+    },
+    {
+      "expected": "illustration-continuity-board",
+      "predicted": "drawing-reference-audit",
+      "count": 1,
+      "example": "Create a continuity reference for a comic's dog, red bag and kiosk across daytime and dusk panels."
+    },
+    {
+      "expected": "illustration-continuity-board",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "Check several illustrations for the same fictional character's repeatable silhouettes, props and palette through costume changes."
+    },
+    {
+      "expected": "interview-to-draft",
+      "predicted": "idempotent-write-contract",
+      "count": 1,
+      "example": "Write the opening from a fictional baker who said ‘we nearly doubled orders.’"
+    },
+    {
+      "expected": "keyboard-path-audit",
+      "predicted": "decision-expiry",
+      "count": 1,
+      "example": "Verify whether the menu and resulting modal can be operated without a pointer and whether focus returns to the trigger."
+    },
+    {
+      "expected": "layout-thrash-isolation",
+      "predicted": "data-join-cardinality",
+      "count": 1,
+      "example": "An expanding inspector calls getBoundingClientRect per item after changes. Diagnose the layout cost using supplied performance data."
+    },
+    {
+      "expected": "local-crm-opportunity-brief",
+      "predicted": "secure-defaults-review",
+      "count": 1,
+      "example": "Review the supplied sales pipeline CSV for stale stages, duplicate opportunities and action gaps; do not reach out to leads."
+    },
+    {
+      "expected": "local-crm-opportunity-brief",
+      "predicted": "vector-export-audit",
+      "count": 1,
+      "example": "Analyze this offline deals export and flag open opportunities missing a next step or owner."
+    },
+    {
+      "expected": "local-kpi-report-builder",
+      "predicted": "local-crm-opportunity-brief",
+      "count": 1,
+      "example": "Build a one-page store performance brief from our local tables, identifying denominator changes and metrics that cannot be compared."
+    },
+    {
+      "expected": "local-kpi-report-builder",
+      "predicted": "support-ticket-triage",
+      "count": 1,
+      "example": "Summarize support backlog, response time and ticket volume from three local exports without a dashboard connection."
+    },
+    {
+      "expected": "media-delivery-matrix",
+      "predicted": "godot-frame-budget",
+      "count": 1,
+      "example": "Build a deliverable table matching each trailer export's frame rate, audio layout and caption format to its intended destination."
+    },
+    {
+      "expected": "migration-rehearsal",
+      "predicted": "notebook-run-audit",
+      "count": 1,
+      "example": "Use the supplied synthetic order rows to dry-run our schema upgrade and flag lock or rollback assumptions without a production change."
+    },
+    {
+      "expected": "minimal-regression-case",
+      "predicted": "capacity-scenario-board",
+      "count": 1,
+      "example": "Isolate a single reproducible scenario for a counter update lost after rapid clicks; include what the test must assert."
+    },
+    {
+      "expected": "minimal-regression-case",
+      "predicted": "patch-review-triage",
+      "count": 1,
+      "example": "This bug only reproduces in 900 lines of app setup. Strip it down to the smallest test that fails before the patch and passes after."
+    },
+    {
+      "expected": "minimum-diff-proof",
+      "predicted": "defensive-finding-evidence",
+      "count": 1,
+      "example": "Make the dashboard say Unassigned for a null owner without changing CSV output, then show targeted evidence."
+    },
+    {
+      "expected": "minimum-diff-proof",
+      "predicted": "godot-input-context-map",
+      "count": 1,
+      "example": "Implement a tiny validation change and demonstrate that similar unaffected input still behaves exactly the same."
+    },
+    {
+      "expected": "minimum-diff-proof",
+      "predicted": "telemetry-label-budget",
+      "count": 1,
+      "example": "Fix only the bad currency label in this form; show that total calculation, exports and neighboring displays stayed as before."
+    },
+    {
+      "expected": "missingness-pattern-map",
+      "predicted": "coordinate-metadata-triage",
+      "count": 1,
+      "example": "Tell me whether empty response cells indicate skips, nonresponse or import loss using the supplied survey and metadata."
+    },
+    {
+      "expected": "missingness-pattern-map",
+      "predicted": "godot-map-graybox",
+      "count": 1,
+      "example": "Before imputing ages, map blanks by store, time and channel to see whether certain groups are disproportionately missing."
+    },
+    {
+      "expected": "missingness-pattern-map",
+      "predicted": "release-impact-map",
+      "count": 1,
+      "example": "Pickup orders lack shipping dates. Separate expected blanks from suspicious blanks and explain impact on analysis."
+    },
+    {
+      "expected": "mixed-light-shot-map",
+      "predicted": "shot-list-from-script",
+      "count": 1,
+      "example": "Build a shot plan for teahouse tabletop photos where LEDs and daylight mix; decide which sources to control or preserve."
+    },
+    {
+      "expected": "motif-variation-planner",
+      "predicted": "adjacency-tradeoff-sketch",
+      "count": 1,
+      "example": "Sketch three versions of the same tune using rhythmic and register changes, and specify what must stay constant."
+    },
+    {
+      "expected": "motion-graphics-cue-sheet",
+      "predicted": "audio-depth-storyboard",
+      "count": 1,
+      "example": "Storyboard a six-second event opener with timed title and date reveals plus a still version people can read."
+    },
+    {
+      "expected": "motion-graphics-cue-sheet",
+      "predicted": "motion-alternative-design",
+      "count": 1,
+      "example": "Create a three-beat motion plan for a fictional neighborhood arts event opener."
+    },
+    {
+      "expected": "motion-graphics-cue-sheet",
+      "predicted": "telemetry-label-budget",
+      "count": 1,
+      "example": "Create a beat-by-beat animation plan for the product logo, label and CTA, making sure no two compete."
+    },
+    {
+      "expected": "offline-course-path",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "Design a four-week self-study route from these three manuals and local videos, with milestones and no online courses."
+    },
+    {
+      "expected": "offline-course-path",
+      "predicted": "mixed-light-shot-map",
+      "count": 1,
+      "example": "I have saved beginner photography resources and 30 minutes a day. Choose a progression and checkpoints using only those materials."
+    },
+    {
+      "expected": "offline-course-path",
+      "predicted": "task-commitment-triage",
+      "count": 1,
+      "example": "Build a local learning plan for spreadsheets with a schedule and a first useful task at every stage."
+    },
+    {
+      "expected": "offline-pdf-text-triage",
+      "predicted": "decision-expiry",
+      "count": 1,
+      "example": "Find the expiry condition on page 3 of a fictional certificate."
+    },
+    {
+      "expected": "onboarding-role-checklist",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "From this supplied job scope, plan how a new facilities coordinator gains access, shadows work and becomes ready to take ownership."
+    },
+    {
+      "expected": "optimistic-edit-reconciliation",
+      "predicted": "data-join-cardinality",
+      "count": 1,
+      "example": "When two editors update the same customer note, how should we show conflict and offer merge or retry without data loss?"
+    },
+    {
+      "expected": "optimistic-edit-reconciliation",
+      "predicted": "ui-state-matrix",
+      "count": 1,
+      "example": "The UI optimistically saves settings; plan what happens when the backend reports a version mismatch."
+    },
+    {
+      "expected": "output-contract-check",
+      "predicted": "notebook-run-audit",
+      "count": 1,
+      "example": "Run the named demo entry point and verify delivered behavior and outputs rather than relying on unit tests."
+    },
+    {
+      "expected": "output-contract-check",
+      "predicted": "shot-list-from-script",
+      "count": 1,
+      "example": "Check the CLI via the exact invocation a downstream script uses; verify exit status, stdout JSON and separate stderr."
+    },
+    {
+      "expected": "output-contract-check",
+      "predicted": "webhook-consumer-contract",
+      "count": 1,
+      "example": "Validate that this exported file can be read by the actual version-pinned consumer, not just opened by our tool."
+    },
+    {
+      "expected": "patch-review-triage",
+      "predicted": "data-join-cardinality",
+      "count": 1,
+      "example": "Read the proposed diff and tell me whether it changes data handling or requires tests before merging; don't implement fixes."
+    },
+    {
+      "expected": "photo-retouch-proof",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "Plan portrait cleanup that preserves real skin details; specify how to compare before, after and output export."
+    },
+    {
+      "expected": "photo-retouch-proof",
+      "predicted": "responsive-image-source-selection",
+      "count": 1,
+      "example": "Check a corrected documentary image and its delivered JPEG for changes that could alter what the original image shows."
+    },
+    {
+      "expected": "plugin-bundle-preflight",
+      "predicted": "skill-catalog-query",
+      "count": 1,
+      "example": "Check a skills pack for included files, accidental extras and installation evidence, not skill quality."
+    },
+    {
+      "expected": "presentation-storyboard",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "Storyboard the executive briefing, give each slide a job and place the key request where the audience can act on it."
+    },
+    {
+      "expected": "print-handoff-preflight",
+      "predicted": "offline-pdf-text-triage",
+      "count": 1,
+      "example": "Compare the final poster PDF to the printer's stated trim, bleed and color instructions before handoff."
+    },
+    {
+      "expected": "print-handoff-preflight",
+      "predicted": "vendor-requirement-scorecard",
+      "count": 1,
+      "example": "Review this vendor-ready label export for safe margins, fonts and output specifications, without claiming the printer accepted it."
+    },
+    {
+      "expected": "procedural-visual-study",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "Design a seeded tile pattern that keeps the center empty for a title and produces consistent space between shapes."
+    },
+    {
+      "expected": "process-runbook-capture",
+      "predicted": "presentation-storyboard",
+      "count": 1,
+      "example": "Turn the recorded packaging demo into operator steps with prerequisites, checks, exceptions and handoffs."
+    },
+    {
+      "expected": "product-spec-brief",
+      "predicted": "content-series-map",
+      "count": 1,
+      "example": "Specify what bulk archiving should and should not do so implementation and testing agree on scope."
+    },
+    {
+      "expected": "prompt-route-evaluator",
+      "predicted": "skill-catalog-query",
+      "count": 1,
+      "example": "Evaluate which requests confuse these two skill descriptions and show how to score routing mistakes."
+    },
+    {
+      "expected": "property-invariant-design",
+      "predicted": "retrieval-practice-kit",
+      "count": 1,
+      "example": "Add generated tests for a sorter using ordering, multiset preservation and idempotence rather than more hand-picked arrays."
+    },
+    {
+      "expected": "protected-crop-planner",
+      "predicted": "photo-retouch-proof",
+      "count": 1,
+      "example": "Plan crops for a photo campaign so the product and legal text survive each destination's trim."
+    },
+    {
+      "expected": "queue-replay-planner",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "Outline how to reprocess 600 old jobs safely after the handler fix, starting with a small, observable pilot."
+    },
+    {
+      "expected": "reconciliation-exception-list",
+      "predicted": "drawing-reference-audit",
+      "count": 1,
+      "example": "Match entries by date, amount and reference, leaving uncertain matches unresolved rather than inventing explanations."
+    },
+    {
+      "expected": "redaction-export-proof",
+      "predicted": "first-screen-evidence",
+      "count": 1,
+      "example": "The page shows black boxes over sensitive lines; test whether the separately authorized exported file still exposes those exact values."
+    },
+    {
+      "expected": "redaction-export-proof",
+      "predicted": "offline-pdf-text-triage",
+      "count": 1,
+      "example": "Confirm the delivered PDF no longer contains the marked names in copyable text, metadata or hidden layers."
+    },
+    {
+      "expected": "redaction-export-proof",
+      "predicted": "secure-defaults-review",
+      "count": 1,
+      "example": "Review the authorized redacted copy, not the layout source, for leakage through annotations or attachment data."
+    },
+    {
+      "expected": "release-impact-map",
+      "predicted": "layout-thrash-isolation",
+      "count": 1,
+      "example": "Before shipping, summarize changed behaviors, dependent features and the measurements that would make us pause or roll back."
+    },
+    {
+      "expected": "request-deadline-budget",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "Design timeout and cancellation budgets for a gateway making parallel and serial service calls."
+    },
+    {
+      "expected": "research-theme-synthesis",
+      "predicted": "interview-to-draft",
+      "count": 1,
+      "example": "Synthesize findings from survey comments and interview excerpts, preserving divergent views instead of calling each theme universal."
+    },
+    {
+      "expected": "responsive-image-source-selection",
+      "predicted": "container-build-rehearsal",
+      "count": 1,
+      "example": "Decide which image rendition loads for each viewport and density, and make sure the container reserves its aspect ratio."
+    },
+    {
+      "expected": "responsive-layout-audit",
+      "predicted": "task-commitment-triage",
+      "count": 1,
+      "example": "Test the same task across viewport sizes and report concrete breakpoints for clipped content and unusable controls."
+    },
+    {
+      "expected": "retrieval-practice-kit",
+      "predicted": "units-and-bases-check",
+      "count": 1,
+      "example": "Quiz me on a fictional lesson about units and measurement."
+    },
+    {
+      "expected": "reversible-file-plan",
+      "predicted": "local-kpi-report-builder",
+      "count": 1,
+      "example": "I want to standardize report filenames, but first show the exact old-to-new map and how to restore every name."
+    },
+    {
+      "expected": "reversible-file-plan",
+      "predicted": "notebook-run-audit",
+      "count": 1,
+      "example": "Plan a one-directory photo filename cleanup with dry-run output and two-phase renames to avoid swaps clobbering files."
+    },
+    {
+      "expected": "roadmap-dependency-map",
+      "predicted": "release-impact-map",
+      "count": 1,
+      "example": "Compare two release sequences for three features, identifying what must be decided before either can proceed."
+    },
+    {
+      "expected": "rollback-compatibility-gate",
+      "predicted": "cache-freshness-contract",
+      "count": 1,
+      "example": "Decide what evidence would make it safe to redeploy the previous build after changing cache formats and persistent fields."
+    },
+    {
+      "expected": "rollback-compatibility-gate",
+      "predicted": "prompt-route-evaluator",
+      "count": 1,
+      "example": "Before falling back to last week's backend, compare old reader assumptions with new writes and flag irreversible transitions."
+    },
+    {
+      "expected": "rough-cut-diagnostic",
+      "predicted": "council-review",
+      "count": 1,
+      "example": "Review our rough trailer and mark where a viewer loses the sequence or can't understand spoken lines."
+    },
+    {
+      "expected": "sampling-sanity",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "The survey only reached newsletter subscribers. Check whether its sample can represent all store customers."
+    },
+    {
+      "expected": "sampling-sanity",
+      "predicted": "state-transition-table",
+      "count": 1,
+      "example": "Does this volunteer panel support a claim about all residents? Review selection and nonresponse, and state the narrow conclusion."
+    },
+    {
+      "expected": "schema-drift-translator",
+      "predicted": "container-build-rehearsal",
+      "count": 1,
+      "example": "Our supplier exports changed headers, numeric types and meaning of blanks. Build a versioned ingestion mapping."
+    },
+    {
+      "expected": "schema-drift-translator",
+      "predicted": "design-regression-contract",
+      "count": 1,
+      "example": "Design a mapping from two supplier file generations into one contract while preserving unknown fields and provenance."
+    },
+    {
+      "expected": "scroll-position-continuity",
+      "predicted": "shot-list-from-script",
+      "count": 1,
+      "example": "The virtualized list jumps as row heights resolve. Plan how to preserve the reader's place using stable keys."
+    },
+    {
+      "expected": "secure-defaults-review",
+      "predicted": "browser-flow-proof",
+      "count": 1,
+      "example": "Check whether this internal app denies access by default and grants only explicitly required roles, using the approved code snapshot."
+    },
+    {
+      "expected": "service-dependency-degradation",
+      "predicted": "ci-failure-triage",
+      "count": 1,
+      "example": "Design a fallback for reports when optional thumbnails are unavailable and distinguish degraded output from outright failure."
+    },
+    {
+      "expected": "service-dependency-degradation",
+      "predicted": "dependency-removal-plan",
+      "count": 1,
+      "example": "Plan a useful limited mode when location enrichment fails, so the primary workflow continues without misleading results."
+    },
+    {
+      "expected": "silent-coverage-map",
+      "predicted": "audio-dialogue-edit",
+      "count": 1,
+      "example": "Storyboard a lost-key sequence so a viewer can follow the action without dialogue, music or effects."
+    },
+    {
+      "expected": "silent-coverage-map",
+      "predicted": "foley-material-audition",
+      "count": 1,
+      "example": "Show how a short comedy beat reads with sound off, using framing and cause-and-effect clues instead of spoken explanation."
+    },
+    {
+      "expected": "skill-improvement-loop",
+      "predicted": "skill-catalog-query",
+      "count": 1,
+      "example": "Review whether the new wording improves real pass rates without regressing cases the current skill handles."
+    },
+    {
+      "expected": "spec-decision-interview",
+      "predicted": "interview-to-draft",
+      "count": 1,
+      "example": "This feature draft leaves data retention and operator roles open; interview me about only decisions that affect acceptance."
+    },
+    {
+      "expected": "spec-decision-interview",
+      "predicted": "reconciliation-exception-list",
+      "count": 1,
+      "example": "Ask the few questions that decide whether users can restore archived items and how access should work."
+    },
+    {
+      "expected": "spec-decision-interview",
+      "predicted": "secure-defaults-review",
+      "count": 1,
+      "example": "Resolve the product team's unstated choices about notification behavior, including defaults and what success means."
+    },
+    {
+      "expected": "spreadsheet-formula-audit",
+      "predicted": "crosstab-audit",
+      "count": 1,
+      "example": "Audit the calculations underneath this budgeting sheet and reproduce two totals independently before trusting them."
+    },
+    {
+      "expected": "spreadsheet-formula-audit",
+      "predicted": "trace-gap-locator",
+      "count": 1,
+      "example": "Trace this workbook's revenue total back to source cells and check range gaps, hardcoded overrides and incorrect references."
+    },
+    {
+      "expected": "stale-response-reconciliation",
+      "predicted": "notebook-run-audit",
+      "count": 1,
+      "example": "Search requests return out of order; plan cancellation or version checks and a test that proves old results cannot win."
+    },
+    {
+      "expected": "stale-response-reconciliation",
+      "predicted": "protected-crop-planner",
+      "count": 1,
+      "example": "Rapidly switching filters can show the previous tab's fetch after the current one. Preserve the user's active intent."
+    },
+    {
+      "expected": "state-transition-table",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "Map the lifecycle of an upgrade job so retries and partial failures cannot skip required states."
+    },
+    {
+      "expected": "subtitle-localization-brief",
+      "predicted": "caption-timing-preflight",
+      "count": 1,
+      "example": "Plan localization of caption lines for a new audience and note where meaning or timing needs a human decision."
+    },
+    {
+      "expected": "subtitle-localization-brief",
+      "predicted": "spec-decision-interview",
+      "count": 1,
+      "example": "Translate these supplied video subtitles while retaining speaker intent and documenting terminology choices."
+    },
+    {
+      "expected": "support-ticket-triage",
+      "predicted": "queue-replay-planner",
+      "count": 1,
+      "example": "Group this offline queue into immediate, follow-up and duplicate cases for the shift handover."
+    },
+    {
+      "expected": "symbol-family-grammar",
+      "predicted": "product-spec-brief",
+      "count": 1,
+      "example": "Set reusable geometry rules for a product icon pack and show how similar symbols will remain recognizable."
+    },
+    {
+      "expected": "synthetic-fixture-forge",
+      "predicted": "minimal-regression-case",
+      "count": 1,
+      "example": "Replace this sensitive example dataset with a minimal invented one that preserves the relevant structure and test cases."
+    },
+    {
+      "expected": "system-flow-explainer",
+      "predicted": "local-link-preflight",
+      "count": 1,
+      "example": "Explain the supplied recycling workflow with a browsable diagram that works from a local file without external services."
+    },
+    {
+      "expected": "task-commitment-triage",
+      "predicted": "council-review",
+      "count": 1,
+      "example": "Review meeting notes for agreed follow-ups only, and identify which requests still await acceptance."
+    },
+    {
+      "expected": "task-commitment-triage",
+      "predicted": "literature-evidence-extract",
+      "count": 1,
+      "example": "Extract open commitments from my notes and keep suggested tasks separate from promises the team actually made."
+    },
+    {
+      "expected": "telemetry-label-budget",
+      "predicted": "content-series-map",
+      "count": 1,
+      "example": "Estimate time series count from region, endpoint and status dimensions and recommend what not to put in labels."
+    },
+    {
+      "expected": "telemetry-label-budget",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "Design low-cardinality labels for latency histograms and route high-cardinality details to another signal."
+    },
+    {
+      "expected": "terrain-section-first",
+      "predicted": "adjacency-tradeoff-sketch",
+      "count": 1,
+      "example": "Before choosing massing on this hillside, sketch elevation relationships, access grades and what views each layout retains."
+    },
+    {
+      "expected": "terrain-section-first",
+      "predicted": "parametric-concept-model",
+      "count": 1,
+      "example": "Use the site's supplied contours to compare early placement options rather than drawing only top-down plans."
+    },
+    {
+      "expected": "theme-proof-sheet",
+      "predicted": "design-token-map",
+      "count": 1,
+      "example": "Evaluate these two dark-mode directions using the same labels, charts, empty states and primary actions."
+    },
+    {
+      "expected": "timeline-reconciler",
+      "predicted": "local-crm-opportunity-brief",
+      "count": 1,
+      "example": "Normalize supplied timestamps to a shared timezone while preserving reported local times and uncertain ordering."
+    },
+    {
+      "expected": "timeline-reconciler",
+      "predicted": "media-delivery-matrix",
+      "count": 1,
+      "example": "Reconstruct a delivery sequence from signed notes and status updates; distinguish arrival from later reporting."
+    },
+    {
+      "expected": "timezone-boundary-tracer",
+      "predicted": "task-commitment-triage",
+      "count": 1,
+      "example": "Check why the same scheduled task runs twice during the fall clock change; identify handling of ambiguous local times."
+    },
+    {
+      "expected": "timezone-boundary-tracer",
+      "predicted": "trace-gap-locator",
+      "count": 1,
+      "example": "A recurring meeting shifts after daylight saving. Trace conversion and wall-time assumptions through storage and display."
+    },
+    {
+      "expected": "tiny-experiment-designer",
+      "predicted": "agent-brief-builder",
+      "count": 1,
+      "example": "Plan a low-cost trial of a morning handoff change, with a baseline, a meaningful outcome and a stopping rule."
+    },
+    {
+      "expected": "tiny-experiment-designer",
+      "predicted": "onboarding-role-checklist",
+      "count": 1,
+      "example": "What comparison and decision threshold should we use to choose between two onboarding flows without a large sample?"
+    },
+    {
+      "expected": "tiny-experiment-designer",
+      "predicted": "small-business-job-intake",
+      "count": 1,
+      "example": "Design a small pilot to tell whether a new support reply template reduces follow-up questions before rollout."
+    },
+    {
+      "expected": "transactional-event-handoff",
+      "predicted": "idempotent-write-contract",
+      "count": 1,
+      "example": "Plan atomic event recording alongside a business write with delivery verification after the database commit."
+    },
+    {
+      "expected": "ui-state-matrix",
+      "predicted": "offline-course-path",
+      "count": 1,
+      "example": "The designer only mocked the success path; specify screens and actions for slow, offline and partial-response conditions."
+    },
+    {
+      "expected": "ui-state-matrix",
+      "predicted": "vector-export-audit",
+      "count": 1,
+      "example": "Enumerate visible loading, empty, errors and permission states missing from this feature mockup."
+    },
+    {
+      "expected": "units-and-bases-check",
+      "predicted": "output-contract-check",
+      "count": 1,
+      "example": "Check these conversion numbers: monthly users versus daily events and dollars versus cents make the reported rate suspect."
+    },
+    {
+      "expected": "vector-export-audit",
+      "predicted": "document-structure-proof",
+      "count": 1,
+      "example": "Check whether exported icons remain paths and render without cropping or missing type at required sizes."
+    },
+    {
+      "expected": "vendor-requirement-scorecard",
+      "predicted": "media-delivery-matrix",
+      "count": 1,
+      "example": "Review these proposals for scope, support and delivery proof; only compare costs on the same assumptions."
+    },
+    {
+      "expected": "vendor-requirement-scorecard",
+      "predicted": "silent-coverage-map",
+      "count": 1,
+      "example": "Create a scorecard separating mandatory service coverage from nice-to-have features across three quotes."
+    },
+    {
+      "expected": "webhook-consumer-contract",
+      "predicted": "ci-failure-triage",
+      "count": 1,
+      "example": "Specify how our app accepts supplier event callbacks, including acknowledgement timing and failure categories."
+    }
+  ],
+  "false_anchor_examples": [
+    {
+      "anchor": "adjacency-tradeoff-sketch",
+      "expected": "terrain-section-first",
+      "prompt": "Before choosing massing on this hillside, sketch elevation relationships, access grades and what views each layout retains."
+    },
+    {
+      "anchor": "caption-timing-preflight",
+      "expected": "subtitle-localization-brief",
+      "prompt": "Plan localization of caption lines for a new audience and note where meaning or timing needs a human decision."
+    },
+    {
+      "anchor": "idempotent-write-contract",
+      "expected": "transactional-event-handoff",
+      "prompt": "Plan atomic event recording alongside a business write with delivery verification after the database commit."
+    },
+    {
+      "anchor": "interview-to-draft",
+      "expected": "research-theme-synthesis",
+      "prompt": "Synthesize findings from survey comments and interview excerpts, preserving divergent views instead of calling each theme universal."
+    },
+    {
+      "anchor": "notebook-run-audit",
+      "expected": "output-contract-check",
+      "prompt": "Run the named demo entry point and verify delivered behavior and outputs rather than relying on unit tests."
+    },
+    {
+      "anchor": "photo-retouch-proof",
+      "expected": "protected-crop-planner",
+      "prompt": "Plan crops for a photo campaign so the product and legal text survive each destination's trim."
+    },
+    {
+      "anchor": "skill-catalog-query",
+      "expected": "prompt-route-evaluator",
+      "prompt": "Evaluate which requests confuse these two skill descriptions and show how to score routing mistakes."
+    },
+    {
+      "anchor": "theme-proof-sheet",
+      "expected": "design-token-map",
+      "prompt": "Separate semantic colors for borders and muted text even though they currently share the same raw hex across themes."
+    }
+  ],
+  "mode": "lexical-baseline"
+}

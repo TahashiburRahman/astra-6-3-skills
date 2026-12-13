@@ -39,7 +39,10 @@ class RoutingTest(unittest.TestCase):
         self.assertEqual(ranks, {"q1": ["a", "b"], "q2": []})
 
     def test_report_accounts_for_all_cases_with_real_scores(self):
-        rankings = r.lexical(self.catalog, self.cases)
+        data=json.loads(Path(__file__).with_name("catalog-used-v3.json").read_text())
+        pinned={row["skill_id"]:row["description"] for row in data}
+        self.assertEqual(set(pinned), set(self.catalog))
+        rankings = r.lexical(pinned, self.cases)
         summary = r.summarize(self.cases, self.near, rankings)
         self.assertEqual(summary["positives"], dict(total=450, top1=249, top3=323, abstain=1))
         self.assertEqual(summary["near_misses"], dict(total=300, unique_queries=200,

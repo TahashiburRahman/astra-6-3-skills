@@ -1,0 +1,602 @@
+[
+  {
+    "skill_id": "secure-defaults-review",
+    "description": "Use when supplied authorized code or configuration needs a review of authorization, least privilege, or fail-closed defaults."
+  },
+  {
+    "skill_id": "missingness-pattern-map",
+    "description": "Use when interpreting blank data fields before cleaning or analysis."
+  },
+  {
+    "skill_id": "literature-evidence-extract",
+    "description": "Use when making a structured evidence table from supplied or open non-sensitive observational studies, such as ecology, education, or social science."
+  },
+  {
+    "skill_id": "skill-improvement-loop",
+    "description": "Use when a measured skill defect justifies comparing a targeted candidate with a pinned baseline before adoption."
+  },
+  {
+    "skill_id": "audio-dialogue-edit",
+    "description": "Use when reviewing or planning a dialogue edit for video, podcast, or interview where clarity should improve without changing meaning."
+  },
+  {
+    "skill_id": "first-screen-evidence",
+    "description": "Use when checking whether a page exposes its purpose and primary action before scrolling."
+  },
+  {
+    "skill_id": "drawing-reference-audit",
+    "description": "Use when checking callouts, revisions or map legend consistency across supplied drawings."
+  },
+  {
+    "skill_id": "api-contract-diff",
+    "description": "Use when reviewing an API boundary change for compatibility across consumers, error formats, adapters, stored payloads or mixed-version deployments."
+  },
+  {
+    "skill_id": "coordinate-metadata-triage",
+    "description": "Use when checking spatial layer provenance, coordinate metadata, or a suspected misaligned overlay."
+  },
+  {
+    "skill_id": "foley-material-audition",
+    "description": "Use when choosing a practical substitute for a sound effect in a fictional scene."
+  },
+  {
+    "skill_id": "stale-response-reconciliation",
+    "description": "Use when rapid interactions can cause obsolete responses to overwrite current UI."
+  },
+  {
+    "skill_id": "plugin-bundle-preflight",
+    "description": "Use when packaging a skills-only AI plugin for local or private distribution and you need evidence that it contains the intended subset and installs."
+  },
+  {
+    "skill_id": "godot-map-graybox",
+    "description": "Use when blocking out a playable Godot 3D route before decoration."
+  },
+  {
+    "skill_id": "skill-catalog-query",
+    "description": "Use when finding the best Astra skill for a request in a growing library without loading every skill body into context."
+  },
+  {
+    "skill_id": "rough-cut-diagnostic",
+    "description": "Use when reviewing an unfinished video for comprehension, pacing, audio intelligibility, captions, and the smallest edit that makes the story work."
+  },
+  {
+    "skill_id": "domain-identity-boundaries",
+    "description": "Use when persistent records use the same label or ID for unrelated concepts."
+  },
+  {
+    "skill_id": "rollback-compatibility-gate",
+    "description": "Use when deciding whether a previous build can safely operate on state already written by a newer build."
+  },
+  {
+    "skill_id": "browser-flow-proof",
+    "description": "Use when functionally verifying an authorized local web app in a browser, beyond checking layouts or reading source code."
+  },
+  {
+    "skill_id": "property-invariant-design",
+    "description": "Use when growing a functional test suite beyond hand-picked examples with invariants that should hold across many valid inputs."
+  },
+  {
+    "skill_id": "godot-save-shape-review",
+    "description": "Use when designing persistence for a Godot game with evolving scenes and save fields."
+  },
+  {
+    "skill_id": "ambiguity-cartographer",
+    "description": "Use when a request has plausible interpretations that would change the deliverable or action, especially when a quick check could resolve the ambiguity without a question."
+  },
+  {
+    "skill_id": "adjacency-tradeoff-sketch",
+    "description": "Use when comparing conceptual building layouts before committing to a floor plan."
+  },
+  {
+    "skill_id": "tiny-experiment-designer",
+    "description": "Use when planning a small comparison and deciding what evidence would justify changing a product, design, or team workflow."
+  },
+  {
+    "skill_id": "rubric-calibrator",
+    "description": "Use when comparing proposals or judging outputs and nonnegotiable gates, subjective preferences, or missing evidence could distort a score."
+  },
+  {
+    "skill_id": "presentation-storyboard",
+    "description": "Use when turning a memo, findings, or demo into a presentation with a clear decision, evidence sequence, and slide-by-slide plan."
+  },
+  {
+    "skill_id": "deadline-backplan",
+    "description": "Use when a fixed deadline requires scheduling dependencies, parallel work, review queues, or buffers backward."
+  },
+  {
+    "skill_id": "state-transition-table",
+    "description": "Use when defining a state transition contract, including record archive and restore or staged software upgrades."
+  },
+  {
+    "skill_id": "print-handoff-preflight",
+    "description": "Use when preparing a printed graphic for a vendor and checking the exact export before treating it as production-ready."
+  },
+  {
+    "skill_id": "context-window-budget",
+    "description": "Use when a long Astra coding or research task is consuming excessive context and the next decision can be made from a narrower evidence slice."
+  },
+  {
+    "skill_id": "transactional-event-handoff",
+    "description": "Use when designing application events that must not disappear after a successful state change."
+  },
+  {
+    "skill_id": "document-structure-proof",
+    "description": "Use when editing or checking a document that must remain navigable, readable, and intact when exported or shared."
+  },
+  {
+    "skill_id": "content-series-map",
+    "description": "Use when planning a sequence of related posts, tutorials, or videos where each installment should build on what the audience can already do."
+  },
+  {
+    "skill_id": "reversible-file-plan",
+    "description": "Use when previewing a one-folder bulk rename where collisions, order, or safe reversal matter."
+  },
+  {
+    "skill_id": "motif-variation-planner",
+    "description": "Use when developing several cues from one original musical motif."
+  },
+  {
+    "skill_id": "schema-drift-translator",
+    "description": "Use when planning how to ingest a dataset whose fields changed between exports."
+  },
+  {
+    "skill_id": "vendor-requirement-scorecard",
+    "description": "Use when comparing supplied vendor proposals using consistent requirements and evidence before approving a purchase or contract."
+  },
+  {
+    "skill_id": "shot-list-from-script",
+    "description": "Use when translating a prepared script and existing footage inventory into a practical shot list or focused pickup plan."
+  },
+  {
+    "skill_id": "webhook-consumer-contract",
+    "description": "Use when implementing an authorized inbound business event consumer."
+  },
+  {
+    "skill_id": "timezone-boundary-tracer",
+    "description": "Use when debugging scheduled events or dates that shift across time zones."
+  },
+  {
+    "skill_id": "scroll-position-continuity",
+    "description": "Use when prepending appending or virtualizing content changes scroll position unexpectedly."
+  },
+  {
+    "skill_id": "system-flow-explainer",
+    "description": "Use when explaining a process as an offline interactive diagram."
+  },
+  {
+    "skill_id": "stable-cursor-pagination",
+    "description": "Use when implementing pagination over a changing ordered collection."
+  },
+  {
+    "skill_id": "motion-alternative-design",
+    "description": "Use when an animated interface needs to respect reduced-motion preferences."
+  },
+  {
+    "skill_id": "minimal-regression-case",
+    "description": "Use when reducing a functional defect into a reproducible fixture and regression test."
+  },
+  {
+    "skill_id": "existing-solution-scout",
+    "description": "Use when deciding whether to reuse a local tool or implement new code and a short search can prevent rebuilding existing functionality."
+  },
+  {
+    "skill_id": "minimum-diff-proof",
+    "description": "Use when implementing one behavior change while proving neighbors unchanged."
+  },
+  {
+    "skill_id": "council-review",
+    "description": "Use when distinct review lenses could change a consequential decision or the user asks for an independent council."
+  },
+  {
+    "skill_id": "design-token-map",
+    "description": "Use when turning repeated visual values into a design token system or reviewing token drift across dark mode, themes, and components."
+  },
+  {
+    "skill_id": "dependency-removal-plan",
+    "description": "Use when retiring an application or build dependency from an authorized codebase."
+  },
+  {
+    "skill_id": "godot-lighting-language",
+    "description": "Use when designing lighting and material direction for a Godot 3D level that needs a distinct mood without hiding gameplay cues."
+  },
+  {
+    "skill_id": "output-contract-check",
+    "description": "Use when verifying a deliverable through its real consumer entry point, including CLI streams, structured exports or version-pinned demos."
+  },
+  {
+    "skill_id": "protected-crop-planner",
+    "description": "Use when adapting a graphic or photo to several aspect ratios and a crop must preserve specified subjects, type, or marks."
+  },
+  {
+    "skill_id": "offline-course-path",
+    "description": "Use when assembling an independent study plan from materials the learner already has."
+  },
+  {
+    "skill_id": "container-build-rehearsal",
+    "description": "Use when validating a trusted container build locally while preserving the real deployment and identifying any offline dependency."
+  },
+  {
+    "skill_id": "silent-coverage-map",
+    "description": "Use when storyboarding action that must make sense without dialogue, narration, or sound effects."
+  },
+  {
+    "skill_id": "claim-source-matrix",
+    "description": "Use when checking whether a draft’s factual claims are supported or competing sources really disagree."
+  },
+  {
+    "skill_id": "retrieval-practice-kit",
+    "description": "Use when a learner wants short self-tests that build recall and transfer from supplied study material rather than another summary."
+  },
+  {
+    "skill_id": "trace-gap-locator",
+    "description": "Use when a supplied distributed trace loses continuity across a handoff."
+  },
+  {
+    "skill_id": "draft-fact-lock",
+    "description": "Use when rewriting sensitive or fact-dense text for tone, brevity, or audience without changing claims, commitments, or uncertainty."
+  },
+  {
+    "skill_id": "offline-pdf-text-triage",
+    "description": "Use when retrieving information from a supplied local PDF without an upload, and the document may contain scanned pages or complex layout."
+  },
+  {
+    "skill_id": "procedural-visual-study",
+    "description": "Use when designing a repeatable geometric illustration or pattern with deliberate spacing and protected negative space, without an external image service."
+  },
+  {
+    "skill_id": "godot-scene-architecture",
+    "description": "Use when organizing Godot scenes around replaceable content and clear ownership."
+  },
+  {
+    "skill_id": "local-corpus-find",
+    "description": "Use when finding precise passages across an authorized local text collection without a hosted search index or API."
+  },
+  {
+    "skill_id": "visual-direction-brief",
+    "description": "Use when turning a vague visual mood or reference set into a buildable graphic design brief for a poster, package, campaign asset, or layout."
+  },
+  {
+    "skill_id": "contract-clause-matrix",
+    "description": "Use when organizing a supplied contract or NDA for qualified human review, without making legal conclusions or deciding whether to sign."
+  },
+  {
+    "skill_id": "contrast-pair-audit",
+    "description": "Use when checking exact foreground and background colors for text or interface contrast before visual accessibility review."
+  },
+  {
+    "skill_id": "vector-export-audit",
+    "description": "Use when checking a supplied SVG or vector artwork export for unwanted rasterization, crop errors, missing type, or compatibility with its target renderer."
+  },
+  {
+    "skill_id": "data-shape-preflight",
+    "description": "Use when checking a CSV or TSV shape before import, join, or analysis."
+  },
+  {
+    "skill_id": "onboarding-role-checklist",
+    "description": "Use when turning supplied role requirements into an onboarding checklist with learning milestones, permissions requests, and clear ownership."
+  },
+  {
+    "skill_id": "local-crm-opportunity-brief",
+    "description": "Use when reviewing pipeline records from a user-supplied local export instead of a CRM connection."
+  },
+  {
+    "skill_id": "queue-replay-planner",
+    "description": "Use when preparing a controlled replay of failed authorized background jobs."
+  },
+  {
+    "skill_id": "compound-index-query-fit",
+    "description": "Use when designing an index for a specific authorized application query."
+  },
+  {
+    "skill_id": "media-delivery-matrix",
+    "description": "Use when planning media deliverables or checking actual file metadata against delivery requirements."
+  },
+  {
+    "skill_id": "research-theme-synthesis",
+    "description": "Use when grouping evidence from supplied interviews, surveys, or product notes to identify user needs without overstating support."
+  },
+  {
+    "skill_id": "handoff-checkpointer",
+    "description": "Use when pausing, transferring, or resuming work where stale state or a repeated action could have side effects."
+  },
+  {
+    "skill_id": "crosstab-audit",
+    "description": "Use when comparing two pooled rates when differing subgroup mix could distort or reverse the comparison."
+  },
+  {
+    "skill_id": "telemetry-label-budget",
+    "description": "Use when designing metrics that may create too many unique series."
+  },
+  {
+    "skill_id": "parametric-concept-model",
+    "description": "Use when turning a product or object sketch into an editable conceptual CAD model rather than a fabrication drawing."
+  },
+  {
+    "skill_id": "cad-layer-crosswalk",
+    "description": "Use when mapping CAD layer conventions between teams before export."
+  },
+  {
+    "skill_id": "alert-action-contract",
+    "description": "Use when production alerts repeatedly interrupt operators without useful action."
+  },
+  {
+    "skill_id": "audio-depth-storyboard",
+    "description": "Use when planning where sounds sit relative to the listener and what they reveal as a scene unfolds."
+  },
+  {
+    "skill_id": "design-regression-contract",
+    "description": "Use when changing the look of an established interface without losing its visual hierarchy or functional affordances."
+  },
+  {
+    "skill_id": "keyboard-path-audit",
+    "description": "Use when testing whether a front-end task is operable with a keyboard alone, especially through dialogs, menus, or dynamic results."
+  },
+  {
+    "skill_id": "timeline-reconciler",
+    "description": "Use when reconstructing the order of events from reports that mix event times, observation times, publication times, or time zones."
+  },
+  {
+    "skill_id": "godot-model-pipeline",
+    "description": "Use when creating or importing 3D models for Godot 4, especially characters, modular map pieces, or props whose scale, pivots, collision and visuals must stay predictable."
+  },
+  {
+    "skill_id": "units-and-bases-check",
+    "description": "Use when checking percentages, rates, unit conversions, or changes stated on different denominators."
+  },
+  {
+    "skill_id": "dependency-trust-notes",
+    "description": "Use when evaluating a proposed software dependency or update for defensive provenance, maintenance, permissions, and rollback before adoption."
+  },
+  {
+    "skill_id": "photo-retouch-proof",
+    "description": "Use when planning or reviewing a photograph's retouch, correction, and export while preserving the original and meaningful details."
+  },
+  {
+    "skill_id": "graceful-shutdown-contract",
+    "description": "Use when deployments or restarts interrupt work already accepted by a service."
+  },
+  {
+    "skill_id": "contact-sheet-storyline",
+    "description": "Use when sequencing photographs into an essay or gallery with a clear narrative."
+  },
+  {
+    "skill_id": "notebook-run-audit",
+    "description": "Use when checking whether a computational notebook's results depend on stale state or out-of-order execution rather than a clean reproducible run."
+  },
+  {
+    "skill_id": "layout-thrash-isolation",
+    "description": "Use when interaction stutters due to repeated DOM measurements and writes."
+  },
+  {
+    "skill_id": "configuration-drift-audit",
+    "description": "Use when checking intended configuration against files, effective precedence, or documented examples."
+  },
+  {
+    "skill_id": "decimal-policy-map",
+    "description": "Use when software prices or measured values drift across calculations and display."
+  },
+  {
+    "skill_id": "request-deadline-budget",
+    "description": "Use when a request orchestrates work across multiple software dependencies."
+  },
+  {
+    "skill_id": "process-runbook-capture",
+    "description": "Use when turning a process demonstration or scattered instructions into a repeatable operations runbook."
+  },
+  {
+    "skill_id": "forced-color-resilience",
+    "description": "Use when custom controls lose state or boundaries under forced colors."
+  },
+  {
+    "skill_id": "alt-text-for-purpose",
+    "description": "Use when writing or reviewing image alternatives for an actual page, document, or post whose context determines what the description needs to convey."
+  },
+  {
+    "skill_id": "capacity-scenario-board",
+    "description": "Use when assessing whether known people or equipment capacity can cover an operating plan under overlapping demand."
+  },
+  {
+    "skill_id": "terrain-section-first",
+    "description": "Use when comparing early site layouts or building massing where slope, arrival, and views shape the design."
+  },
+  {
+    "skill_id": "support-ticket-triage",
+    "description": "Use when prioritizing a supplied queue of customer tickets for handoff without reading unrelated accounts or acting on tickets."
+  },
+  {
+    "skill_id": "creator-angle-workbench",
+    "description": "Use when turning a source, idea, demonstration, or rough notes into an original post, video outline, newsletter, or other audience-specific content."
+  },
+  {
+    "skill_id": "subtitle-localization-brief",
+    "description": "Use when preparing localized subtitles from a transcript or timed caption file without an online translation service."
+  },
+  {
+    "skill_id": "batch-resume-checkpoint",
+    "description": "Use when designing crash-safe resume behavior for local file or data processing."
+  },
+  {
+    "skill_id": "illustration-continuity-board",
+    "description": "Use when building or reviewing a series of illustrations whose characters, objects, or visual language must stay recognizable across scenes."
+  },
+  {
+    "skill_id": "cross-export-answer",
+    "description": "Use when answering a work question from explicitly supplied exports of notes, chat, documents, or tickets without live connectors."
+  },
+  {
+    "skill_id": "responsive-layout-audit",
+    "description": "Use when checking whether a front-end task stays usable across viewport or container widths."
+  },
+  {
+    "skill_id": "roadmap-dependency-map",
+    "description": "Use when turning competing feature requests into a product roadmap that exposes sequencing constraints, blocked decisions, and uncertainty."
+  },
+  {
+    "skill_id": "responsive-image-source-selection",
+    "description": "Use when choosing responsive image sources or reserving stable space for media and embeds."
+  },
+  {
+    "skill_id": "caption-timing-preflight",
+    "description": "Use when checking an SRT subtitle export for bad time ranges, overlaps, and lines that may be too dense before a human playback review."
+  },
+  {
+    "skill_id": "decision-expiry",
+    "description": "Use when today's recommendation depends on a volatile assumption and needs a measurable reopen trigger or validity limit."
+  },
+  {
+    "skill_id": "stakeholder-comment-disposition",
+    "description": "Use when coordinating review comments across design sheets and disciplines."
+  },
+  {
+    "skill_id": "mixed-light-shot-map",
+    "description": "Use when planning still photography under competing light sources."
+  },
+  {
+    "skill_id": "calendar-export-window-finder",
+    "description": "Use when finding candidate meeting windows from local calendar exports without a connected account."
+  },
+  {
+    "skill_id": "sampling-sanity",
+    "description": "Use when reviewing whether a collected sample represents the stated target population."
+  },
+  {
+    "skill_id": "local-kpi-report-builder",
+    "description": "Use when creating a static analysis brief from a supplied dataset instead of a connected warehouse."
+  },
+  {
+    "skill_id": "motion-graphics-cue-sheet",
+    "description": "Use when designing motion graphics or animation beats that must guide attention, stay readable, and work in a static or reduced-motion version."
+  },
+  {
+    "skill_id": "small-business-job-intake",
+    "description": "Use when turning an incoming small-business job request into a scoped work order or estimate draft from supplied details."
+  },
+  {
+    "skill_id": "spec-decision-interview",
+    "description": "Use when resolving open product choices that change software behavior or acceptance."
+  },
+  {
+    "skill_id": "ui-state-matrix",
+    "description": "Use when covering interactive behavior a happy-path mockup omits."
+  },
+  {
+    "skill_id": "spreadsheet-formula-audit",
+    "description": "Use when auditing a spreadsheet decision output for formula or calculation errors."
+  },
+  {
+    "skill_id": "godot-input-context-map",
+    "description": "Use when mapping keyboard, controller and touch across gameplay and menus."
+  },
+  {
+    "skill_id": "prompt-route-evaluator",
+    "description": "Use when a skill's trigger misroutes requests or needs labeled fixtures before changing its description."
+  },
+  {
+    "skill_id": "data-join-cardinality",
+    "description": "Use when joining data tables where repeated keys, mixed row grain, or unreviewed matches could multiply records or totals."
+  },
+  {
+    "skill_id": "optimistic-edit-reconciliation",
+    "description": "Use when building edit forms where concurrent changes may overwrite user work."
+  },
+  {
+    "skill_id": "local-link-preflight",
+    "description": "Use when checking simple relative inline Markdown file links in a folder after renaming or publishing documentation, without checking external URLs."
+  },
+  {
+    "skill_id": "release-impact-map",
+    "description": "Use when preparing release verification and you need to connect a change to runtime behavior, downstream effects, and rollback signals."
+  },
+  {
+    "skill_id": "idempotent-write-contract",
+    "description": "Use when designing retry behavior for an application write endpoint."
+  },
+  {
+    "skill_id": "task-commitment-triage",
+    "description": "Use when organizing supplied notes or a personal task list into clearly owned next actions without creating commitments the user never accepted."
+  },
+  {
+    "skill_id": "symbol-family-grammar",
+    "description": "Use when building an icon family that must remain distinguishable at small sizes."
+  },
+  {
+    "skill_id": "chart-fit-selector",
+    "description": "Use when choosing how to visualize an analysis and the chart type, baseline, or encoding could distort what the reader sees."
+  },
+  {
+    "skill_id": "patch-review-triage",
+    "description": "Use when reviewing a proposed patch for merge-relevant correctness, compatibility, or data risks."
+  },
+  {
+    "skill_id": "redaction-export-proof",
+    "description": "Use when confirming that a separately authorized redacted document no longer reveals marked material in its delivered copy."
+  },
+  {
+    "skill_id": "defensive-finding-evidence",
+    "description": "Use when confirming, narrowing, or rejecting a defensive control claim against supplied authorized evidence."
+  },
+  {
+    "skill_id": "ci-failure-triage",
+    "description": "Use when tracing supplied CI logs to a first actionable failure without operating hosted CI."
+  },
+  {
+    "skill_id": "artifact-digest-ledger",
+    "description": "Use when generating a read-only SHA-256 receipt for explicitly named artifacts so another person can confirm they received the same bytes."
+  },
+  {
+    "skill_id": "hydration-parity-trace",
+    "description": "Use when server output and the first client render disagree."
+  },
+  {
+    "skill_id": "synthetic-fixture-forge",
+    "description": "Use when designing the smallest deterministic test dataset that exercises a failure or boundary without copying private records."
+  },
+  {
+    "skill_id": "agent-brief-builder",
+    "description": "Use when designing a reusable agent role, worker prompt, or low-cost delegation plan that can run with native agents or as a standalone brief."
+  },
+  {
+    "skill_id": "service-dependency-degradation",
+    "description": "Use when planning what an application should do when an optional dependency fails."
+  },
+  {
+    "skill_id": "client-bundle-boundary",
+    "description": "Use when an optional frontend feature increases initial download or interaction cost."
+  },
+  {
+    "skill_id": "csv-import-preview",
+    "description": "Use when building a user-facing import feature for tabular data."
+  },
+  {
+    "skill_id": "product-spec-brief",
+    "description": "Use when turning a product request into bounded testable scope."
+  },
+  {
+    "skill_id": "reconciliation-exception-list",
+    "description": "Use when preparing a non-advisory bookkeeping reconciliation from supplied ledger and statement extracts and you need unmatched or ambiguous items separated."
+  },
+  {
+    "skill_id": "cache-freshness-contract",
+    "description": "Use when stale data or cache layers need an explicit freshness and invalidation policy."
+  },
+  {
+    "skill_id": "interview-to-draft",
+    "description": "Use when turning an interview transcript into a profile, article, or narrated story while preserving exact quotes and uncertainty."
+  },
+  {
+    "skill_id": "godot-frame-budget",
+    "description": "Use when planning or diagnosing Godot 3D frame-time pressure."
+  },
+  {
+    "skill_id": "asset-provenance-ledger",
+    "description": "Use when a creative project mixes images, music, typefaces, or video from different sources and the editor needs a clear record before handoff or release."
+  },
+  {
+    "skill_id": "migration-rehearsal",
+    "description": "Use when rehearsing a schema or data change on a disposable copy before a live rollout."
+  },
+  {
+    "skill_id": "theme-proof-sheet",
+    "description": "Use when comparing candidate visual themes on the same content rather than judging isolated swatches or references."
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "office-docx-builder": {
+    "score": 100,
+    "checks": {
+      "title_heading_retained": true,
+      "table_and_owner_retained": true,
+      "tracked_old_date": true,
+      "tracked_new_date": true,
+      "reviewer_on_both": true
+    }
+  },
+  "office-xlsx-builder": {
+    "score": 100,
+    "checks": {
+      "two_named_sheets": true,
+      "links_and_delta_formulas": true,
+      "total_formula": true,
+      "valid_caches": true,
+      "editable_chart_from_rows": true
+    }
+  },
+  "office-pptx-builder": {
+    "score": 100,
+    "checks": {
+      "three_wide_slides": true,
+      "exact_titles": true,
+      "real_title_placeholders": true,
+      "body_text_distinct": true,
+      "exact_slide_notes": true
+    }
+  },
+  "office-pdf-toolkit": {
+    "score": 100,
+    "checks": {
+      "two_pages": true,
+      "page_order": true,
+      "excluded_index": true,
+      "editable_filled_field": true,
+      "stored_visible_appearance": true
+    }
+  }
+}

@@ -8,3 +8,5 @@ Pick one critical outcome and a disposable synthetic starting fixture. Record th
 First exercise the normal route with meaningful assertions, not just clicks. Add one error or retry condition that should preserve state, then confirm reload or back behavior if persistence is part of the contract. Capture the first failed assertion and a minimal replay.
 
 Report which browser, states, and assertions ran. Do not count static screenshots as backend success or emulation as an actual device test.
+
+See the [field guide](references/field-guide.md) for reference-based actions, outcome proof, and flaky-run handling.

@@ -1,0 +1,32 @@
+{
+  "skills": 150,
+  "source_counts": {
+    "benchmark-authored": 409,
+    "example + clarification": 15,
+    "example verbatim (outer quotes removed)": 26
+  },
+  "positives": {
+    "total": 450,
+    "top1": 449,
+    "top3": 450,
+    "abstain": 0
+  },
+  "near_misses": {
+    "total": 300,
+    "unique_queries": 200,
+    "correct_neighbor": 300,
+    "false_anchor": 0,
+    "other_skill": 0,
+    "abstain": 0
+  },
+  "collisions": [
+    {
+      "expected": "dependency-trust-notes",
+      "predicted": "existing-solution-scout",
+      "count": 1,
+      "example": "Should our fictional report generator add a package to format dates?"
+    }
+  ],
+  "false_anchor_examples": [],
+  "mode": "external-predictions"
+}

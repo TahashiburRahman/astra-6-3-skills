@@ -203,10 +203,17 @@ def main():
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--export", type=Path, metavar="DIR")
     modes.add_argument("--predictions", type=Path, metavar="JSONL")
+    parser.add_argument("--catalog-snapshot", type=Path, help="Use recorded descriptions rather than current sources")
     parser.add_argument("--seed", type=int, default=30, help="Export shuffle seed (default 30)")
     args = parser.parse_args()
     try:
         descriptions, cases, near = load()
+        if args.catalog_snapshot:
+            source = json.loads(args.catalog_snapshot.read_text(encoding="utf-8"))
+            pinned = {row["skill_id"]: row["description"] for row in source}
+            if len(pinned) != len(source) or set(pinned) != set(descriptions):
+                raise ValueError("Catalog snapshot must match current skill IDs exactly")
+            descriptions = {name: pinned[name] for name in descriptions}
         if args.export:
             export(args.export, descriptions, cases, args.seed)
             return 0

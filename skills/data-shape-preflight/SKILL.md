@@ -8,3 +8,5 @@ From this folder run `python scripts/preflight.py INPUT.csv`; pass `--delimiter 
 See [field guide](references/field-guide.md) for decision rules and failure modes.
 
 For a matching specialization, load only its section of [routed variants](references/merged-variants.md): `encoding-loss-diagnosis`, `file-format-signature-routing`.
+
+For an authorized quick descriptive scan after shape checks, use the bounded profiling branch in the [field guide](references/field-guide.md#bounded-descriptive-branch).
