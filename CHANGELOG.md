@@ -21,3 +21,7 @@
 ## v0.5
 - Added reversible-file-plan: Preview portable bulk renames and catch unsafe collisions.
 - Added output-contract-check: Verify the delivered artifact at its actual entry point.
+
+## v0.6
+- Added data-shape-preflight: Find malformed exports and ambiguous columns without emitting data.
+- Added assumption-auction: Spend a limited verification budget on uncertainties that change the decision.
