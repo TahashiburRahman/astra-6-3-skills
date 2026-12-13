@@ -31,7 +31,10 @@
       "file-format-signature-routing",
       "runtime-capability-negotiation",
       "cli-stream-contract",
-      "configuration-example-sync"
+      "configuration-example-sync",
+      "interactive-upgrade-state",
+      "structured-export-contract",
+      "permission-state-ui-contract"
     ]
   },
   "astra-defensive-review": {

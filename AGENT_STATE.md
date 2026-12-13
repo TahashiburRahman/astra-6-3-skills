@@ -329,3 +329,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - runtime-capability-negotiation — Design explicit feature detection and usable degradation.
 - cli-stream-contract — Keep machine output, user diagnostics and exit outcomes predictable.
 - configuration-example-sync — Prevent examples from drifting away from declared config behavior.
+
+### v0.61 | Cycle complete
+- interactive-upgrade-state — Define update progress and recovery with explicit state transitions.
+- structured-export-contract — Specify export grain, escaping, versions and parseable metadata.
+- permission-state-ui-contract — Represent consent, denial and revocation as distinct product states.

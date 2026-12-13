@@ -284,3 +284,8 @@
 - [runtime-capability-negotiation](skills/runtime-capability-negotiation/SKILL.md) — Design explicit feature detection and usable degradation.
 - [cli-stream-contract](skills/cli-stream-contract/SKILL.md) — Keep machine output, user diagnostics and exit outcomes predictable.
 - [configuration-example-sync](skills/configuration-example-sync/SKILL.md) — Prevent examples from drifting away from declared config behavior.
+
+## v0.61
+- [interactive-upgrade-state](skills/interactive-upgrade-state/SKILL.md) — Define update progress and recovery with explicit state transitions.
+- [structured-export-contract](skills/structured-export-contract/SKILL.md) — Specify export grain, escaping, versions and parseable metadata.
+- [permission-state-ui-contract](skills/permission-state-ui-contract/SKILL.md) — Represent consent, denial and revocation as distinct product states.

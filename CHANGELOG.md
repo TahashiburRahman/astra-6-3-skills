@@ -284,3 +284,8 @@
 - Added runtime-capability-negotiation: Design explicit feature detection and usable degradation..
 - Added cli-stream-contract: Keep machine output, user diagnostics and exit outcomes predictable..
 - Added configuration-example-sync: Prevent examples from drifting away from declared config behavior..
+
+## v0.61
+- Added interactive-upgrade-state: Define update progress and recovery with explicit state transitions..
+- Added structured-export-contract: Specify export grain, escaping, versions and parseable metadata..
+- Added permission-state-ui-contract: Represent consent, denial and revocation as distinct product states..
