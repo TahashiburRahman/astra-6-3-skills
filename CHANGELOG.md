@@ -135,3 +135,8 @@
 ## v0.30
 - Added godot-lighting-language: Make level atmosphere support readable routes and renderer fallbacks.
 - Added godot-frame-budget: Plan or interpret comparable measurements for 3D scene cost.
+
+## v0.31
+- Added product-spec-brief: Turn a feature idea into testable product scope.
+- Added research-theme-synthesis: Synthesize research while tracking independent and contrary evidence.
+- Added process-runbook-capture: Capture an operating process with checkpoints and recovery.

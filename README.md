@@ -159,3 +159,8 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 ### v0.30
 - [godot-lighting-language](skills/godot-lighting-language/SKILL.md) — Make level atmosphere support readable routes and renderer fallbacks
 - [godot-frame-budget](skills/godot-frame-budget/SKILL.md) — Plan or interpret comparable measurements for 3D scene cost
+
+### v0.31
+- [product-spec-brief](skills/product-spec-brief/SKILL.md) — Turn a feature idea into testable product scope
+- [research-theme-synthesis](skills/research-theme-synthesis/SKILL.md) — Synthesize research while tracking independent and contrary evidence
+- [process-runbook-capture](skills/process-runbook-capture/SKILL.md) — Capture an operating process with checkpoints and recovery

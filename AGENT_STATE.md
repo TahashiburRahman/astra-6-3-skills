@@ -180,3 +180,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 ### v0.30 | Cycle complete
 - godot-lighting-language — Make level atmosphere support readable routes and renderer fallbacks
 - godot-frame-budget — Plan or interpret comparable measurements for 3D scene cost
+
+### v0.31 | Cycle complete
+- product-spec-brief — Turn a feature idea into testable product scope
+- research-theme-synthesis — Synthesize research while tracking independent and contrary evidence
+- process-runbook-capture — Capture an operating process with checkpoints and recovery
