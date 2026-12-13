@@ -76,3 +76,8 @@
 
 ## v0.18
 - Added plugin-bundle-preflight: Prove a skill bundle is scoped, portable, and loadable without overstating tests.
+
+## v0.19
+- Added migration-rehearsal: Verify a migration and its rollback on a disposable synthetic copy.
+- Added asset-provenance-ledger: Track source, license evidence and unknowns for creative assets.
+- Added reproducible-demo-brief: Give reviewers a version-pinned demo they can replay independently.

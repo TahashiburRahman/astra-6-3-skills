@@ -121,3 +121,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 
 ### v0.18 | Cycle complete
 - plugin-bundle-preflight — Prove a skill bundle is scoped, portable, and loadable without overstating tests
+
+### v0.19 | Cycle complete
+- migration-rehearsal — Verify a migration and its rollback on a disposable synthetic copy
+- asset-provenance-ledger — Track source, license evidence and unknowns for creative assets
+- reproducible-demo-brief — Give reviewers a version-pinned demo they can replay independently

@@ -76,3 +76,8 @@
 
 ## v0.18
 - [plugin-bundle-preflight](skills/plugin-bundle-preflight/SKILL.md) — Prove a skill bundle is scoped, portable, and loadable without overstating tests
+
+## v0.19
+- [migration-rehearsal](skills/migration-rehearsal/SKILL.md) — Verify a migration and its rollback on a disposable synthetic copy
+- [asset-provenance-ledger](skills/asset-provenance-ledger/SKILL.md) — Track source, license evidence and unknowns for creative assets
+- [reproducible-demo-brief](skills/reproducible-demo-brief/SKILL.md) — Give reviewers a version-pinned demo they can replay independently
