@@ -295,3 +295,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - evidence-caption-writer — Write captions that separate observation from explanation.
 - chronology-with-unknowns — Order supported events without inventing missing dates.
 - editorial-example-swap — Rewrite examples with fictional data and preserved reasoning.
+
+### v0.54 | Cycle complete
+- campaign-artboard-kit — Draft an editable campaign artboard family using local assets.
+- offline-course-path — Build a course-like path without account or enrollment requirements.
+- local-crm-opportunity-brief — Turn pipeline records into an evidence-backed opportunity and next-step list.

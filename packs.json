@@ -178,5 +178,13 @@
       "stakeholder-comment-disposition",
       "handoff-dependency-cards"
     ]
+  },
+  "astra-local-catalog-alternatives": {
+    "description": "Local equivalents for a selection of design, learning, CRM, scheduling, and data workflows. No external service connections.",
+    "skills": [
+      "campaign-artboard-kit",
+      "offline-course-path",
+      "local-crm-opportunity-brief"
+    ]
   }
 }

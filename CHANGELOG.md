@@ -250,3 +250,8 @@
 - Added evidence-caption-writer: Write captions that separate observation from explanation..
 - Added chronology-with-unknowns: Order supported events without inventing missing dates..
 - Added editorial-example-swap: Rewrite examples with fictional data and preserved reasoning..
+
+## v0.54
+- Added campaign-artboard-kit: Draft an editable campaign artboard family using local assets..
+- Added offline-course-path: Build a course-like path without account or enrollment requirements..
+- Added local-crm-opportunity-brief: Turn pipeline records into an evidence-backed opportunity and next-step list..

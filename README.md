@@ -278,3 +278,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [evidence-caption-writer](skills/evidence-caption-writer/SKILL.md) — Write captions that separate observation from explanation.
 - [chronology-with-unknowns](skills/chronology-with-unknowns/SKILL.md) — Order supported events without inventing missing dates.
 - [editorial-example-swap](skills/editorial-example-swap/SKILL.md) — Rewrite examples with fictional data and preserved reasoning.
+
+### v0.54
+- [campaign-artboard-kit](skills/campaign-artboard-kit/SKILL.md) — Draft an editable campaign artboard family using local assets.
+- [offline-course-path](skills/offline-course-path/SKILL.md) — Build a course-like path without account or enrollment requirements.
+- [local-crm-opportunity-brief](skills/local-crm-opportunity-brief/SKILL.md) — Turn pipeline records into an evidence-backed opportunity and next-step list.
