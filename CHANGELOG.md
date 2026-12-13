@@ -17,3 +17,7 @@
 ## v0.4
 - Added deadline-backplan: Compute latest starts and margin for a dependency graph.
 - Added benchmark-truth-label: Report measured evidence without upgrading a proxy to a field outcome.
+
+## v0.5
+- Added reversible-file-plan: Preview portable bulk renames and catch unsafe collisions.
+- Added output-contract-check: Verify the delivered artifact at its actual entry point.

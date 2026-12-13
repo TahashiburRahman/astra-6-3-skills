@@ -54,3 +54,7 @@ Cycle in progress: none at scaffold.
 ### v0.4 | Cycle complete
 - deadline-backplan — Compute latest starts and margin for a dependency graph
 - benchmark-truth-label — Report measured evidence without upgrading a proxy to a field outcome
+
+### v0.5 | Cycle complete
+- reversible-file-plan — Preview portable bulk renames and catch unsafe collisions
+- output-contract-check — Verify the delivered artifact at its actual entry point

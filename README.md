@@ -27,3 +27,7 @@ Run the scoped checks with `python tools/check_cycle.py skills/<skill-name>` (Py
 ### v0.4
 - [deadline-backplan](skills/deadline-backplan/SKILL.md) — Compute latest starts and margin for a dependency graph
 - [benchmark-truth-label](skills/benchmark-truth-label/SKILL.md) — Report measured evidence without upgrading a proxy to a field outcome
+
+### v0.5
+- [reversible-file-plan](skills/reversible-file-plan/SKILL.md) — Preview portable bulk renames and catch unsafe collisions
+- [output-contract-check](skills/output-contract-check/SKILL.md) — Verify the delivered artifact at its actual entry point
