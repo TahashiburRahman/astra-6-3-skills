@@ -1,4 +1,4 @@
-"""Search only the milestone ledger and skill-path metadata; no API calls."""
+"""Search the milestone ledger, category membership, and skill paths offline."""
 import argparse
 import json
 from pathlib import Path
@@ -7,7 +7,7 @@ import re
 ROOT=Path(__file__).resolve().parents[1]
 ENTRY=re.compile(r"^- ([a-z0-9]+(?:-[a-z0-9]+)*) — (.+)$")
 TOKENS=re.compile(r"[a-z0-9]+")
-VERSION=re.compile(r"^### (v\d+\.\d+) \| Cycle complete$")
+VERSION=re.compile(r"^### (v\d+\.\d+) \| .+$")
 
 
 def words(text):
@@ -18,6 +18,8 @@ def catalog(root):
     text=(root/"AGENT_STATE.md").read_text(encoding="utf-8")
     if "## Release ledger\n" not in text:
         raise ValueError("release ledger not found")
+    groups=json.loads((root/"categories.json").read_text(encoding="utf-8"))
+    categories={name:g["id"] for g in groups for name in g["skills"]}
     found={}
     version=None
     for line in text.split("## Release ledger\n",1)[1].splitlines():
@@ -30,7 +32,8 @@ def catalog(root):
             path=root/"skills"/name/"SKILL.md"
             if path.is_file() and not path.is_symlink():
                 found[name]={"name":name,"version":version,"purpose":purpose,
-                             "path":path.relative_to(root).as_posix()}
+                             "path":path.relative_to(root).as_posix(),
+                             "category":categories.get(name)}
     return found
 
 
@@ -51,11 +54,17 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("query")
     p.add_argument("--limit",type=int,default=5)
+    p.add_argument("--category", help="Category ID from categories.json")
     a=p.parse_args()
     try:
         if not 1<=a.limit<=20:
             raise ValueError("limit must be between 1 and 20")
-        results=search(catalog(ROOT),a.query,a.limit)
+        items=catalog(ROOT)
+        if a.category:
+            if not any(row["category"]==a.category for row in items.values()):
+                raise ValueError(f"unknown category: {a.category}")
+            items={name:row for name,row in items.items() if row["category"]==a.category}
+        results=search(items,a.query,a.limit)
     except (OSError,ValueError) as err:
         p.exit(2,f"Error: {err}\n")
     print(json.dumps(results,ensure_ascii=False,indent=2))

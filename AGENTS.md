@@ -1,6 +1,6 @@
 # Astra 6.3 Skills: guide for AI agents
 
-This repository contains 207 reusable workflows. Start with [CATALOG.md](CATALOG.md) to find a task by name or [docs/COVERAGE.md](docs/COVERAGE.md) to browse by topic. A skill lives in `skills/<name>/SKILL.md`; examples are in the same folder. Open the full skill and only the references relevant to the current task. Do not load the full catalog into a prompt.
+This repository contains 207 reusable workflows. Start with [CATALOG.md](CATALOG.md) to find the right category or task or [docs/COVERAGE.md](docs/COVERAGE.md) to browse by topic. A skill lives in `skills/<name>/SKILL.md`; examples are in the same folder. Open the full skill and only the references relevant to the current task. Do not load the full catalog into a prompt.
 
 ## Turn ideas into deliverables
 

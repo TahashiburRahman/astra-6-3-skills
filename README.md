@@ -4,7 +4,7 @@
 
 **207 open-source AI agent skills and 13 themed plugin packs.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
 
-[Browse the skills](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download v2.3](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v2.3) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
+[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download v2.3](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v2.3) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
 
 ## Pick a task
 
@@ -29,7 +29,7 @@
 
 ## Evidence and contributions
 
-- [Full catalog](CATALOG.md), [coverage map](docs/COVERAGE.md), and [changelog](CHANGELOG.md).
+- [Full catalog](CATALOG.md), [machine-readable categories](categories.json), [coverage map](docs/COVERAGE.md), and [changelog](CHANGELOG.md).
 - [Comparison with seven public skill projects](docs/SKILL-COMPARISON.md) and what the v2.3 checks do and don't establish.
 - [Contribute](CONTRIBUTING.md): bring a concrete workflow, two realistic examples, and a way to tell whether it helped.
 
