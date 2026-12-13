@@ -303,3 +303,8 @@
 - Added forced-color-resilience: Keep controls distinguishable when authored colors are replaced..
 - Added scroll-position-continuity: Preserve the visible item's identity and offset across mutations..
 - Added layout-thrash-isolation: Trace layout jank to a measurable read-write sequence..
+
+## v0.65
+- Added client-bundle-boundary: Move optional code off the critical path without avoidable request waterfalls..
+- Added motion-alternative-design: Keep the meaning of transitions while replacing unnecessary movement..
+- Added stale-response-reconciliation: Scope async results to the user intent that produced them..

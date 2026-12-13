@@ -42,7 +42,10 @@
       "live-announcement-design",
       "forced-color-resilience",
       "scroll-position-continuity",
-      "layout-thrash-isolation"
+      "layout-thrash-isolation",
+      "client-bundle-boundary",
+      "motion-alternative-design",
+      "stale-response-reconciliation"
     ]
   },
   "astra-defensive-review": {

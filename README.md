@@ -339,3 +339,8 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 - [forced-color-resilience](skills/forced-color-resilience/SKILL.md) — Keep controls distinguishable when authored colors are replaced.
 - [scroll-position-continuity](skills/scroll-position-continuity/SKILL.md) — Preserve the visible item's identity and offset across mutations.
 - [layout-thrash-isolation](skills/layout-thrash-isolation/SKILL.md) — Trace layout jank to a measurable read-write sequence.
+
+### v0.65
+- [client-bundle-boundary](skills/client-bundle-boundary/SKILL.md) — Move optional code off the critical path without avoidable request waterfalls.
+- [motion-alternative-design](skills/motion-alternative-design/SKILL.md) — Keep the meaning of transitions while replacing unnecessary movement.
+- [stale-response-reconciliation](skills/stale-response-reconciliation/SKILL.md) — Scope async results to the user intent that produced them.

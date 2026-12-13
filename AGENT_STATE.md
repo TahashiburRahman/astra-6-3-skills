@@ -348,3 +348,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - forced-color-resilience — Keep controls distinguishable when authored colors are replaced.
 - scroll-position-continuity — Preserve the visible item's identity and offset across mutations.
 - layout-thrash-isolation — Trace layout jank to a measurable read-write sequence.
+
+### v0.65 | Cycle complete
+- client-bundle-boundary — Move optional code off the critical path without avoidable request waterfalls.
+- motion-alternative-design — Keep the meaning of transitions while replacing unnecessary movement.
+- stale-response-reconciliation — Scope async results to the user intent that produced them.
