@@ -41,10 +41,12 @@ def search(items, query, limit):
     tokens=words(query)
     if not tokens:
         raise ValueError("supply a descriptive search query")
+    phrase="-".join(TOKENS.findall(query.casefold()))
     hits=[]
     for name,row in items.items():
         exact=name==query.casefold().strip()
-        score=6*len(tokens & words(name))+2*len(tokens & words(row["purpose"]))+20*exact
+        contiguous=len(tokens)>1 and phrase in name
+        score=6*len(tokens & words(name))+2*len(tokens & words(row["purpose"]))+20*exact+8*contiguous
         if score:
             hits.append((score,name,row))
     return [dict(row,score=score) for score,_,row in sorted(hits,key=lambda x:(-x[0],x[1]))[:limit]]

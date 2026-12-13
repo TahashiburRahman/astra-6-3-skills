@@ -4,21 +4,20 @@
 
 | Category | Skills |
 | --- | ---: |
-| [Software architecture and APIs](#software-architecture) | 21 |
-| [Testing, bugs, and code review](#testing-and-review) | 15 |
+| [Software architecture and APIs](#software-architecture-and-apis) | 21 |
+| [Testing, bugs, and code review](#testing-bugs-and-code-review) | 15 |
 | [Delivery and reliability](#delivery-and-reliability) | 24 |
-| [Defensive security and privacy](#defensive-security) | 7 |
-| [Data, databases, and spreadsheets](#data-and-spreadsheets) | 18 |
-| [Frontend, accessibility, and product design](#frontend-and-design) | 19 |
-| [Godot and game design](#godot) | 8 |
+| [Defensive security and privacy](#defensive-security-and-privacy) | 7 |
+| [Data, databases, and spreadsheets](#data-databases-and-spreadsheets) | 18 |
+| [Frontend, accessibility, and product design](#frontend-accessibility-and-product-design) | 19 |
+| [Godot and game design](#godot-and-game-design) | 8 |
 | [Graphics and illustration](#graphics-and-illustration) | 11 |
-| [Photo, video, and audio](#photo-video-audio) | 15 |
-| [Writing, research, and learning](#writing-research-learning) | 20 |
-| [Business, product, and operations](#business-product-ops) | 21 |
-| [CAD, site design, and civil coordination](#cad-and-site-design) | 12 |
-| [AI workflows and decision-making](#ai-workflows) | 16 |
+| [Photo, video, and audio](#photo-video-and-audio) | 15 |
+| [Writing, research, and learning](#writing-research-and-learning) | 20 |
+| [Business, product, and operations](#business-product-and-operations) | 21 |
+| [CAD, site design, and civil coordination](#cad-site-design-and-civil-coordination) | 12 |
+| [AI workflows and decision-making](#ai-workflows-and-decision-making) | 16 |
 
-<a id="software-architecture"></a>
 ## Software architecture and APIs
 Software contracts, stable boundaries, and systems behavior.
 
@@ -44,7 +43,6 @@ Software contracts, stable boundaries, and systems behavior.
 - [transactional-event-handoff](skills/transactional-event-handoff/SKILL.md) — Plan a durable handoff between committed state and asynchronous event delivery.
 - [webhook-consumer-contract](skills/webhook-consumer-contract/SKILL.md) — Handle delivery duplication and ordering without assuming exactly-once delivery.
 
-<a id="testing-and-review"></a>
 ## Testing, bugs, and code review
 Focused reproduction, verification, and controlled changes.
 
@@ -64,7 +62,6 @@ Focused reproduction, verification, and controlled changes.
 - [synthetic-fixture-forge](skills/synthetic-fixture-forge/SKILL.md) — Create tiny harmless datasets that isolate one behavior
 - [test-matrix-pruner](skills/test-matrix-pruner/SKILL.md) — Reduce regression runtime without removing locked interactions
 
-<a id="delivery-and-reliability"></a>
 ## Delivery and reliability
 CI, releases, operations, caching, and observability.
 
@@ -93,7 +90,6 @@ CI, releases, operations, caching, and observability.
 - [telemetry-label-budget](skills/telemetry-label-budget/SKILL.md) — Bound metric dimensions without losing useful splits.
 - [trace-gap-locator](skills/trace-gap-locator/SKILL.md) — Locate likely instrumentation gaps without confusing absence with sampling.
 
-<a id="defensive-security"></a>
 ## Defensive security and privacy
 Authorized review, provenance, least privilege, and redaction.
 
@@ -105,7 +101,6 @@ Authorized review, provenance, least privilege, and redaction.
 - [redaction-export-proof](skills/redaction-export-proof/SKILL.md) — Verify visible and hidden exposure channels in an authorized redacted copy
 - [secure-defaults-review](skills/secure-defaults-review/SKILL.md) — Audit authorized code for defensive policy invariants and least privilege
 
-<a id="data-and-spreadsheets"></a>
 ## Data, databases, and spreadsheets
 Ingestion, storage, measurement, and reliable reporting.
 
@@ -128,7 +123,6 @@ Ingestion, storage, measurement, and reliable reporting.
 - [transaction-retry-contract](skills/transaction-retry-contract/SKILL.md) — Prevent partial effects and duplication across transaction retries.
 - [units-and-bases-check](skills/units-and-bases-check/SKILL.md) — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
 
-<a id="frontend-and-design"></a>
 ## Frontend, accessibility, and product design
 Interface behavior, readability, design evidence, and performance.
 
@@ -152,7 +146,6 @@ Interface behavior, readability, design evidence, and performance.
 - [stale-response-reconciliation](skills/stale-response-reconciliation/SKILL.md) — Scope async results to the user intent that produced them.
 - [ui-state-matrix](skills/ui-state-matrix/SKILL.md) — Verify critical transitions, recovery and keyboard or touch behavior
 
-<a id="godot"></a>
 ## Godot and game design
 Playable maps, 3D models, controls, and engine constraints.
 
@@ -165,7 +158,6 @@ Playable maps, 3D models, controls, and engine constraints.
 - [godot-save-shape-review](skills/godot-save-shape-review/SKILL.md) — Plan resilient save records independent of scene-tree paths.
 - [godot-scene-architecture](skills/godot-scene-architecture/SKILL.md) — Compose replaceable Godot scenes with clear state ownership
 
-<a id="graphics-and-illustration"></a>
 ## Graphics and illustration
 Visual direction, graphics systems, and asset exports.
 
@@ -181,7 +173,6 @@ Visual direction, graphics systems, and asset exports.
 - [vector-export-audit](skills/vector-export-audit/SKILL.md) — Check vector assets at the real output dimensions and renderer
 - [visual-direction-brief](skills/visual-direction-brief/SKILL.md) — Translate a mood into specific production choices and proof checks
 
-<a id="photo-video-audio"></a>
 ## Photo, video, and audio
 Plan, capture, edit, and deliver creative media.
 
@@ -201,7 +192,6 @@ Plan, capture, edit, and deliver creative media.
 - [silent-coverage-map](skills/silent-coverage-map/SKILL.md) — Make mute-first video coverage communicate setup, action, and consequence.
 - [subtitle-localization-brief](skills/subtitle-localization-brief/SKILL.md) — Localize timed subtitles with readable cue lengths and a review queue.
 
-<a id="writing-research-learning"></a>
 ## Writing, research, and learning
 Source-backed explanation, documentation, and study.
 
@@ -226,7 +216,6 @@ Source-backed explanation, documentation, and study.
 - [system-flow-explainer](skills/system-flow-explainer/SKILL.md) — Build a self-contained interactive explainer with truthful state changes.
 - [timeline-reconciler](skills/timeline-reconciler/SKILL.md) — Separate occurrence from observation and avoid false event ordering
 
-<a id="business-product-ops"></a>
 ## Business, product, and operations
 Product planning, client work, sales, support, and team processes.
 
@@ -252,7 +241,6 @@ Product planning, client work, sales, support, and team processes.
 - [tiny-experiment-designer](skills/tiny-experiment-designer/SKILL.md) — Turn a vague comparison into a bounded test with an honest decision rule.
 - [vendor-requirement-scorecard](skills/vendor-requirement-scorecard/SKILL.md) — Compare vendor offers against documented requirements without buying
 
-<a id="cad-and-site-design"></a>
 ## CAD, site design, and civil coordination
 Concept models, spatial data, drawings, and multidisciplinary handoffs.
 
@@ -269,7 +257,6 @@ Concept models, spatial data, drawings, and multidisciplinary handoffs.
 - [stakeholder-comment-disposition](skills/stakeholder-comment-disposition/SKILL.md) — Track comment decisions without silently closing conflicts.
 - [terrain-section-first](skills/terrain-section-first/SKILL.md) — Compare early terrain and site layouts with sections before spending time on 3D detail.
 
-<a id="ai-workflows"></a>
 ## AI workflows and decision-making
 Agent coordination, skill discovery, evaluation, and evidence-based judgment.
 
