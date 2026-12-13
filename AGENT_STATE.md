@@ -88,3 +88,6 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - configuration-drift-audit — Compare allowed redacted settings and report drift without values
 - patch-review-triage — Prioritize observable correctness and compatibility risks in code reviews
 - creator-repurpose-kit — Adapt approved evidence across formats without strengthening claims
+
+### v0.11 | Cycle complete
+- council-review — Resolve important disagreements with independent lenses and evidence-weighted synthesis

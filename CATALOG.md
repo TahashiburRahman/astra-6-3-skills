@@ -43,3 +43,6 @@
 - [configuration-drift-audit](skills/configuration-drift-audit/SKILL.md) — Compare allowed redacted settings and report drift without values
 - [patch-review-triage](skills/patch-review-triage/SKILL.md) — Prioritize observable correctness and compatibility risks in code reviews
 - [creator-repurpose-kit](skills/creator-repurpose-kit/SKILL.md) — Adapt approved evidence across formats without strengthening claims
+
+## v0.11
+- [council-review](skills/council-review/SKILL.md) — Resolve important disagreements with independent lenses and evidence-weighted synthesis

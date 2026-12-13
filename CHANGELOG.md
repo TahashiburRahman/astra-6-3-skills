@@ -43,3 +43,6 @@
 - Added configuration-drift-audit: Compare allowed redacted settings and report drift without values.
 - Added patch-review-triage: Prioritize observable correctness and compatibility risks in code reviews.
 - Added creator-repurpose-kit: Adapt approved evidence across formats without strengthening claims.
+
+## v0.11
+- Added council-review: Resolve important disagreements with independent lenses and evidence-weighted synthesis.
