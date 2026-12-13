@@ -60,3 +60,7 @@
 - [photo-retouch-proof](skills/photo-retouch-proof/SKILL.md) — Correct photos non-destructively and verify the actual export
 - [rough-cut-diagnostic](skills/rough-cut-diagnostic/SKILL.md) — Find the smallest video edit that restores comprehension
 - [motion-graphics-cue-sheet](skills/motion-graphics-cue-sheet/SKILL.md) — Plan readable motion timing and a steady fallback
+
+## v0.15
+- [protected-crop-planner](skills/protected-crop-planner/SKILL.md) — Compute exact display crops that preserve all specified subject boxes
+- [print-handoff-preflight](skills/print-handoff-preflight/SKILL.md) — Verify vendor requirements against the actual print export

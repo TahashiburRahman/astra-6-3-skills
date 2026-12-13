@@ -60,3 +60,7 @@
 - Added photo-retouch-proof: Correct photos non-destructively and verify the actual export.
 - Added rough-cut-diagnostic: Find the smallest video edit that restores comprehension.
 - Added motion-graphics-cue-sheet: Plan readable motion timing and a steady fallback.
+
+## v0.15
+- Added protected-crop-planner: Compute exact display crops that preserve all specified subject boxes.
+- Added print-handoff-preflight: Verify vendor requirements against the actual print export.

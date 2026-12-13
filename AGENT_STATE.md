@@ -105,3 +105,7 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - photo-retouch-proof — Correct photos non-destructively and verify the actual export
 - rough-cut-diagnostic — Find the smallest video edit that restores comprehension
 - motion-graphics-cue-sheet — Plan readable motion timing and a steady fallback
+
+### v0.15 | Cycle complete
+- protected-crop-planner — Compute exact display crops that preserve all specified subject boxes
+- print-handoff-preflight — Verify vendor requirements against the actual print export
