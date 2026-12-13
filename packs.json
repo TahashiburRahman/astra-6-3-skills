@@ -77,7 +77,10 @@
       "data-shape-preflight",
       "crosstab-audit",
       "output-contract-check",
-      "units-and-bases-check"
+      "units-and-bases-check",
+      "sampling-sanity",
+      "missingness-pattern-map",
+      "measurement-resolution-check"
     ]
   },
   "astra-editorial-and-research": {

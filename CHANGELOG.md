@@ -240,3 +240,8 @@
 - Added godot-save-shape-review: Plan resilient save records independent of scene-tree paths..
 - Added godot-input-context-map: Prevent one control from leaking across input contexts..
 - Added godot-modular-room-kit: Specify modular room connections and visual variations..
+
+## v0.52
+- Added sampling-sanity: Identify missing groups and selection bias before summarizing a sample..
+- Added missingness-pattern-map: Distinguish unknown, not applicable, and observed zero..
+- Added measurement-resolution-check: Prevent false precision in rounded or coarse measurements..

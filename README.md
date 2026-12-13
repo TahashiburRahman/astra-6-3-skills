@@ -268,3 +268,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [godot-save-shape-review](skills/godot-save-shape-review/SKILL.md) — Plan resilient save records independent of scene-tree paths.
 - [godot-input-context-map](skills/godot-input-context-map/SKILL.md) — Prevent one control from leaking across input contexts.
 - [godot-modular-room-kit](skills/godot-modular-room-kit/SKILL.md) — Specify modular room connections and visual variations.
+
+### v0.52
+- [sampling-sanity](skills/sampling-sanity/SKILL.md) — Identify missing groups and selection bias before summarizing a sample.
+- [missingness-pattern-map](skills/missingness-pattern-map/SKILL.md) — Distinguish unknown, not applicable, and observed zero.
+- [measurement-resolution-check](skills/measurement-resolution-check/SKILL.md) — Prevent false precision in rounded or coarse measurements.

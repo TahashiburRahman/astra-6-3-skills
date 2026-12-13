@@ -285,3 +285,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - godot-save-shape-review — Plan resilient save records independent of scene-tree paths.
 - godot-input-context-map — Prevent one control from leaking across input contexts.
 - godot-modular-room-kit — Specify modular room connections and visual variations.
+
+### v0.52 | Cycle complete
+- sampling-sanity — Identify missing groups and selection bias before summarizing a sample.
+- missingness-pattern-map — Distinguish unknown, not applicable, and observed zero.
+- measurement-resolution-check — Prevent false precision in rounded or coarse measurements.
