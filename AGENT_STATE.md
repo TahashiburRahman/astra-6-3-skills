@@ -70,3 +70,14 @@ Cycle in progress: none at scaffold.
 ### v0.8 | Cycle complete
 - timeline-reconciler — Separate occurrence from observation and avoid false event ordering
 - rubric-calibrator — Separate mandatory gates, missing evidence and subjective scores
+
+- configuration-drift-audit — separate intended defaults from observed configuration
+- patch-review-triage — prioritize correctness and data-loss risks in a diff
+- creator-repurpose-kit — adapt a proof point across formats without repeating copy
+- content-series-map — sequence lessons by what the audience can do next
+- dependency-trust-notes — record verified package provenance and update conditions
+
+### v0.9 | Cycle complete
+- minimal-regression-case — Reduce a functional bug to a regression at the real entry point
+- secure-defaults-review — Audit authorized code for defensive policy invariants and least privilege
+- creator-angle-workbench — Find a source-backed hook and useful audience payoff

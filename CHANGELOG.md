@@ -33,3 +33,8 @@
 ## v0.8
 - Added timeline-reconciler: Separate occurrence from observation and avoid false event ordering.
 - Added rubric-calibrator: Separate mandatory gates, missing evidence and subjective scores.
+
+## v0.9
+- Added minimal-regression-case: Reduce a functional bug to a regression at the real entry point.
+- Added secure-defaults-review: Audit authorized code for defensive policy invariants and least privilege.
+- Added creator-angle-workbench: Find a source-backed hook and useful audience payoff.

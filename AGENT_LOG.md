@@ -9,3 +9,4 @@
 2026-12-13T07:40:04Z | v0.7 | Picked two ways to stop overclaiming after a small change: trigger boundary fixtures and comparison of dated snapshots. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T07:40:55Z | Packaging | v0.7 portable manifest installed in a clean Codex CLI profile with only its two new skills. Root-local marketplace source also installed a synthetic fixture. No live model routing was tested.
 2026-12-13T07:40:55Z | v0.8 | Picked timestamp reconciliation and rubric calibration. Included the isolated-tested root marketplace recipe. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T08:00:54Z | v0.9 | Prioritized programming, defensive security, and creator work at the owner’s direction. Consulted public OWASP authorization guidance for defensive guardrails; no private or offensive target activity. | Scoped structure, manifest and included local fixture tests PASS.

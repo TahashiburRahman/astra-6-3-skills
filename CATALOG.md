@@ -33,3 +33,8 @@
 ## v0.8
 - [timeline-reconciler](skills/timeline-reconciler/SKILL.md) — Separate occurrence from observation and avoid false event ordering
 - [rubric-calibrator](skills/rubric-calibrator/SKILL.md) — Separate mandatory gates, missing evidence and subjective scores
+
+## v0.9
+- [minimal-regression-case](skills/minimal-regression-case/SKILL.md) — Reduce a functional bug to a regression at the real entry point
+- [secure-defaults-review](skills/secure-defaults-review/SKILL.md) — Audit authorized code for defensive policy invariants and least privilege
+- [creator-angle-workbench](skills/creator-angle-workbench/SKILL.md) — Find a source-backed hook and useful audience payoff
