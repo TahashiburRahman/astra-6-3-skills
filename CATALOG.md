@@ -329,3 +329,8 @@
 
 ## v0.70
 - [aggregate-invariant-tests](skills/aggregate-invariant-tests/SKILL.md) — Define independent invariants for derived totals.
+
+## v0.71
+- [request-deadline-budget](skills/request-deadline-budget/SKILL.md) — Distribute a single deadline across the downstream critical path.
+- [telemetry-label-budget](skills/telemetry-label-budget/SKILL.md) — Bound metric dimensions without losing useful splits.
+- [trace-gap-locator](skills/trace-gap-locator/SKILL.md) — Locate likely instrumentation gaps without confusing absence with sampling.

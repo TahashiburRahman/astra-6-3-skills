@@ -374,3 +374,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 
 ### v0.70 | Cycle complete
 - aggregate-invariant-tests — Define independent invariants for derived totals.
+
+### v0.71 | Cycle complete
+- request-deadline-budget — Distribute a single deadline across the downstream critical path.
+- telemetry-label-budget — Bound metric dimensions without losing useful splits.
+- trace-gap-locator — Locate likely instrumentation gaps without confusing absence with sampling.

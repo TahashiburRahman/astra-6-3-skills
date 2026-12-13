@@ -329,3 +329,8 @@
 
 ## v0.70
 - Added aggregate-invariant-tests: Define independent invariants for derived totals..
+
+## v0.71
+- Added request-deadline-budget: Distribute a single deadline across the downstream critical path..
+- Added telemetry-label-budget: Bound metric dimensions without losing useful splits..
+- Added trace-gap-locator: Locate likely instrumentation gaps without confusing absence with sampling..

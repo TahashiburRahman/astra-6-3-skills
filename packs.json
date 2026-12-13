@@ -56,7 +56,10 @@
       "adapter-contract-fixtures",
       "serialization-compatibility-probe",
       "cache-invalidation-map",
-      "aggregate-invariant-tests"
+      "aggregate-invariant-tests",
+      "request-deadline-budget",
+      "telemetry-label-budget",
+      "trace-gap-locator"
     ]
   },
   "astra-defensive-review": {
