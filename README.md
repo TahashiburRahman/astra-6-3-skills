@@ -30,7 +30,7 @@
 ## Evidence and contributions
 
 - [Full catalog](CATALOG.md), [machine-readable categories](categories.json), [coverage map](docs/COVERAGE.md), and [changelog](CHANGELOG.md).
-- [Comparison with seven public skill projects](docs/SKILL-COMPARISON.md) and what the v2.3 checks do and don't establish.
+- [Comparison with seven public skill projects](docs/SKILL-COMPARISON.md) and [benchmark results](docs/BENCHMARK-NOTES.md), including limits.
 - [Contribute](CONTRIBUTING.md): bring a concrete workflow, two realistic examples, and a way to tell whether it helped.
 
 MIT licensed. Independent community project, not an official OpenAI product. Access, tool features, and usage limits are set by your AI host. The public GitHub release is not a listing in the ChatGPT Plugins Directory.

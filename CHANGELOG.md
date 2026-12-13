@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Clarified source fidelity and verifiable outcomes in Audio Depth Storyboard and Silent Coverage Map.
+- Normalized the Data Join Cardinality trigger and documented the blind retest.
+
 ## v0.1
 - Added claim-source-matrix: Audit decision-relevant claims without overstating what sources prove.
 - Added ambiguity-cartographer: Resolve an unclear request with a check that changes the next action.

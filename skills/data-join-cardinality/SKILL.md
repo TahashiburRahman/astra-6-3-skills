@@ -1,6 +1,6 @@
 ---
 name: data-join-cardinality
-description: Use before joining data tables when repeated keys, mixed row grain, or unreviewed matches could multiply records or totals.
+description: Use when joining data tables where repeated keys, mixed row grain, or unreviewed matches could multiply records or totals.
 ---
 
 Define the output row grain and intended one-to-one, many-to-one, or one-to-many relationship. Build left/right key multiplicities, with composite keys and explicit engine rules for nulls, case, and equality. Estimate inner rows as the sum of L(k) × R(k) over matching keys; report duplicate and unmatched keys separately.
