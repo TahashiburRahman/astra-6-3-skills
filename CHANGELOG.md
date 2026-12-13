@@ -321,3 +321,8 @@
 - Added state-transition-table: Turn scattered branching into an explicit transition contract..
 - Added domain-identity-boundaries: Separate stable entity identity from display fields and foreign identifiers..
 - Added clock-seam-tests: Design deterministic tests at precise time boundaries..
+
+## v0.69
+- Added adapter-contract-fixtures: Isolate provider representation at a tested adapter boundary..
+- Added serialization-compatibility-probe: Design format evolution checks across mixed versions..
+- Added cache-invalidation-map: Invalidate relevant cache entries without clearing unrelated content..

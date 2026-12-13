@@ -321,3 +321,8 @@
 - [state-transition-table](skills/state-transition-table/SKILL.md) — Turn scattered branching into an explicit transition contract.
 - [domain-identity-boundaries](skills/domain-identity-boundaries/SKILL.md) — Separate stable entity identity from display fields and foreign identifiers.
 - [clock-seam-tests](skills/clock-seam-tests/SKILL.md) — Design deterministic tests at precise time boundaries.
+
+## v0.69
+- [adapter-contract-fixtures](skills/adapter-contract-fixtures/SKILL.md) — Isolate provider representation at a tested adapter boundary.
+- [serialization-compatibility-probe](skills/serialization-compatibility-probe/SKILL.md) — Design format evolution checks across mixed versions.
+- [cache-invalidation-map](skills/cache-invalidation-map/SKILL.md) — Invalidate relevant cache entries without clearing unrelated content.

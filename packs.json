@@ -52,7 +52,10 @@
       "compound-index-query-fit",
       "state-transition-table",
       "domain-identity-boundaries",
-      "clock-seam-tests"
+      "clock-seam-tests",
+      "adapter-contract-fixtures",
+      "serialization-compatibility-probe",
+      "cache-invalidation-map"
     ]
   },
   "astra-defensive-review": {

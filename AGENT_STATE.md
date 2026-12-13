@@ -366,3 +366,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - state-transition-table — Turn scattered branching into an explicit transition contract.
 - domain-identity-boundaries — Separate stable entity identity from display fields and foreign identifiers.
 - clock-seam-tests — Design deterministic tests at precise time boundaries.
+
+### v0.69 | Cycle complete
+- adapter-contract-fixtures — Isolate provider representation at a tested adapter boundary.
+- serialization-compatibility-probe — Design format evolution checks across mixed versions.
+- cache-invalidation-map — Invalidate relevant cache entries without clearing unrelated content.
