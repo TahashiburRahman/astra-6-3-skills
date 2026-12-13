@@ -356,3 +356,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 
 ### v0.66 | Cycle complete
 - responsive-image-source-selection — Match image display sizes and resource choices instead of shipping a universal asset.
+
+### v0.67 | Cycle complete
+- decimal-policy-map — Make precision, rounding and unit policy executable.
+- transaction-retry-contract — Prevent partial effects and duplication across transaction retries.
+- compound-index-query-fit — Connect index choices to predicates, sorting and data distribution.

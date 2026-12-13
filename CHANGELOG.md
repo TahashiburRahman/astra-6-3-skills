@@ -311,3 +311,8 @@
 
 ## v0.66
 - Added responsive-image-source-selection: Match image display sizes and resource choices instead of shipping a universal asset..
+
+## v0.67
+- Added decimal-policy-map: Make precision, rounding and unit policy executable..
+- Added transaction-retry-contract: Prevent partial effects and duplication across transaction retries..
+- Added compound-index-query-fit: Connect index choices to predicates, sorting and data distribution..

@@ -46,7 +46,10 @@
       "client-bundle-boundary",
       "motion-alternative-design",
       "stale-response-reconciliation",
-      "responsive-image-source-selection"
+      "responsive-image-source-selection",
+      "decimal-policy-map",
+      "transaction-retry-contract",
+      "compound-index-query-fit"
     ]
   },
   "astra-defensive-review": {

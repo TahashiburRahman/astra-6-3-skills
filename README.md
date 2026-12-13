@@ -347,3 +347,8 @@ Authoring stopped at the requested cap. Runtime and installation tests remained 
 
 ### v0.66
 - [responsive-image-source-selection](skills/responsive-image-source-selection/SKILL.md) — Match image display sizes and resource choices instead of shipping a universal asset.
+
+### v0.67
+- [decimal-policy-map](skills/decimal-policy-map/SKILL.md) — Make precision, rounding and unit policy executable.
+- [transaction-retry-contract](skills/transaction-retry-contract/SKILL.md) — Prevent partial effects and duplication across transaction retries.
+- [compound-index-query-fit](skills/compound-index-query-fit/SKILL.md) — Connect index choices to predicates, sorting and data distribution.
