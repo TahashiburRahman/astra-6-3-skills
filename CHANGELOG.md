@@ -140,3 +140,8 @@
 - Added product-spec-brief: Turn a feature idea into testable product scope.
 - Added research-theme-synthesis: Synthesize research while tracking independent and contrary evidence.
 - Added process-runbook-capture: Capture an operating process with checkpoints and recovery.
+
+## v0.32
+- Added support-ticket-triage: Rank supplied tickets using scope impact and evidence.
+- Added support-reply-factcheck: Check support replies for accurate claims and commitments.
+- Added sales-call-prep: Build a discovery agenda from verified account context.

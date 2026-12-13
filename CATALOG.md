@@ -140,3 +140,8 @@
 - [product-spec-brief](skills/product-spec-brief/SKILL.md) — Turn a feature idea into testable product scope
 - [research-theme-synthesis](skills/research-theme-synthesis/SKILL.md) — Synthesize research while tracking independent and contrary evidence
 - [process-runbook-capture](skills/process-runbook-capture/SKILL.md) — Capture an operating process with checkpoints and recovery
+
+## v0.32
+- [support-ticket-triage](skills/support-ticket-triage/SKILL.md) — Rank supplied tickets using scope impact and evidence
+- [support-reply-factcheck](skills/support-reply-factcheck/SKILL.md) — Check support replies for accurate claims and commitments
+- [sales-call-prep](skills/sales-call-prep/SKILL.md) — Build a discovery agenda from verified account context

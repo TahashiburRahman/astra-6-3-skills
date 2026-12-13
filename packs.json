@@ -96,5 +96,26 @@
       "godot-lighting-language",
       "godot-frame-budget"
     ]
+  },
+  "astra-product-and-operations": {
+    "description": "Product specs, research synthesis, and repeatable operations from supplied material.",
+    "skills": [
+      "product-spec-brief",
+      "research-theme-synthesis",
+      "process-runbook-capture",
+      "release-impact-map",
+      "deadline-backplan",
+      "handoff-checkpointer"
+    ]
+  },
+  "astra-sales-and-support": {
+    "description": "Prep sales and customer support drafts using local material; no outbound contact.",
+    "skills": [
+      "sales-call-prep",
+      "support-ticket-triage",
+      "support-reply-factcheck",
+      "claim-source-matrix",
+      "draft-fact-lock"
+    ]
   }
 }

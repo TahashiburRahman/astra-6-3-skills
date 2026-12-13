@@ -185,3 +185,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - product-spec-brief — Turn a feature idea into testable product scope
 - research-theme-synthesis — Synthesize research while tracking independent and contrary evidence
 - process-runbook-capture — Capture an operating process with checkpoints and recovery
+
+### v0.32 | Cycle complete
+- support-ticket-triage — Rank supplied tickets using scope impact and evidence
+- support-reply-factcheck — Check support replies for accurate claims and commitments
+- sales-call-prep — Build a discovery agenda from verified account context
