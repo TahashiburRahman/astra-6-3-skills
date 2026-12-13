@@ -339,3 +339,8 @@
 - Added alert-action-contract: Design actionable alerts tied to user impact and recovery..
 - Added deploy-population-segmentation: Specify a rollout cohort and meaningful expansion gates..
 - Added feature-flag-retirement: Remove completed rollout branching safely and in the right order..
+
+## v0.73
+- Added graceful-shutdown-contract: Plan admission stop and bounded draining within the termination window..
+- Added cache-freshness-contract: Set freshness guarantees across client service and origin caches..
+- Added rollback-compatibility-gate: Decide whether rollback is compatible with records already written..

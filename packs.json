@@ -62,7 +62,10 @@
       "trace-gap-locator",
       "alert-action-contract",
       "deploy-population-segmentation",
-      "feature-flag-retirement"
+      "feature-flag-retirement",
+      "graceful-shutdown-contract",
+      "cache-freshness-contract",
+      "rollback-compatibility-gate"
     ]
   },
   "astra-defensive-review": {

@@ -339,3 +339,8 @@
 - [alert-action-contract](skills/alert-action-contract/SKILL.md) — Design actionable alerts tied to user impact and recovery.
 - [deploy-population-segmentation](skills/deploy-population-segmentation/SKILL.md) — Specify a rollout cohort and meaningful expansion gates.
 - [feature-flag-retirement](skills/feature-flag-retirement/SKILL.md) — Remove completed rollout branching safely and in the right order.
+
+## v0.73
+- [graceful-shutdown-contract](skills/graceful-shutdown-contract/SKILL.md) — Plan admission stop and bounded draining within the termination window.
+- [cache-freshness-contract](skills/cache-freshness-contract/SKILL.md) — Set freshness guarantees across client service and origin caches.
+- [rollback-compatibility-gate](skills/rollback-compatibility-gate/SKILL.md) — Decide whether rollback is compatible with records already written.

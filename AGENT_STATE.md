@@ -384,3 +384,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - alert-action-contract — Design actionable alerts tied to user impact and recovery.
 - deploy-population-segmentation — Specify a rollout cohort and meaningful expansion gates.
 - feature-flag-retirement — Remove completed rollout branching safely and in the right order.
+
+### v0.73 | Cycle complete
+- graceful-shutdown-contract — Plan admission stop and bounded draining within the termination window.
+- cache-freshness-contract — Set freshness guarantees across client service and origin caches.
+- rollback-compatibility-gate — Decide whether rollback is compatible with records already written.
