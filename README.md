@@ -125,3 +125,8 @@ Source and coverage map: [docs/COVERAGE.md](docs/COVERAGE.md). The lab builds or
 - [local-corpus-find](skills/local-corpus-find/SKILL.md) — Retrieve exact source passages from approved local text files
 - [offline-pdf-text-triage](skills/offline-pdf-text-triage/SKILL.md) — Extract or verify PDF text locally and flag OCR uncertainty
 - [local-media-probe](skills/local-media-probe/SKILL.md) — Check export metadata locally without a hosted inspection API
+
+### v0.24
+- [vector-export-audit](skills/vector-export-audit/SKILL.md) — Check vector assets at the real output dimensions and renderer
+- [redaction-export-proof](skills/redaction-export-proof/SKILL.md) — Verify visible and hidden exposure channels in an authorized redacted copy
+- [local-link-preflight](skills/local-link-preflight/SKILL.md) — Find broken relative file links without reaching the network

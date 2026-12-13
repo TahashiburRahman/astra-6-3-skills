@@ -101,3 +101,8 @@
 - Added local-corpus-find: Retrieve exact source passages from approved local text files.
 - Added offline-pdf-text-triage: Extract or verify PDF text locally and flag OCR uncertainty.
 - Added local-media-probe: Check export metadata locally without a hosted inspection API.
+
+## v0.24
+- Added vector-export-audit: Check vector assets at the real output dimensions and renderer.
+- Added redaction-export-proof: Verify visible and hidden exposure channels in an authorized redacted copy.
+- Added local-link-preflight: Find broken relative file links without reaching the network.
