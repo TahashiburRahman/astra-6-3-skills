@@ -85,7 +85,7 @@ Council inspiration: [team-attention/agent-council](https://github.com/team-atte
 
 ## Development batch
 
-Versions after v0.16 are tested development milestones, not released versions. They stay on development until the owner asks to promote them. The code and skills are MIT-licensed with no paid add-ons; normal host usage limits still apply.
+Versions after v0.16 are untagged development milestones. Hourly checkpoints may reach main; that does not make them releases. From v0.29 onward, runtime checks were deferred during authoring. The code and skills are MIT-licensed with no paid add-ons; normal host usage limits still apply.
 
 ### v0.17
 - [error-to-workflow-check](skills/error-to-workflow-check/SKILL.md) — Turn a verified mistake into a narrow, testable safeguard
@@ -208,3 +208,8 @@ For offline skill discovery in a full checkout, use `python tools/find_skills.py
 - [roadmap-dependency-map](skills/roadmap-dependency-map/SKILL.md) — Make product sequencing explainable without inventing delivery promises
 - [vendor-requirement-scorecard](skills/vendor-requirement-scorecard/SKILL.md) — Compare vendor offers against documented requirements without buying
 - [retrieval-practice-kit](skills/retrieval-practice-kit/SKILL.md) — Turn supplied lessons into recall and transfer practice
+
+### v0.40
+- [units-and-bases-check](skills/units-and-bases-check/SKILL.md) — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
+- [subtitle-localization-brief](skills/subtitle-localization-brief/SKILL.md) — Localize timed subtitles with readable cue lengths and a review queue.
+- [tiny-experiment-designer](skills/tiny-experiment-designer/SKILL.md) — Turn a vague comparison into a bounded test with an honest decision rule.

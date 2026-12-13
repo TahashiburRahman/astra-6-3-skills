@@ -180,3 +180,8 @@
 - [roadmap-dependency-map](skills/roadmap-dependency-map/SKILL.md) — Make product sequencing explainable without inventing delivery promises
 - [vendor-requirement-scorecard](skills/vendor-requirement-scorecard/SKILL.md) — Compare vendor offers against documented requirements without buying
 - [retrieval-practice-kit](skills/retrieval-practice-kit/SKILL.md) — Turn supplied lessons into recall and transfer practice
+
+## v0.40
+- [units-and-bases-check](skills/units-and-bases-check/SKILL.md) — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
+- [subtitle-localization-brief](skills/subtitle-localization-brief/SKILL.md) — Localize timed subtitles with readable cue lengths and a review queue.
+- [tiny-experiment-designer](skills/tiny-experiment-designer/SKILL.md) — Turn a vague comparison into a bounded test with an honest decision rule.

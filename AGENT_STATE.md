@@ -225,3 +225,8 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - roadmap-dependency-map — Make product sequencing explainable without inventing delivery promises
 - vendor-requirement-scorecard — Compare vendor offers against documented requirements without buying
 - retrieval-practice-kit — Turn supplied lessons into recall and transfer practice
+
+### v0.40 | Cycle complete
+- units-and-bases-check — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
+- subtitle-localization-brief — Localize timed subtitles with readable cue lengths and a review queue.
+- tiny-experiment-designer — Turn a vague comparison into a bounded test with an honest decision rule.

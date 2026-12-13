@@ -34,7 +34,8 @@
       "protected-crop-planner",
       "illustration-continuity-board",
       "creator-angle-workbench",
-      "creator-repurpose-kit"
+      "creator-repurpose-kit",
+      "subtitle-localization-brief"
     ]
   },
   "astra-council-and-evaluation": {
@@ -57,7 +58,8 @@
       "presentation-storyboard",
       "data-shape-preflight",
       "crosstab-audit",
-      "output-contract-check"
+      "output-contract-check",
+      "units-and-bases-check"
     ]
   },
   "astra-editorial-and-research": {
@@ -70,7 +72,8 @@
       "offline-pdf-text-triage",
       "shot-list-from-script",
       "content-series-map",
-      "creator-angle-workbench"
+      "creator-angle-workbench",
+      "tiny-experiment-designer"
     ]
   },
   "astra-local-production": {
