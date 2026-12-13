@@ -13,3 +13,7 @@
 - Added idea-collision-lab: Generate distinct ideas by transferring rules from other domains.
 - Added contrastive-tutor: Diagnose a misconception with a one-variable problem pair.
 - Added draft-fact-lock: Improve tone without changing claims or commitments.
+
+## v0.4
+- Added deadline-backplan: Compute latest starts and margin for a dependency graph.
+- Added benchmark-truth-label: Report measured evidence without upgrading a proxy to a field outcome.

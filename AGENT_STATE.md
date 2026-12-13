@@ -50,3 +50,7 @@ Cycle in progress: none at scaffold.
 - idea-collision-lab — Generate distinct ideas by transferring rules from other domains
 - contrastive-tutor — Diagnose a misconception with a one-variable problem pair
 - draft-fact-lock — Improve tone without changing claims or commitments
+
+### v0.4 | Cycle complete
+- deadline-backplan — Compute latest starts and margin for a dependency graph
+- benchmark-truth-label — Report measured evidence without upgrading a proxy to a field outcome

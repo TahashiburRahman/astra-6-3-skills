@@ -23,3 +23,7 @@ Run the scoped checks with `python tools/check_cycle.py skills/<skill-name>` (Py
 - [idea-collision-lab](skills/idea-collision-lab/SKILL.md) — Generate distinct ideas by transferring rules from other domains
 - [contrastive-tutor](skills/contrastive-tutor/SKILL.md) — Diagnose a misconception with a one-variable problem pair
 - [draft-fact-lock](skills/draft-fact-lock/SKILL.md) — Improve tone without changing claims or commitments
+
+### v0.4
+- [deadline-backplan](skills/deadline-backplan/SKILL.md) — Compute latest starts and margin for a dependency graph
+- [benchmark-truth-label](skills/benchmark-truth-label/SKILL.md) — Report measured evidence without upgrading a proxy to a field outcome

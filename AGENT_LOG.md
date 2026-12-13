@@ -3,3 +3,4 @@
 2026-12-13T07:34:15Z | v0.1 | Picked three complementary reliability skills for claims, intent, and uncertain state. Two council drafts reviewed and adapted. Three scoped structure checks + manifest PASS; no live invocation tests.
 2026-12-13T07:35:49Z | v0.2 | Picked a deterministic data check and a crisp way to frame recommendations that can expire. CLI auth unavailable; private tag via browser. | Scoped structure, manifest and included local fixture tests PASS.
 2026-12-13T07:36:33Z | v0.3 | Picked workflows for creative divergence, learning diagnosis and editorial fidelity; validated scoped files and examples structure only. | Scoped structure, manifest and included local fixture tests PASS.
+2026-12-13T07:37:28Z | v0.4 | Picked backward scheduling and benchmark labeling to expose hidden constraints and avoid overstating test evidence. | Scoped structure, manifest and included local fixture tests PASS.
