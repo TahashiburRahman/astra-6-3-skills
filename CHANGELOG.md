@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- The read-only share preflight now flags supported inherited Word style signals and unresolved style chains without exposing values.
+- Added an independent six-session GPT-6.3 Astra comparison on the three public Office-authored samples. All intended edits succeeded; desktop Microsoft Office remains unverified.
+
 ## v5.6.1
 - Broadened the read-only sharing scan to more Office metadata, hidden content, PPTX, and PDF annotation types. No results still does not establish safety.
 - Preserved verified passive PDF web links; retained explicit refusals for bookmarks, tags, and unsupported annotations or actions. Accept stable pypdf 7.x from 7.3.1, with CI pinned to 7.3.1.

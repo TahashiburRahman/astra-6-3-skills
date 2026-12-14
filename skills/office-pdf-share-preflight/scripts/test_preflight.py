@@ -82,6 +82,51 @@ class Preflight(unittest.TestCase):
             "office_manager_fields": 1, "office_custom_property_entries": 1,
         })
 
+    def test_word_inherited_vanish_and_direct_override(self):
+        path = self.office("docx", {
+            "word/document.xml": f'<w:document xmlns:w="{s.WORD}"><w:body>'
+                '<w:p><w:pPr><w:pStyle w:val="DO_NOT_EMIT_child"/></w:pPr>'
+                '<w:hyperlink><w:r><w:t>DO_NOT_EMIT</w:t></w:r></w:hyperlink>'
+                '<w:r><w:rPr><w:vanish w:val="off"/></w:rPr><w:t>visible</w:t></w:r>'
+                '<w:r><w:rPr><w:vanish/></w:rPr><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:rStyle w:val="Invisible"/></w:rPr><w:t>visible by toggle</w:t></w:r>'
+                '</w:p><w:p><w:r><w:rPr><w:rStyle w:val="Invisible"/></w:rPr>'
+                '<w:t>DO_NOT_EMIT</w:t></w:r></w:p></w:body></w:document>',
+            "word/styles.xml": f'<w:styles xmlns:w="{s.WORD}">'
+                '<w:style w:type="paragraph" w:styleId="DO_NOT_EMIT_parent">'
+                '<w:name w:val="DO_NOT_EMIT"/><w:rPr><w:vanish/></w:rPr></w:style>'
+                '<w:style w:type="paragraph" w:styleId="DO_NOT_EMIT_child">'
+                '<w:basedOn w:val="DO_NOT_EMIT_parent"/><w:rPr><w:vanish w:val="false"/></w:rPr></w:style>'
+                '<w:style w:type="character" w:styleId="Invisible">'
+                '<w:basedOn w:val="HiddenChar"/><w:rPr/></w:style>'
+                '<w:style w:type="character" w:styleId="HiddenChar">'
+                '<w:rPr><w:vanish w:val="on"/></w:rPr></w:style></w:styles>',
+        })
+        self.assertEqual(self.run_scan(path, 1)["findings"], {
+            "word_direct_hidden_text_runs": 1, "word_style_hidden_text_runs": 2,
+        })
+
+    def test_word_vanish_defaults_and_unresolved_styles(self):
+        path = self.office("docx", {
+            "word/document.xml": f'<w:document xmlns:w="{s.WORD}"><w:body><w:p>'
+                '<w:r><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:rStyle w:val="DO_NOT_EMIT_cycle"/></w:rPr><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:rStyle w:val="Missing"/></w:rPr><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:rStyle w:val="Duplicate"/></w:rPr><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:vanish w:val="DO_NOT_EMIT"/></w:rPr><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:rStyle w:val="Missing"/><w:vanish w:val="0"/></w:rPr>'
+                '<w:t>visible</w:t></w:r></w:p></w:body></w:document>',
+            "word/styles.xml": f'<w:styles xmlns:w="{s.WORD}">'
+                '<w:docDefaults><w:rPrDefault><w:rPr><w:vanish/></w:rPr></w:rPrDefault></w:docDefaults>'
+                '<w:style w:type="character" w:styleId="DO_NOT_EMIT_cycle">'
+                '<w:basedOn w:val="DO_NOT_EMIT_cycle"/></w:style>'
+                '<w:style w:type="character" w:styleId="Duplicate"/>'
+                '<w:style w:type="character" w:styleId="Duplicate"/></w:styles>',
+        })
+        self.assertEqual(self.run_scan(path, 1)["findings"], {
+            "word_style_hidden_text_runs": 1, "word_unresolved_hidden_text_runs": 4,
+        })
+
     def test_excel_hidden_rows_and_column_ranges(self):
         path = self.office("xlsx", {
             "xl/workbook.xml": f'<workbook xmlns="{s.SHEET}"/>',

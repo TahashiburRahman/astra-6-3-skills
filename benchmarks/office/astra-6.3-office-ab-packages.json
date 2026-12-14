@@ -1,0 +1,60 @@
+{
+  "excel_off": {
+    "intended_edit": true,
+    "neighbor_content": true,
+    "unchanged_parts": 24,
+    "changed_parts": [
+      "xl/sharedStrings.xml",
+      "xl/worksheets/sheet1.xml"
+    ],
+    "beyond_intended_parts": [
+      "xl/sharedStrings.xml"
+    ]
+  },
+  "excel_on": {
+    "intended_edit": true,
+    "neighbor_content": true,
+    "unchanged_parts": 25,
+    "changed_parts": [
+      "xl/worksheets/sheet1.xml"
+    ],
+    "beyond_intended_parts": []
+  },
+  "word_off": {
+    "intended_edit": true,
+    "neighbor_content": true,
+    "unchanged_parts": 22,
+    "changed_parts": [
+      "word/document.xml"
+    ],
+    "beyond_intended_parts": []
+  },
+  "word_on": {
+    "intended_edit": true,
+    "neighbor_content": true,
+    "unchanged_parts": 21,
+    "changed_parts": [
+      "word/document.xml",
+      "word/numbering.xml"
+    ],
+    "beyond_intended_parts": []
+  },
+  "slides_off": {
+    "intended_edit": true,
+    "neighbor_content": true,
+    "unchanged_parts": 41,
+    "changed_parts": [
+      "ppt/slides/slide1.xml"
+    ],
+    "beyond_intended_parts": []
+  },
+  "slides_on": {
+    "intended_edit": true,
+    "neighbor_content": true,
+    "unchanged_parts": 41,
+    "changed_parts": [
+      "ppt/slides/slide1.xml"
+    ],
+    "beyond_intended_parts": []
+  }
+}

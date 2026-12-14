@@ -16,4 +16,4 @@ Repeat the flag for other pages where the requested edit should appear. The tool
 - **Office-authored sample:** public inputs report Microsoft Office as the writing application. The release smoke is separate from generated fixtures.
 - **Native Microsoft Office:** saved output reopened and checked in desktop Word, Excel, or PowerPoint. This remains unverified. LibreOffice render evidence does not count as native Office evidence.
 
-See [the public-sample run](../benchmarks/office/OFFICE-SAMPLE-RUN.md) for exact results. We do not have a real-file, with-and-without-skill GPT-6.3 trial for each editor. A comparison should record the fixture ID, same task/model/access on both arms, wrong edits, unintended changes, and time to a verified output. Count refusals and retries rather than dropping them from timing.
+See [the public-sample run](../benchmarks/office/OFFICE-SAMPLE-RUN.md) for exact results. The [GPT-6.3 Astra real-file comparison](../benchmarks/office/ASTRA-OFFICE-AB.md) provides one run per editor per condition. All six edits passed the scoped checks. It did not measure end-to-end timing or native Microsoft Office compatibility.

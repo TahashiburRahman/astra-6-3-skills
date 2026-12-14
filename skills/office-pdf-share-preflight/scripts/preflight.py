@@ -54,6 +54,111 @@ def read_xml(z, name, budget):
     return ET.fromstring(text)
 
 
+W = f"{{{WORD}}}"
+MALFORMED = object()
+MAX_STYLE_CHAIN = 64
+
+
+def word_value(node, path, decode):
+    """Read one optional property, distinguishing absent from invalid."""
+    matches = node.findall(path)
+    if not matches:
+        return None
+    return decode(matches[0]) if len(matches) == 1 else MALFORMED
+
+
+def word_onoff(value):
+    if value in ("true", "1", "on"):
+        return True
+    if value in ("false", "0", "off"):
+        return False
+    return MALFORMED
+
+
+def word_vanish(node, path):
+    return word_value(node, path, lambda el: word_onoff(el.get(W + "val", "true")))
+
+
+def word_ref(node, path):
+    return word_value(node, path, lambda el: el.get(W + "val") or MALFORMED)
+
+
+class WordVisibility:
+    """Bounded Open XML style signals, not a model of the Word renderer."""
+
+    def __init__(self, root):
+        self.styles = {}
+        self.defaults = {}
+        self.resolved = {}
+        self.start = False
+        if root is None:
+            return
+        if root.tag != W + "styles":
+            self.start = MALFORMED
+            return
+        self.start = word_vanish(root, f"{W}docDefaults/{W}rPrDefault/{W}rPr/{W}vanish")
+        for el in root.findall(W + "style"):
+            key, kind = el.get(W + "styleId"), el.get(W + "type")
+            if not key:
+                continue
+            if key in self.styles:
+                self.styles[key] = MALFORMED
+            else:
+                self.styles[key] = (kind, word_ref(el, W + "basedOn"),
+                                    word_vanish(el, f"{W}rPr/{W}vanish"))
+            if kind in ("paragraph", "character"):
+                default = word_onoff(el.get(W + "default", "false"))
+                if default is MALFORMED or (default is True and kind in self.defaults):
+                    self.defaults[kind] = MALFORMED
+                elif default is True:
+                    self.defaults[kind] = key
+
+    def toggles(self, kind, key):
+        if key is None:
+            key = self.defaults.get(kind)
+        if key is None:
+            return False
+        lookup = (kind, key)
+        if lookup in self.resolved:
+            return self.resolved[lookup]
+        current, seen, parity = key, set(), False
+        while current is not None:
+            if current in seen or len(seen) >= MAX_STYLE_CHAIN:
+                parity = MALFORMED
+                break
+            seen.add(current)
+            entry = self.styles.get(current, MALFORMED)
+            if entry is MALFORMED or entry[0] != kind or MALFORMED in entry:
+                parity = MALFORMED
+                break
+            _, current, flag = entry
+            parity ^= flag is True
+        self.resolved[lookup] = parity
+        return parity
+
+    def scan_story(self, root, hits):
+        stack = [(root, None)]
+        while stack:
+            node, paragraph = stack.pop()
+            if node.tag == W + "p":
+                paragraph = word_ref(node, f"{W}pPr/{W}pStyle")
+            if node.tag == W + "r" and any(
+                (t.text or "").strip() for t in node if t.tag in (W + "t", W + "delText", W + "instrText")
+            ):
+                direct = word_vanish(node, f"{W}rPr/{W}vanish")
+                if direct is True:
+                    hits["word_direct_hidden_text_runs"] += 1
+                elif direct is not False:
+                    character = word_ref(node, f"{W}rPr/{W}rStyle")
+                    values = (direct, self.start, self.toggles("paragraph", paragraph),
+                              self.toggles("character", character))
+                    if MALFORMED in values:
+                        hits["word_unresolved_hidden_text_runs"] += 1
+                    elif sum(value is True for value in values) % 2:
+                        hits["word_style_hidden_text_runs"] += 1
+            stack.extend((child, paragraph) for child in node)
+
+
 def scan_office(path, ext):
     expected, kind = OFFICE_KIND[ext]
     office_type = f"application/vnd.openxmlformats-officedocument.{kind}.main+xml"
@@ -100,16 +205,12 @@ def scan_office(path, ext):
             custom = read_xml(z, "docProps/custom.xml", budget)
             hits["office_custom_property_entries"] += len(custom.findall(f"{{{CUSTOM}}}property"))
         if ext == ".docx":
+            styles = read_xml(z, "word/styles.xml", budget) if "word/styles.xml" in names else None
+            visibility = WordVisibility(styles)
             for name in sorted(names):
                 if name == expected or re.fullmatch(r"word/(?:header|footer)\d+\.xml|word/(?:footnotes|endnotes|comments)\.xml", name):
                     root = read_xml(z, name, budget)
-                    for run in root.iter(f"{{{WORD}}}r"):
-                        flag = run.find(f"{{{WORD}}}rPr/{{{WORD}}}vanish")
-                        if flag is not None and flag.get(f"{{{WORD}}}val", "true") in ("true", "1", "on"):
-                            hits["word_direct_hidden_text_runs"] += int(any(
-                                (t.text or "").strip() for tag in ("t", "delText", "instrText")
-                                for t in run.findall(f"{{{WORD}}}{tag}")
-                            ))
+                    visibility.scan_story(root, hits)
                     hits["word_comments"] += sum(1 for _ in root.iter(f"{{{WORD}}}comment"))
                     for kind in ("ins", "del", "moveFrom", "moveTo", "pPrChange", "rPrChange",
                                  "tblPrChange", "trPrChange", "tcPrChange", "sectPrChange"):
