@@ -6,15 +6,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r"(?m)^- \[([a-z0-9-]+)\]\(skills/\1/SKILL\.md\) — (.+)$")
-START = {
-    "minimum-diff-proof": ("Fix a bug", ["debug", "troubleshoot", "broken", "বাগ"], "My bug: [what I did, what happened, and what I expected]. Make the smallest safe fix and show me the test result."),
-    "design-regression-contract": ("Improve a webpage", ["mobile", "phone", "button", "layout", "website", "fix", "css", "frontend", "ui", "responsive", "ওয়েবসাইট", "মোবাইলে", "বাটন"], "Improve [page or file] on mobile without breaking the existing flow. Check the main button, focus, and desktop/phone layouts."),
-    "product-spec-brief": ("Plan a feature", ["idea", "app", "requirements"], "My idea: [what to build and who it helps]. Write a short plan for the smallest useful version. Don't write code yet."),
-    "godot-map-graybox": ("Build a Godot level", ["game", "map", "scene", "playable", "make"], "In my Godot 4 project, build one small level for [kind of game] with a clear goal and restart. Give me the controls and test steps."),
-    "offline-qr-asset-forge": ("Make a QR code", ["barcode", "bengali", "বাংলা", "print"], "Make an SVG and PNG QR code for [the exact text or URL]. Don't open the encoded link. Tell me what you verified."),
-    "xlsx-surgical-cell-patch": ("Correct a few Excel cells", ["xlsx", "workbook", "spreadsheet", "update", "excel"], "In [workbook], correct [sheet, cell, old value, new value]. Keep the original and write a separate copy."),
-    "docx-section-transplant": ("Move a Word document section", ["docx", "office"], "Copy [section between these headings] from [source.docx] into [destination.docx] before [anchor]. Preserve lists, images, and links, and keep both originals."),
-}
+START = {'xlsx-surgical-cell-patch': ('Edit an Excel cell', ['excel', 'xlsx', 'workbook', 'update', 'cells'], 'In [file], change [sheet and cell] from [exact old value] to [new value]. Keep the original and write a separate copy.'), 'docx-section-transplant': ('Move a Word section', ['word', 'docx', 'section'], 'Copy [section] from [source] to [destination] before [anchor]. Preserve both originals.'), 'offline-qr-asset-forge': ('Make a QR code', ['barcode', 'bangla', 'bengali', 'বাংলা', 'বাংলায়', 'কিউআর', 'কোড'], 'Make a PNG and SVG QR code for [exact text or URL]. Do not open the URL.'), 'design-regression-contract': ('Check layout and keyboard focus', ['mobile', 'website', 'layout', 'phone', 'keyboard', 'button', 'মোবাইলে', 'বাটন'], 'Use the local browser probe on [local page]. Record keyboard focus and clipped targets at [widths].'), 'local-link-preflight': ('Check local document links', ['markdown', 'broken', 'links', 'documentation'], 'Find broken relative links in [folder]. Do not open remote links.'), 'system-flow-explainer': ('Make an offline process diagram', ['diagram', 'explainer', 'flow'], 'Adapt the bundled offline example to explain [process]. Demonstrate each state.'), 'caption-timing-preflight': ('Check subtitle timing', ['srt', 'captions', 'subtitle', 'timing'], 'Check [subtitle file] and report overlaps and invalid cue boundaries.'), 'reversible-file-plan': ('Review file moves before applying them', ['files', 'rename', 'move', 'dry run'], 'Prepare a reversible plan for [moves]. Do not make the moves.'), 'rollup-measure-receipt': ('Reconcile report totals', ['rollup', 'report', 'ratio', 'balance', 'distinct'], 'Recompute [parent report] from [evidence]. Show what cannot be determined.')}
 
 
 def render(root=ROOT):
@@ -29,9 +21,7 @@ def render(root=ROOT):
     for skill in [*START, *sorted(skills - set(START))]:
         row = dict(id=skill, category=categories[skill], purpose=purposes[skill])
         scripts = root/"skills"/skill/"scripts"
-        if skill not in {"design-regression-contract", "skill-improvement-loop"} and any(
-            p.is_file() and not p.name.startswith(("test_", ".")) for p in scripts.glob("*")
-        ):
+        if scripts.is_dir() or (root/"skills"/skill/"assets").is_dir():
             row["localSetup"] = True
         if skill in START:
             row.update(zip(("task", "aliases", "example"), START[skill]))

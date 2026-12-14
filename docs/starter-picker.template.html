@@ -12,7 +12,7 @@
   <p>Pick an Astra skill, then open a ready-to-edit prompt in Codex desktop or copy it into the Codex session you already use.</p>
   <section class="panel" aria-label="Find skills">
     <div class="fields">
-      <div><label for="query">Search by task</label><input id="query" type="search" placeholder="Try mobile, debug, Excel, or Godot"></div>
+      <div><label for="query">Search by task</label><input id="query" type="search" placeholder="Try Excel, QR, links, or captions"></div>
       <div><label for="category">Category</label><select id="category"></select></div>
     </div>
     <p id="count" class="meta" aria-live="polite"></p>
@@ -21,7 +21,7 @@
   <section id="result" class="panel" aria-label="Selected skill" hidden>
     <h2 id="name"></h2>
     <p id="purpose"></p>
-    <p id="local-setup" class="meta" hidden><strong>Install the whole skill folder first.</strong> Its local script is not included in this prompt. <a id="setup" href="https://github.com/TahashiburRahman/astra-6-3-skills/blob/c56c3b6ed2e57a55a4f878e9652e2d032f2940af/docs/INSTALL.md#one-skill-in-codex">See setup steps</a>.</p>
+    <p id="local-setup" class="meta" hidden><strong>Install the whole skill folder first.</strong> Its local helper or asset is not included in this prompt. <a id="setup" href="https://github.com/TahashiburRahman/astra-6-3-skills/blob/v5.5.0/docs/INSTALL.md#one-skill-in-codex">See setup steps</a>.</p>
     <label for="prompt">Ready-to-edit prompt</label>
     <textarea id="prompt" spellcheck="false"></textarea>
     <div class="actions"><a class="action" id="open">Open in Codex desktop</a><button class="secondary" id="copy" type="button">Copy prompt</button></div>
@@ -36,7 +36,7 @@
 const inventory = JSON.parse(document.getElementById('inventory').textContent);
 const byId = id => document.getElementById(id);
 const query = byId('query'), category = byId('category'), skill = byId('skill'), prompt = byId('prompt');
-const release = 'c56c3b6ed2e57a55a4f878e9652e2d032f2940af';
+const release = 'v5.5.0';
 const prefix = 'https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/'+release+'/skills/';
 const drafts = new Map();
 const readable = name => name.split('-').map(word => word[0].toUpperCase()+word.slice(1)).join(' ');
@@ -55,7 +55,7 @@ function show() {
   if (!row) return;
   byId('name').textContent = readable(row.id);
   byId('purpose').textContent = row.purpose;
-  byId('source').href = 'https://github.com/TahashiburRahman/astra-6-3-skills/blob/'+release+'/skills/'+row.id;
+  byId('source').href = 'https://github.com/TahashiburRahman/astra-6-3-skills/blob/'+release+'/skills/'+row.id+'/SKILL.md';
   byId('local-setup').hidden = !row.localSetup;
   const instruction = row.localSetup ? 'Use the installed $'+row.id+'. ' : 'Read and follow '+prefix+row.id+'/SKILL.md. ';
   prompt.value = drafts.get(row.id) ?? instruction+(row.example || 'My task: [describe the result you want, where to work, and what must not change]. Run the relevant checks you can and say what remains unverified.');

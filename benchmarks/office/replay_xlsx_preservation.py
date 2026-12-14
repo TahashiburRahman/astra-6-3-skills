@@ -1,4 +1,5 @@
 """Compare a one-cell Astra patch with an openpyxl read/edit/save on a synthetic workbook."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -10,6 +11,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 import openpyxl
 from openpyxl.styles import Font
+from openpyxl.chart import BarChart, Reference
 
 ROOT = Path(__file__).resolve().parents[2]
 PATCHER = ROOT / "skills/xlsx-surgical-cell-patch/scripts/patch.py"
@@ -25,7 +27,7 @@ def parts(path):
         return {name: z.read(name) for name in z.namelist()}
 
 
-def fixture(folder):
+def fixture(folder, with_chart=False):
     base, result = folder / "base.xlsx", folder / "source.xlsx"
     book = openpyxl.Workbook()
     main = book.active
@@ -34,6 +36,12 @@ def fixture(folder):
     main["B2"].font = Font(bold=True)
     main["C2"] = "=B2*2"
     book.create_sheet("Notes")["A1"] = "Keep this sheet"
+    if with_chart:
+        main["B3"] = 21
+        chart = BarChart()
+        chart.title = "Original quantities"
+        chart.add_data(Reference(main, min_col=2, min_row=2, max_row=3))
+        main.add_chart(chart, "E2")
     book.save(base)
 
     files = parts(base)
@@ -68,9 +76,12 @@ def inspect(source_parts, output):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--chart", action="store_true", help="add a chart to the edited sheet")
+    options = parser.parse_args()
     with TemporaryDirectory() as temp:
         folder = Path(temp)
-        source = fixture(folder)
+        source = fixture(folder, with_chart=options.chart)
         before = hashlib.sha256(source.read_bytes()).hexdigest()
         original = parts(source)
         astra, baseline, refused = (folder / name for name in ("astra.xlsx", "baseline.xlsx", "refused.xlsx"))
@@ -96,6 +107,14 @@ def main():
                    "openpyxl_round_trip": inspect(original, baseline),
                    "astra_refused_stale_value_without_output": stale.returncode != 0 and not refused.exists(),
                    "source_unchanged": hashlib.sha256(source.read_bytes()).hexdigest() == before}
+        if options.chart:
+            chart_files = [k for k in original if k.startswith(("xl/charts/", "xl/drawings/"))]
+            assert chart_files
+            results["chart_and_drawing_parts"] = sorted(chart_files)
+            for label, output in (("astra", astra), ("openpyxl_round_trip", baseline)):
+                target = parts(output)
+                results[label]["chart_and_drawing_bytes_kept"] = all(target.get(k) == original[k] for k in chart_files)
+            assert results["astra"]["chart_and_drawing_bytes_kept"]
         print(json.dumps(results, indent=2))
         checked = results["astra"]
         assert all(checked[k] for k in ("value_correct", "target_style_kept", "formula_text_kept", "audit_payload_kept"))

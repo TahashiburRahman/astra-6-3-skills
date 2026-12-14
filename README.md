@@ -1,20 +1,15 @@
-# Astra 6.3 Skills v5.0.0
+# Astra 6.3 Skills · 5.5.0 Remastered
 
-![Astra 6.3 Skills: local workflow tools for Codex](docs/assets/astra-63-banner.svg)
+![Astra 6.3 Skills Remastered: nine local workflows](docs/assets/astra-63-banner.svg)
 
-**Why pick Astra? For small edits where unrelated file content must survive.** In our Excel replay, both methods fixed the cell, but Astra preserved **10/10** unrelated ZIP parts byte-for-byte versus **7/10** for an openpyxl read/edit/save. [Run the same test](benchmarks/office/XLSX-PRESERVATION.md).
+Nine local workflows for Codex. **Install only the one you need.** No separate API key.
 
-155 free skills, 14 packs, and no extra API key. Add a skill only when it brings a tool or a check you need.
+- **Office and data:** patch specific Excel cells, move a Word section, or reconcile report totals.
+- **Web and accessibility:** replay local browser checks, find broken links, or adapt an offline process explainer.
+- **Local utilities:** generate QR graphics, check subtitle timing, or prepare a reversible file-move plan.
 
-## Start with what you want to do
+**Why use Astra for a one-cell edit?** Both tools fixed the value in our Excel replay, but Astra preserved 10/10 unrelated ZIP parts byte-for-byte versus 7/10 for a standard openpyxl read/edit/save. [Run the comparison and chart check](benchmarks/office/XLSX-PRESERVATION.md). This is tool-level evidence, not an overall model benchmark.
 
-| I want to… | Use |
-| --- | --- |
-| Generate a QR image offline | [QR Asset Forge](docs/START-HERE.md#work-with-files) |
-| Change Excel cells or move a Word section without rebuilding the file | [Excel and Word helpers](docs/START-HERE.md#work-with-files) |
-| Repeat keyboard and mobile layout checks | [Local Chromium checks](docs/START-HERE.md#improve-a-webpage) |
-| Fix a bug, plan a feature, or build a Godot scene | [Optional workflow guides](docs/START-HERE.md#fix-a-bug) |
+[Pick a tool](docs/START-HERE.md) · [All nine workflows](CATALOG.md) · [Setup](docs/INSTALL.md) · [Tests](docs/TESTING.md) · [Downloads](https://github.com/TahashiburRahman/astra-6-3-skills/releases)
 
-[Start here](docs/START-HERE.md) · [Offline picker](docs/START-HERE.md#open-a-draft-in-codex-desktop) · [Browse all skills](CATALOG.md) · [Download](https://github.com/TahashiburRahman/astra-6-3-skills/releases)
-
-[Benchmark results and limits](docs/BENCHMARK-NOTES.md#current-v5-evidence): tested ties are not measured gains. MIT licensed; your Codex plan and permissions still apply.
+The [old 155-skill catalog](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v5.0.0) is archived in its release. MIT licensed; your host's access and permissions still apply.

@@ -1,276 +1,40 @@
 {
-  "core": {
-    "description": "Small starting pack for common development, evidence, document, and product tasks.",
+  "astra-skills-lab": {
+    "description": "All nine active Astra 6.3 Remastered workflows.",
     "skills": [
-      "skill-catalog-query",
-      "context-window-budget",
-      "existing-solution-scout",
-      "minimum-diff-proof",
-      "minimal-regression-case",
-      "output-contract-check",
-      "patch-review-triage",
-      "api-contract-diff",
-      "data-shape-preflight",
-      "data-join-cardinality",
-      "ci-failure-triage",
-      "rollback-compatibility-gate",
-      "secure-defaults-review",
-      "redaction-export-proof",
-      "keyboard-path-audit",
-      "responsive-layout-audit",
-      "browser-flow-proof",
-      "chart-fit-selector",
-      "spreadsheet-formula-audit",
-      "document-structure-proof",
-      "draft-fact-lock",
-      "claim-source-matrix",
-      "product-spec-brief",
-      "process-runbook-capture"
-    ]
-  },
-  "astra-developer-workbench": {
-    "description": "Debugging, patch review, schema preflight, and release verification for developers.",
-    "skills": [
-      "minimal-regression-case",
-      "patch-review-triage",
-      "data-shape-preflight",
-      "skill-improvement-loop",
-      "output-contract-check",
-      "plugin-bundle-preflight",
-      "migration-rehearsal",
-      "timezone-boundary-tracer",
-      "queue-replay-planner",
-      "configuration-drift-audit",
-      "schema-drift-translator",
-      "batch-resume-checkpoint",
-      "dependency-removal-plan",
-      "stable-cursor-pagination",
-      "idempotent-write-contract",
-      "api-contract-diff",
-      "optimistic-edit-reconciliation",
-      "webhook-consumer-contract",
-      "secure-defaults-review",
-      "transactional-event-handoff",
-      "csv-import-preview",
-      "state-transition-table",
-      "service-dependency-degradation",
-      "domain-identity-boundaries",
-      "request-deadline-budget",
-      "responsive-image-source-selection",
-      "hydration-parity-trace",
-      "ui-state-matrix",
-      "forced-color-resilience",
-      "scroll-position-continuity",
-      "layout-thrash-isolation",
-      "client-bundle-boundary",
-      "motion-alternative-design",
-      "stale-response-reconciliation",
-      "decimal-policy-map",
-      "compound-index-query-fit",
-      "cache-freshness-contract",
-      "property-invariant-design",
-      "telemetry-label-budget",
-      "trace-gap-locator",
-      "alert-action-contract",
-      "release-impact-map",
-      "graceful-shutdown-contract",
-      "rollback-compatibility-gate",
-      "minimum-diff-proof",
-      "existing-solution-scout",
-      "keyboard-path-audit",
-      "synthetic-fixture-forge",
-      "touch-card-first-tap-proof"
-    ]
-  },
-  "astra-defensive-review": {
-    "description": "Read-only review of authorized code, redacted configuration, and dependency provenance.",
-    "skills": [
-      "secure-defaults-review",
-      "configuration-drift-audit",
-      "dependency-trust-notes",
-      "output-contract-check",
-      "defensive-finding-evidence",
-      "asset-provenance-ledger",
-      "redaction-export-proof"
-    ]
-  },
-  "astra-visual-production": {
-    "description": "Commercial and creative visual production from concept through delivery proof.",
-    "skills": [
-      "visual-direction-brief",
-      "responsive-layout-audit",
-      "ui-state-matrix",
-      "photo-retouch-proof",
-      "rough-cut-diagnostic",
-      "caption-timing-preflight",
-      "audio-dialogue-edit",
-      "motion-graphics-cue-sheet",
-      "print-handoff-preflight",
-      "protected-crop-planner",
-      "illustration-continuity-board",
-      "creator-angle-workbench",
-      "subtitle-localization-brief",
-      "contact-sheet-storyline",
-      "mixed-light-shot-map",
-      "foley-material-audition",
-      "motif-variation-planner",
-      "audio-depth-storyboard",
-      "shot-list-from-script",
-      "silent-coverage-map",
-      "symbol-family-grammar",
-      "theme-proof-sheet",
-      "first-screen-evidence",
-      "design-regression-contract",
-      "alt-text-for-purpose",
-      "contrast-pair-audit",
-      "design-token-map",
-      "media-delivery-matrix",
-      "procedural-visual-study",
-      "vector-export-audit",
-      "offline-qr-asset-forge"
-    ]
-  },
-  "astra-council-and-evaluation": {
-    "description": "Scope worker roles, compare independent reviews and evaluate candidate skills.",
-    "skills": [
-      "council-review",
-      "agent-brief-builder",
-      "skill-improvement-loop",
-      "prompt-route-evaluator",
-      "rubric-calibrator",
-      "handoff-checkpointer",
-      "ambiguity-cartographer",
-      "decision-expiry",
-      "context-window-budget",
-      "skill-catalog-query"
-    ]
-  },
-  "astra-office-and-data": {
-    "description": "Proof documents, audit formulas, plan decks, and verify the source data.",
-    "skills": [
-      "document-structure-proof",
-      "spreadsheet-formula-audit",
-      "presentation-storyboard",
-      "data-shape-preflight",
-      "crosstab-audit",
-      "output-contract-check",
-      "units-and-bases-check",
-      "sampling-sanity",
-      "missingness-pattern-map",
-      "chart-fit-selector",
-      "cross-export-answer",
-      "data-join-cardinality",
-      "rollup-measure-receipt",
+      "xlsx-surgical-cell-patch",
       "docx-section-transplant",
-      "xlsx-surgical-cell-patch"
-    ]
-  },
-  "astra-editorial-and-research": {
-    "description": "From sources and interviews to original drafts, checks, and creator planning.",
-    "skills": [
-      "claim-source-matrix",
-      "draft-fact-lock",
-      "interview-to-draft",
-      "local-corpus-find",
-      "offline-pdf-text-triage",
-      "shot-list-from-script",
-      "content-series-map",
-      "creator-angle-workbench",
-      "tiny-experiment-designer",
-      "timeline-reconciler",
-      "system-flow-explainer",
-      "retrieval-practice-kit",
-      "literature-evidence-extract",
-      "process-runbook-capture"
-    ]
-  },
-  "astra-local-production": {
-    "description": "Offline file, document, code-log and media checks with no separate API keys.",
-    "skills": [
-      "local-corpus-find",
-      "offline-pdf-text-triage",
-      "media-delivery-matrix",
+      "rollup-measure-receipt",
+      "design-regression-contract",
       "local-link-preflight",
-      "artifact-digest-ledger",
-      "ci-failure-triage",
-      "container-build-rehearsal",
-      "notebook-run-audit",
-      "browser-flow-proof",
+      "system-flow-explainer",
+      "offline-qr-asset-forge",
+      "caption-timing-preflight",
       "reversible-file-plan"
     ]
   },
-  "astra-godot-game-design": {
-    "description": "Godot 4 3D asset pipelines, playable map grayboxing, and reusable scene architecture.",
+  "astra-office-and-data": {
+    "description": "Office and data tools for Codex.",
     "skills": [
-      "godot-model-pipeline",
-      "godot-map-graybox",
-      "godot-scene-architecture",
-      "godot-lighting-language",
-      "godot-frame-budget",
-      "godot-save-shape-review",
-      "godot-input-context-map"
+      "xlsx-surgical-cell-patch",
+      "docx-section-transplant",
+      "rollup-measure-receipt"
     ]
   },
-  "astra-product-and-operations": {
-    "description": "Product specs, research synthesis, and repeatable operations from supplied material.",
+  "astra-web-and-accessibility": {
+    "description": "Web and accessibility tools for Codex.",
     "skills": [
-      "product-spec-brief",
-      "research-theme-synthesis",
-      "process-runbook-capture",
-      "release-impact-map",
-      "deadline-backplan",
-      "handoff-checkpointer",
-      "spec-decision-interview",
-      "capacity-scenario-board",
-      "onboarding-role-checklist",
-      "roadmap-dependency-map",
-      "vendor-requirement-scorecard"
+      "design-regression-contract",
+      "local-link-preflight",
+      "system-flow-explainer"
     ]
   },
-  "astra-sales-and-support": {
-    "description": "Prep sales and customer support drafts using local material; no outbound contact.",
+  "astra-local-utilities": {
+    "description": "Local media and file utilities tools for Codex.",
     "skills": [
-      "local-crm-opportunity-brief",
-      "support-ticket-triage",
-      "claim-source-matrix",
-      "draft-fact-lock"
-    ]
-  },
-  "astra-small-business-workbench": {
-    "description": "Local sales, support, marketing, intake, and review preparation for small teams.",
-    "skills": [
-      "local-crm-opportunity-brief",
-      "support-ticket-triage",
-      "claim-source-matrix",
-      "tiny-experiment-designer",
-      "small-business-job-intake",
-      "process-runbook-capture",
-      "reconciliation-exception-list",
-      "contract-clause-matrix",
-      "task-commitment-triage"
-    ]
-  },
-  "astra-built-environment": {
-    "description": "Concept CAD, terrain and site layout exploration, and civil drawing coordination; not construction design or signoff.",
-    "skills": [
-      "parametric-concept-model",
-      "terrain-section-first",
-      "drawing-reference-audit",
-      "coordinate-metadata-triage",
-      "cad-layer-crosswalk",
-      "adjacency-tradeoff-sketch",
-      "stakeholder-comment-disposition",
-      "roadmap-dependency-map"
-    ]
-  },
-  "astra-local-catalog-alternatives": {
-    "description": "Local equivalents for a selection of design, learning, CRM, scheduling, and data workflows. No external service connections.",
-    "skills": [
-      "visual-direction-brief",
-      "offline-course-path",
-      "local-crm-opportunity-brief",
-      "calendar-export-window-finder",
-      "local-kpi-report-builder"
+      "offline-qr-asset-forge",
+      "caption-timing-preflight",
+      "reversible-file-plan"
     ]
   }
 }

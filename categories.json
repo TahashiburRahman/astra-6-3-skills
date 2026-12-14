@@ -1,248 +1,32 @@
 [
   {
-    "name": "Software architecture and APIs",
-    "description": "Software contracts, stable boundaries, and systems behavior.",
+    "name": "Office and data",
+    "id": "office-and-data",
+    "description": "Office and data workflows with a runnable asset or helper.",
     "skills": [
-      "api-contract-diff",
-      "domain-identity-boundaries",
-      "idempotent-write-contract",
-      "request-deadline-budget",
-      "stable-cursor-pagination",
-      "state-transition-table",
-      "timezone-boundary-tracer",
-      "transactional-event-handoff",
-      "webhook-consumer-contract"
-    ],
-    "id": "software-architecture"
+      "xlsx-surgical-cell-patch",
+      "docx-section-transplant",
+      "rollup-measure-receipt"
+    ]
   },
   {
-    "name": "Testing, bugs, and code review",
-    "description": "Focused reproduction, verification, and controlled changes.",
+    "name": "Web and accessibility",
+    "id": "web-and-accessibility",
+    "description": "Web and accessibility workflows with a runnable asset or helper.",
     "skills": [
-      "browser-flow-proof",
-      "dependency-removal-plan",
-      "existing-solution-scout",
-      "minimal-regression-case",
-      "minimum-diff-proof",
-      "notebook-run-audit",
-      "output-contract-check",
-      "patch-review-triage",
-      "property-invariant-design",
-      "synthetic-fixture-forge"
-    ],
-    "id": "testing-and-review"
-  },
-  {
-    "name": "Delivery and reliability",
-    "description": "CI, releases, operations, caching, and observability.",
-    "skills": [
-      "alert-action-contract",
-      "artifact-digest-ledger",
-      "batch-resume-checkpoint",
-      "cache-freshness-contract",
-      "ci-failure-triage",
-      "configuration-drift-audit",
-      "container-build-rehearsal",
-      "graceful-shutdown-contract",
-      "migration-rehearsal",
-      "plugin-bundle-preflight",
-      "queue-replay-planner",
-      "release-impact-map",
-      "rollback-compatibility-gate",
-      "service-dependency-degradation",
-      "telemetry-label-budget",
-      "trace-gap-locator"
-    ],
-    "id": "delivery-and-reliability"
-  },
-  {
-    "name": "Defensive security and privacy",
-    "description": "Authorized review, provenance, least privilege, and redaction.",
-    "skills": [
-      "asset-provenance-ledger",
-      "defensive-finding-evidence",
-      "dependency-trust-notes",
-      "redaction-export-proof",
-      "secure-defaults-review"
-    ],
-    "id": "defensive-security"
-  },
-  {
-    "name": "Data, databases, and spreadsheets",
-    "description": "Ingestion, storage, measurement, and reliable reporting.",
-    "skills": [
-      "chart-fit-selector",
-      "compound-index-query-fit",
-      "cross-export-answer",
-      "crosstab-audit",
-      "csv-import-preview",
-      "data-join-cardinality",
-      "data-shape-preflight",
-      "decimal-policy-map",
-      "local-kpi-report-builder",
-      "missingness-pattern-map",
-      "reconciliation-exception-list",
-      "sampling-sanity",
-      "schema-drift-translator",
-      "spreadsheet-formula-audit",
-      "units-and-bases-check",
-      "rollup-measure-receipt",
-      "xlsx-surgical-cell-patch"
-    ],
-    "id": "data-and-spreadsheets"
-  },
-  {
-    "name": "Frontend, accessibility, and product design",
-    "description": "Interface behavior, readability, design evidence, and performance.",
-    "skills": [
-      "alt-text-for-purpose",
-      "client-bundle-boundary",
-      "contrast-pair-audit",
       "design-regression-contract",
-      "design-token-map",
-      "first-screen-evidence",
-      "forced-color-resilience",
-      "hydration-parity-trace",
-      "keyboard-path-audit",
-      "layout-thrash-isolation",
-      "motion-alternative-design",
-      "optimistic-edit-reconciliation",
-      "responsive-image-source-selection",
-      "responsive-layout-audit",
-      "scroll-position-continuity",
-      "stale-response-reconciliation",
-      "ui-state-matrix",
-      "touch-card-first-tap-proof"
-    ],
-    "id": "frontend-and-design"
-  },
-  {
-    "name": "Godot and game design",
-    "description": "Playable maps, 3D models, controls, and engine constraints.",
-    "skills": [
-      "godot-frame-budget",
-      "godot-input-context-map",
-      "godot-lighting-language",
-      "godot-map-graybox",
-      "godot-model-pipeline",
-      "godot-save-shape-review",
-      "godot-scene-architecture"
-    ],
-    "id": "godot"
-  },
-  {
-    "name": "Graphics and illustration",
-    "description": "Visual direction, graphics systems, and asset exports.",
-    "skills": [
-      "illustration-continuity-board",
-      "photo-retouch-proof",
-      "print-handoff-preflight",
-      "procedural-visual-study",
-      "protected-crop-planner",
-      "symbol-family-grammar",
-      "theme-proof-sheet",
-      "vector-export-audit",
-      "visual-direction-brief",
-      "offline-qr-asset-forge"
-    ],
-    "id": "graphics-and-illustration"
-  },
-  {
-    "name": "Photo, video, and audio",
-    "description": "Plan, capture, edit, and deliver creative media.",
-    "skills": [
-      "audio-depth-storyboard",
-      "audio-dialogue-edit",
-      "caption-timing-preflight",
-      "contact-sheet-storyline",
-      "foley-material-audition",
-      "media-delivery-matrix",
-      "mixed-light-shot-map",
-      "motif-variation-planner",
-      "motion-graphics-cue-sheet",
-      "rough-cut-diagnostic",
-      "shot-list-from-script",
-      "silent-coverage-map",
-      "subtitle-localization-brief"
-    ],
-    "id": "photo-video-audio"
-  },
-  {
-    "name": "Writing, research, and learning",
-    "description": "Source-backed explanation, documentation, and study.",
-    "skills": [
-      "claim-source-matrix",
-      "document-structure-proof",
-      "draft-fact-lock",
-      "interview-to-draft",
-      "literature-evidence-extract",
-      "local-corpus-find",
       "local-link-preflight",
-      "offline-course-path",
-      "offline-pdf-text-triage",
-      "presentation-storyboard",
-      "research-theme-synthesis",
-      "retrieval-practice-kit",
-      "system-flow-explainer",
-      "timeline-reconciler",
-      "docx-section-transplant"
-    ],
-    "id": "writing-research-learning"
+      "system-flow-explainer"
+    ]
   },
   {
-    "name": "Business, product, and operations",
-    "description": "Product planning, client work, sales, support, and team processes.",
+    "name": "Local media and file utilities",
+    "id": "local-utilities",
+    "description": "Local media and file utilities workflows with a runnable asset or helper.",
     "skills": [
-      "calendar-export-window-finder",
-      "capacity-scenario-board",
-      "content-series-map",
-      "contract-clause-matrix",
-      "creator-angle-workbench",
-      "deadline-backplan",
-      "local-crm-opportunity-brief",
-      "onboarding-role-checklist",
-      "process-runbook-capture",
-      "product-spec-brief",
-      "roadmap-dependency-map",
-      "small-business-job-intake",
-      "spec-decision-interview",
-      "support-ticket-triage",
-      "task-commitment-triage",
-      "tiny-experiment-designer",
-      "vendor-requirement-scorecard"
-    ],
-    "id": "business-product-ops"
-  },
-  {
-    "name": "CAD, site design, and civil coordination",
-    "description": "Concept models, spatial data, drawings, and multidisciplinary handoffs.",
-    "skills": [
-      "adjacency-tradeoff-sketch",
-      "cad-layer-crosswalk",
-      "coordinate-metadata-triage",
-      "drawing-reference-audit",
-      "parametric-concept-model",
-      "stakeholder-comment-disposition",
-      "terrain-section-first"
-    ],
-    "id": "cad-and-site-design"
-  },
-  {
-    "name": "AI workflows and decision-making",
-    "description": "Agent coordination, skill discovery, evaluation, and evidence-based judgment.",
-    "skills": [
-      "agent-brief-builder",
-      "ambiguity-cartographer",
-      "context-window-budget",
-      "council-review",
-      "decision-expiry",
-      "handoff-checkpointer",
-      "prompt-route-evaluator",
-      "reversible-file-plan",
-      "rubric-calibrator",
-      "skill-catalog-query",
-      "skill-improvement-loop"
-    ],
-    "id": "ai-workflows"
+      "offline-qr-asset-forge",
+      "caption-timing-preflight",
+      "reversible-file-plan"
+    ]
   }
 ]

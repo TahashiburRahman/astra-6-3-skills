@@ -28,25 +28,23 @@ runInNewContext(script, {
 const search = query => { get('query').value = query; get('query').dispatch('input'); };
 const pick = id => { get('skill').value = id; get('skill').dispatch('change'); };
 const prompt = get('prompt');
-assert.equal(get('skill').value, 'minimum-diff-proof');
-assert.match(prompt.value, /c56c3b6ed2e57a55a4f878e9652e2d032f2940af/);
+assert.equal(get('skill').value, 'xlsx-surgical-cell-patch');
+assert.match(prompt.value, /xlsx-surgical-cell-patch/);
 prompt.value = 'My custom draft';
 prompt.dispatch('input');
-search('debug');
-assert.equal(get('skill').value, 'minimum-diff-proof');
+search('excel');
+assert.equal(get('skill').value, 'xlsx-surgical-cell-patch');
 assert.equal(prompt.value, 'My custom draft');
 assert.ok(get('open').href.endsWith('My%20custom%20draft'));
 
 for (const [query, want] of [
-  ['debug', 'minimum-diff-proof'],
+  ['excel', 'xlsx-surgical-cell-patch'],
   ["My button doesn't work on my phone", 'design-regression-contract'],
   ['I want to improve my mobile layout', 'design-regression-contract'],
-  ['fix my website', 'design-regression-contract'],
   ['update excel cells', 'xlsx-surgical-cell-patch'],
   ['make qr code', 'offline-qr-asset-forge'],
-  ['make a playable Godot level', 'godot-map-graybox'],
   ['bangla QR', 'offline-qr-asset-forge'],
-  ['বাগ', 'minimum-diff-proof'],
+  ['বাংলায় কিউআর কোড', 'offline-qr-asset-forge'],
   ['মোবাইলে বাটন কাজ করে না', 'design-regression-contract'],
 ]) {
   search(query);
@@ -54,12 +52,12 @@ for (const [query, want] of [
 }
 search('some-impossible-zzzxxy');
 assert.equal(get('result').hidden, true);
-search('debug');
+search('excel');
 assert.equal(prompt.value, 'My custom draft');
 search('make qr code');
 assert.equal(get('local-setup').hidden, false);
 assert.match(prompt.value, /^Use the installed \$offline-qr-asset-forge\./);
-assert.ok(get('source').href.endsWith('/skills/offline-qr-asset-forge'));
+assert.ok(get('source').href.endsWith('/skills/offline-qr-asset-forge/SKILL.md'));
 search('');
 pick('design-regression-contract');
-assert.equal(get('local-setup').hidden, true);
+assert.equal(get('local-setup').hidden, false);

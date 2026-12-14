@@ -16,12 +16,11 @@
     "target_style_kept": true,
     "formula_text_kept": true,
     "audit_payload_kept": false,
-    "unrelated_parts_byte_identical": 6,
+    "unrelated_parts_byte_identical": 7,
     "unrelated_parts_total": 10,
     "changed_or_missing": [
       "[Content_Types].xml",
       "customXml/item1.xml",
-      "docProps/core.xml",
       "xl/_rels/workbook.xml.rels",
       "xl/worksheets/sheet1.xml"
     ]

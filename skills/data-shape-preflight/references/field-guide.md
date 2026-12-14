@@ -1,8 +1,0 @@
-# Field guide: data-shape-preflight
-
-Separate syntactic validity from preservation. Before: quoted newline makes a valid TSV data record span two physical lines; account 00112 is a fixed-width key. Naive import treats it as two rows and maps account to 112. After: parse tab with quoted newline intact, import account as text and retain the empty optional field. Even a clean parse does not prove key uniqueness or field semantics. Avoid delimiter guessing and output that prints private sample cells.
-
-### Bounded descriptive branch
-Only continue after shape passes, if the request is to describe supplied data rather than import or repair it. Before reading values, name the authorized columns and a scan bound (e.g., the first 1,000 logical data records, or all records if fewer). Within that scope, report rows inspected, positional column IDs if names are sensitive, blank counts/rates (excluding the header), and parse-success counts for types explicitly declared by the requester. Use strict parsing with the supplied format; missing values aren't parse failures. For explicitly authorized nonsensitive numeric fields, optionally report min/max over successful finite parses, with their denominator and units. Never coerce identifiers, print samples, or upload data.
-
-Example: “First 1,000 data records out of 9,240: column 3 has 23 blank; 970 of 977 nonblank values parse as declared ISO dates.” If a scan is capped or head-only, describe those records, not the whole file; clustered blanks or later format changes could make the slice misleading. If the types or semantics aren't declared, stop at structural and blank counts; don't invent a schema or assert correctness.

@@ -22,3 +22,10 @@ python benchmarks/office/replay_xlsx_preservation.py
 ```
 
 The script creates its own temporary fixture. See the [recorded JSON](xlsx-preservation-results.json) and [skill instructions](../../skills/xlsx-surgical-cell-patch/SKILL.md). No private file or hosted API is used.
+
+
+## Chart-bearing replay
+
+Run `python benchmarks/office/replay_xlsx_preservation.py --chart` to add a real chart and drawing parts to the edited worksheet. The [recorded chart output](xlsx-chart-results.json) checks those members byte for byte. This fixture is generated, not a production workbook. It does not validate behavior after opening in Microsoft Excel, refreshing pivots, running macros, or recalculating chart data.
+
+In the chart-bearing fixture, both paths kept the chart and drawing parts byte-for-byte. Astra preserved 14/14 unrelated members; openpyxl preserved 11/14. The three-member difference again comes from the custom XML payload and its package records, not better chart preservation.
