@@ -26,7 +26,7 @@ codex plugin add astra-skills-lab@astra-lab-local
 codex plugin list
 ```
 
-Start a new Codex session after installation. The all-in-one install was checked on Linux with Codex CLI 0.172.0-alpha.2 and a clean plugin configuration. That check confirms discovery, installation, and the presence of all 155 skill files; it does not verify model invocation or native Windows/macOS behavior.
+Start a new Codex session after installation. The all-in-one install was checked with version 5.0.0 on Linux using Codex CLI 0.172.0-alpha.2 and a clean plugin configuration. That check confirms discovery, installation, and the presence of all 155 skill files; it does not verify model invocation or native Windows/macOS behavior.
 
 ## A regular chat
 
@@ -39,4 +39,4 @@ The library is free and MIT-licensed. The AI host still applies its own access, 
 
 If the host documents folder-based agent skills, copy only the selected skill folder, with its bundled references and assets, to that host's documented skill location. Do not copy Codex's `.agents/skills/` location or assume the root plugin manifest is portable. A regular chat can read or paste the entry text, but that does not install its resources. Native installation in Claude Code or another host was not tested for this release.
 
-`packs.json` is a registry of pack membership, not a version manifest. `tools/build_packs.py` obtains the version from the repository's `VERSION`, so every generated archive uses the checked-out version (v4.0.0 on Version 4 Remastered).
+`packs.json` is a registry of pack membership, not a version manifest. `tools/build_packs.py` obtains the version from the repository's `VERSION`, so every generated archive uses the checked-out version (v5.0.0 in this release).

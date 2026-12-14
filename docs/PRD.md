@@ -17,4 +17,4 @@ Astra 6.3 Skills helps a developer give Codex a concrete workflow without pastin
 
 ## Non-goals
 
-A hosted agent service, cloned proprietary integrations, comprehensive cross-host certification, and increasing the skill count for its own sake are out of scope. Version 4 Remastered changes repository documentation and discovery; it does not change the 155-skill inventory.
+A hosted agent service, cloned proprietary integrations, comprehensive cross-host certification, and increasing the skill count for its own sake are out of scope. Version 5 documents and reproduces a concrete tool comparison without changing the 155-skill inventory.

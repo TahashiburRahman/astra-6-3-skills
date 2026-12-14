@@ -1,0 +1,31 @@
+{
+  "openpyxl_version": "3.1.5",
+  "astra": {
+    "value_correct": true,
+    "target_style_kept": true,
+    "formula_text_kept": true,
+    "audit_payload_kept": true,
+    "unrelated_parts_byte_identical": 10,
+    "unrelated_parts_total": 10,
+    "changed_or_missing": [
+      "xl/worksheets/sheet1.xml"
+    ]
+  },
+  "openpyxl_round_trip": {
+    "value_correct": true,
+    "target_style_kept": true,
+    "formula_text_kept": true,
+    "audit_payload_kept": false,
+    "unrelated_parts_byte_identical": 6,
+    "unrelated_parts_total": 10,
+    "changed_or_missing": [
+      "[Content_Types].xml",
+      "customXml/item1.xml",
+      "docProps/core.xml",
+      "xl/_rels/workbook.xml.rels",
+      "xl/worksheets/sheet1.xml"
+    ]
+  },
+  "astra_refused_stale_value_without_output": true,
+  "source_unchanged": true
+}

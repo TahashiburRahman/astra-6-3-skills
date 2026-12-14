@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## v5.0.0: Verified local tooling
+- Added a reproducible one-cell XLSX comparison: both edit paths changed the requested value; Astra preserved 10/10 unrelated ZIP parts versus 7/10 for openpyxl in this fixture. The new benchmark does not establish broad model or runtime superiority.
+- The 155 skill workflows are unchanged; the plugin version and release packaging are now 5.0.0.
 - Put bundled local tools first in the README and start guide. Keep prompt-only workflows optional and link to the measured GPT-6.3 Astra ties.
 
 ## v4.0.0: Version 4 Remastered

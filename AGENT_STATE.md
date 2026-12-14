@@ -1,6 +1,6 @@
 # Agent state
 
-- Source version: 4.0.0 (Version 4 Remastered).
+- Source version: 5.0.0.
 - Current inventory: 155 skills, 13 categories, 13 themed packs plus a starter pack, and one all-in-one checkout.
 - v3.0.0 historical consolidation: 53 merged names retain routed references; four names were cut. See [the audit](docs/AUDIT.md) and [redirects](docs/SKILL-REDIRECTS.md).
 - Verified evidence: [benchmarks](docs/BENCHMARK-NOTES.md), [Godot headless](docs/GODOT-PROOF.md), [offline browser](docs/EXPLAINER-PROOF.md), and [helper checks](docs/HELPER-PROOF.md).

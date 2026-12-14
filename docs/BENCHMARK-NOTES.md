@@ -1,6 +1,10 @@
 # Benchmark notes
 
-## Current v4 evidence
+## Current v5 evidence
+
+The [XLSX preservation replay](../benchmarks/office/XLSX-PRESERVATION.md) is a direct comparison of two edit tools on one workbook. Both produced the correct cell value; Astra preserved 10/10 unrelated parts versus 7/10 for an openpyxl round trip. This is evidence for a narrow tool choice, not a model win.
+
+## v4 evidence
 
 ### Focused GPT-6.3 Astra checks
 

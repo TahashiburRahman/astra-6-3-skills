@@ -4,6 +4,8 @@ Start with plain GPT-6.3 Astra. If it already gives you the right result and che
 
 ## Work with files
 
+**Need to keep the rest of an Excel workbook intact?** See our [one-cell comparison and replay](../benchmarks/office/XLSX-PRESERVATION.md). Use the typed patch for an existing literal cell with a known old value, not for formulas or broad workbook redesign.
+
 | I want to… | Choose |
 | --- | --- |
 | Make an offline SVG or PNG QR code, including Bengali text | [QR Asset Forge](../skills/offline-qr-asset-forge/SKILL.md) |
