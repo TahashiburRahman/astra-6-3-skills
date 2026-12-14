@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
   <title id="title">Astra 6.3 Skills</title>
-  <desc id="desc">A field guide for coding agents, with 152 open skills and 13 themed packs.</desc>
+  <desc id="desc">A field guide for coding agents, with 155 open skills and 13 themed packs.</desc>
   <defs>
     <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0v27" fill="none" stroke="#244039" opacity=".48"/></pattern>
   </defs>
@@ -18,7 +18,7 @@
     <text x="54" y="171" fill="#f0f8ee" font-size="76" font-weight="750" letter-spacing="-3">Astra 6.3 Skills</text>
     <text x="61" y="215" fill="#b9cdc1" font-size="24">Practical workflows, not another prompt dump.</text>
     <path d="M61 247h595" stroke="#456353"/>
-    <text x="61" y="285" fill="#e1f3d9" font-size="20" font-weight="600">152 skills</text>
+    <text x="61" y="285" fill="#e1f3d9" font-size="20" font-weight="600">155 skills</text>
     <text x="233" y="285" fill="#e1f3d9" font-size="20" font-weight="600">13 themed packs</text>
     <text x="449" y="285" fill="#e1f3d9" font-size="20" font-weight="600">MIT open source</text>
   </g>

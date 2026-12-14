@@ -86,7 +86,8 @@
       "schema-drift-translator",
       "spreadsheet-formula-audit",
       "units-and-bases-check",
-      "rollup-measure-receipt"
+      "rollup-measure-receipt",
+      "xlsx-surgical-cell-patch"
     ],
     "id": "data-and-spreadsheets"
   },
@@ -141,7 +142,8 @@
       "symbol-family-grammar",
       "theme-proof-sheet",
       "vector-export-audit",
-      "visual-direction-brief"
+      "visual-direction-brief",
+      "offline-qr-asset-forge"
     ],
     "id": "graphics-and-illustration"
   },
@@ -182,7 +184,8 @@
       "research-theme-synthesis",
       "retrieval-practice-kit",
       "system-flow-explainer",
-      "timeline-reconciler"
+      "timeline-reconciler",
+      "docx-section-transplant"
     ],
     "id": "writing-research-learning"
   },

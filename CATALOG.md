@@ -1,6 +1,6 @@
-# Astra 6.3 Skills catalog · v3.1.0
+# Astra 6.3 Skills catalog · v3.2.0
 
-> 152 active skills in 13 categories. See [retired names](docs/SKILL-REDIRECTS.md) and [themed packs](packs.json).
+> 155 active skills in 13 categories. See [retired names](docs/SKILL-REDIRECTS.md) and [themed packs](packs.json).
 
 | Category | Skills |
 | --- | ---: |
@@ -8,12 +8,12 @@
 | [Testing, bugs, and code review](#testing-bugs-and-code-review) | 10 |
 | [Delivery and reliability](#delivery-and-reliability) | 16 |
 | [Defensive security and privacy](#defensive-security-and-privacy) | 5 |
-| [Data, databases, and spreadsheets](#data-databases-and-spreadsheets) | 16 |
+| [Data, databases, and spreadsheets](#data-databases-and-spreadsheets) | 17 |
 | [Frontend, accessibility, and product design](#frontend-accessibility-and-product-design) | 18 |
 | [Godot and game design](#godot-and-game-design) | 7 |
-| [Graphics and illustration](#graphics-and-illustration) | 9 |
+| [Graphics and illustration](#graphics-and-illustration) | 10 |
 | [Photo, video, and audio](#photo-video-and-audio) | 13 |
-| [Writing, research, and learning](#writing-research-and-learning) | 14 |
+| [Writing, research, and learning](#writing-research-and-learning) | 15 |
 | [Business, product, and operations](#business-product-and-operations) | 17 |
 | [CAD, site design, and civil coordination](#cad-site-design-and-civil-coordination) | 7 |
 | [AI workflows and decision-making](#ai-workflows-and-decision-making) | 11 |
@@ -94,6 +94,7 @@ Ingestion, storage, measurement, and reliable reporting.
 - [units-and-bases-check](skills/units-and-bases-check/SKILL.md) — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
 
 - [rollup-measure-receipt](skills/rollup-measure-receipt/SKILL.md) — Reconcile weighted rates and closing snapshots from local exports.
+- [xlsx-surgical-cell-patch](skills/xlsx-surgical-cell-patch/SKILL.md) — Patch verified cells without rewriting untouched workbook members.
 
 ## Frontend, accessibility, and product design
 Interface behavior, readability, design evidence, and performance.
@@ -141,6 +142,7 @@ Visual direction, graphics systems, and asset exports.
 - [theme-proof-sheet](skills/theme-proof-sheet/SKILL.md) — Compare visual themes on the same realistic test slice
 - [vector-export-audit](skills/vector-export-audit/SKILL.md) — Check vector assets at the real output dimensions and renderer
 - [visual-direction-brief](skills/visual-direction-brief/SKILL.md) — Translate a mood into specific production choices and proof checks
+- [offline-qr-asset-forge](skills/offline-qr-asset-forge/SKILL.md) — Create exact, print-ready SVG and integer-scale PNG QR files from local text or bytes.
 
 ## Photo, video, and audio
 Plan, capture, edit, and deliver creative media.
@@ -176,6 +178,7 @@ Source-backed explanation, documentation, and study.
 - [retrieval-practice-kit](skills/retrieval-practice-kit/SKILL.md) — Turn supplied lessons into recall and transfer practice
 - [system-flow-explainer](skills/system-flow-explainer/SKILL.md) — Build a self-contained interactive explainer with truthful state changes.
 - [timeline-reconciler](skills/timeline-reconciler/SKILL.md) — Separate occurrence from observation and avoid false event ordering
+- [docx-section-transplant](skills/docx-section-transplant/SKILL.md) — Move selected paragraphs with their local images, numbered lists, and links into another Word file.
 
 ## Business, product, and operations
 Product planning, client work, sales, support, and team processes.

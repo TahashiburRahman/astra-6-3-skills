@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.2.0
+- Added three standalone offline workflows for making QR assets, moving sections between Word documents, and patching verified Excel cells. The workflows require no API keys or hosted services.
+- Initial GPT-6.3 Astra comparisons tied without and with the skills: QR 23/23, Word 11/11 (structural checks), Excel 26/26. These initial fixtures did not demonstrate better model output.
+
 ## v3.1.0
 - Added two skills after initial paired comparisons with and without the skill. Both improved the handoff rather than the primary output; these are single-pair results, not broad runtime validation.
 - **Rollup Measure Receipt:** the assisted handoff stated the exact reporting cutoff and correctly explained why revisions must be replayed before filtering. Computed outputs tied.

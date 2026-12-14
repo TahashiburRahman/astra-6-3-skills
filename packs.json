@@ -126,7 +126,8 @@
       "design-token-map",
       "media-delivery-matrix",
       "procedural-visual-study",
-      "vector-export-audit"
+      "vector-export-audit",
+      "offline-qr-asset-forge"
     ]
   },
   "astra-council-and-evaluation": {
@@ -159,7 +160,9 @@
       "chart-fit-selector",
       "cross-export-answer",
       "data-join-cardinality",
-      "rollup-measure-receipt"
+      "rollup-measure-receipt",
+      "docx-section-transplant",
+      "xlsx-surgical-cell-patch"
     ]
   },
   "astra-editorial-and-research": {
