@@ -6,11 +6,15 @@
 2. Copy the chosen folder from `skills/` into `.agents/skills/` in your own project. Keep the whole folder so scripts, references, and assets come with it.
 3. Open the project in Codex. Invoke the skill by its exact name, such as `$xlsx-surgical-cell-patch`.
 
-The Office, QR and several other helpers use Python. The PDF page toolkit and the PDF mode of share preflight require the local optional dependency pypdf 7.3.1 (use the tested release, not an earlier version). DOCX/XLSX share checks do not need it. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
+The Office, QR and several other helpers use Python. The PDF page toolkit and the PDF mode of share preflight require the local optional dependency pypdf 7.3.1 or a newer stable 7.x release (CI pins 7.3.1). DOCX/XLSX share checks do not need it. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
+
+## Core pack
+
+The core pack contains the Excel, Word and PowerPoint editors plus the browser check. Build just that pack with `python tools/build_packs.py --out ./local-build astra-core`, or download it from the release assets. For the separate before/after Office render comparison, use the source checkout and the [visual review](OFFICE-VALIDATION.md).
 
 ## Optional plugin packs
 
-The release includes the all-in-one plugin ZIP. Build any of the four named archives, including the all-in-one bundle, from a source checkout:
+The release includes the all-in-one plugin ZIP. Build any of the five named archives, including the all-in-one bundle, from a source checkout:
 
 ```sh
 python tools/build_packs.py --out ./local-build

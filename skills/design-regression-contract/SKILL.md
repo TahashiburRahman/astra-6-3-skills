@@ -12,3 +12,5 @@ description: Use when changing the look of an established interface without losi
 For a requested first-screen polish patch, use the [rendered patch protocol](references/first-screen-patch.md) to prove the headline and primary control are clear and operable while the existing flow still works. Leave an audit-only request read-only.
 
 For repeatable responsive checks on a trusted local fixture, the protocol includes an optional offline Chromium matrix runner in `scripts/ui_probe.py`. It reports hit targets, clipping, focus, and opaque-background contrast without editing the fixture.
+
+If the helper refuses, state what it could not do. Ask before switching to a method that might rewrite unrelated content, and use a separate output.

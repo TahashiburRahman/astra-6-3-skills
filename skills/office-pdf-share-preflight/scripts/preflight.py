@@ -19,6 +19,22 @@ MAX_XML = 4 * 1024 * 1024
 MAX_SELECTED = 32 * 1024 * 1024
 MAX_EXPANDED = 256 * 1024 * 1024
 MAX_MEMBERS = 2000
+EXTENDED = "http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"
+CUSTOM = "http://schemas.openxmlformats.org/officeDocument/2006/custom-properties"
+PRESENT = "http://schemas.openxmlformats.org/presentationml/2006/main"
+DRAW = "http://schemas.openxmlformats.org/drawingml/2006/main"
+PPT_MODERN = "http://schemas.microsoft.com/office/powerpoint/2018/8/main"
+SCOPE_NOTICE = "Limited checks only. No detected signal is not evidence of safe sharing or redaction. Review the copy in the native document inspector."
+OFFICE_KIND = {
+    ".docx": ("word/document.xml", "wordprocessingml.document"),
+    ".xlsx": ("xl/workbook.xml", "spreadsheetml.sheet"),
+    ".pptx": ("ppt/presentation.xml", "presentationml.presentation"),
+}
+REVIEW_SUBTYPES = {
+    "/Text", "/FreeText", "/Highlight", "/StrikeOut", "/Underline", "/Squiggly",
+    "/Line", "/Square", "/Circle", "/Polygon", "/PolyLine", "/Ink",
+    "/Stamp", "/FileAttachment", "/Caret",
+}
 
 
 class Unsupported(ValueError):
@@ -39,12 +55,8 @@ def read_xml(z, name, budget):
 
 
 def scan_office(path, ext):
-    expected = "word/document.xml" if ext == ".docx" else "xl/workbook.xml"
-    office_type = (
-        "application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"
-        if ext == ".docx" else
-        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"
-    )
+    expected, kind = OFFICE_KIND[ext]
+    office_type = f"application/vnd.openxmlformats-officedocument.{kind}.main+xml"
     budget = [MAX_SELECTED]
     hits = Counter()
     with ZipFile(path) as z:
@@ -78,15 +90,31 @@ def scan_office(path, ext):
                 hits["office_author_fields"] += sum(
                     bool((x.text or "").strip()) for x in core.iter(tag)
                 )
+        if "docProps/app.xml" in names:
+            app = read_xml(z, "docProps/app.xml", budget)
+            for tag, category in (("Company", "office_company_fields"), ("Manager", "office_manager_fields")):
+                hits[category] += sum(
+                    bool((n.text or "").strip()) for n in app.findall(f"{{{EXTENDED}}}{tag}")
+                )
+        if "docProps/custom.xml" in names:
+            custom = read_xml(z, "docProps/custom.xml", budget)
+            hits["office_custom_property_entries"] += len(custom.findall(f"{{{CUSTOM}}}property"))
         if ext == ".docx":
             for name in sorted(names):
                 if name == expected or re.fullmatch(r"word/(?:header|footer)\d+\.xml|word/(?:footnotes|endnotes|comments)\.xml", name):
                     root = read_xml(z, name, budget)
+                    for run in root.iter(f"{{{WORD}}}r"):
+                        flag = run.find(f"{{{WORD}}}rPr/{{{WORD}}}vanish")
+                        if flag is not None and flag.get(f"{{{WORD}}}val", "true") in ("true", "1", "on"):
+                            hits["word_direct_hidden_text_runs"] += int(any(
+                                (t.text or "").strip() for tag in ("t", "delText", "instrText")
+                                for t in run.findall(f"{{{WORD}}}{tag}")
+                            ))
                     hits["word_comments"] += sum(1 for _ in root.iter(f"{{{WORD}}}comment"))
                     for kind in ("ins", "del", "moveFrom", "moveTo", "pPrChange", "rPrChange",
                                  "tblPrChange", "trPrChange", "tcPrChange", "sectPrChange"):
                         hits["word_revision_markers"] += sum(1 for _ in root.iter(f"{{{WORD}}}{kind}"))
-        else:
+        elif ext == ".xlsx":
             workbook = read_xml(z, expected, budget)
             if workbook.tag != f"{{{SHEET}}}workbook":
                 raise Unsupported("unsupported workbook XML")
@@ -95,22 +123,71 @@ def scan_office(path, ext):
                 if state in ("hidden", "veryHidden"):
                     hits["excel_hidden_sheets"] += 1
             for name in sorted(names):
-                if re.fullmatch(r"xl/comments(?:/comment|)(?:\d+)?\.xml", name):
+                if re.fullmatch(r"xl/worksheets/[^/]+\.xml", name):
+                    sheet = read_xml(z, name, budget)
+                    if sheet.tag != f"{{{SHEET}}}worksheet":
+                        raise Unsupported("unsupported worksheet XML")
+                    for target, category in (
+                        (f"{{{SHEET}}}sheetData/{{{SHEET}}}row", "excel_explicit_hidden_rows"),
+                        (f"{{{SHEET}}}cols/{{{SHEET}}}col", "excel_explicit_hidden_column_ranges"),
+                    ):
+                        hits[category] += sum(
+                            node.get("hidden") in ("1", "true") for node in sheet.findall(target)
+                        )
+                elif re.fullmatch(r"xl/comments(?:/comment|)(?:\d+)?\.xml", name):
                     hits["excel_comments"] += sum(1 for _ in read_xml(z, name, budget).iter(f"{{{SHEET}}}comment"))
                 elif re.fullmatch(r"xl/threadedComments/threadedComment\d+\.xml", name):
                     root = read_xml(z, name, budget)
                     hits["excel_comments"] += sum(1 for node in root.iter() if node.tag in (
                         f"{{{THREAD}}}threadedComment", f"{{{THREAD}}}ThreadedComment"))
+        else:
+            if read_xml(z, expected, budget).tag != f"{{{PRESENT}}}presentation":
+                raise Unsupported("unsupported presentation XML")
+            for name in sorted(names):
+                if re.fullmatch(r"ppt/slides/slide[0-9]+\.xml", name):
+                    slide = read_xml(z, name, budget)
+                    if slide.tag != f"{{{PRESENT}}}sld":
+                        raise Unsupported("unsupported slide XML")
+                    hits["powerpoint_hidden_slides"] += slide.get("show") in ("0", "false")
+                elif re.fullmatch(r"ppt/notesSlides/notesSlide[0-9]+\.xml", name):
+                    notes = read_xml(z, name, budget)
+                    if notes.tag != f"{{{PRESENT}}}notes":
+                        raise Unsupported("unsupported notes XML")
+                    for shape in notes.iter(f"{{{PRESENT}}}sp"):
+                        ph = shape.find(f"{{{PRESENT}}}nvSpPr/{{{PRESENT}}}nvPr/{{{PRESENT}}}ph")
+                        body = shape.find(f"{{{PRESENT}}}txBody")
+                        if ph is not None and ph.get("type") == "body" and body is not None:
+                            hits["powerpoint_text_note_shapes"] += int(any(
+                                (t.text or "").strip() for t in body.iter(f"{{{DRAW}}}t")
+                            ))
+                elif re.fullmatch(r"ppt/comments/[^/]+\.xml", name):
+                    comments = read_xml(z, name, budget)
+                    hits["powerpoint_comment_entries"] += sum(
+                        n.tag in (f"{{{PRESENT}}}cm", f"{{{PPT_MODERN}}}cm", f"{{{PPT_MODERN}}}reply")
+                        for n in comments.iter()
+                    )
+                elif name in ("ppt/commentAuthors.xml", "ppt/authors.xml"):
+                    authors = read_xml(z, name, budget)
+                    hits["powerpoint_comment_author_entries"] += sum(
+                        n.tag in (f"{{{PRESENT}}}cmAuthor", f"{{{PPT_MODERN}}}author")
+                        for n in authors.iter()
+                    )
     return hits
+
+
+def supports_pypdf(version):
+    """Accept the supported stable 7.x line from the security floor onward."""
+    match = re.fullmatch(r"7\.(\d+)\.(\d+)(?:\.post\d+)?", version)
+    return bool(match and (int(match[1]), int(match[2])) >= (3, 1))
 
 
 def scan_pdf(path):
     try:
         from pypdf import PdfReader, __version__
-        if __version__ != "7.3.1":
-            raise Unsupported("PDF inspection needs the tested pypdf 7.3.1")
+        if not supports_pypdf(__version__):
+            raise Unsupported("PDF inspection needs pypdf >=7.3.1,<8")
     except ImportError:
-        raise Unsupported("PDF inspection needs local pypdf 7.3.1") from None
+        raise Unsupported("PDF inspection needs local pypdf >=7.3.1,<8") from None
     hits = Counter()
     with path.open("rb") as handle:
         reader = PdfReader(handle, strict=True)
@@ -134,7 +211,7 @@ def scan_pdf(path):
                 subtype = ref.get_object().get("/Subtype")
                 if subtype == "/Redact":
                     hits["pdf_pending_redaction_annotations"] += 1
-                elif subtype in ("/Text", "/FreeText", "/Highlight", "/Stamp", "/FileAttachment"):
+                elif subtype in REVIEW_SUBTYPES:
                     hits["pdf_review_annotations"] += 1
     return hits
 
@@ -151,21 +228,21 @@ def main():
     import logging
     logging.disable(logging.CRITICAL)
     try:
-        if ext not in (".docx", ".xlsx", ".pdf"):
+        if ext not in (*OFFICE_KIND, ".pdf"):
             raise Unsupported("unsupported input format")
         if not path.is_file() or path.stat().st_size > MAX_FILE:
             raise Unsupported("input is missing or exceeds the file limit")
         with contextlib.redirect_stderr(io.StringIO()):
             hits = scan_pdf(path) if ext == ".pdf" else scan_office(path, ext)
     except Unsupported as err:
-        print(json.dumps({"status": "not_scanned", "reason": str(err)}))
+        print(json.dumps({"status": "not_scanned", "reason": str(err), "clearance": False, "scope_notice": SCOPE_NOTICE}))
         return 2
     except Exception:
-        print(json.dumps({"status": "not_scanned", "reason": "malformed or unsupported file"}))
+        print(json.dumps({"status": "not_scanned", "reason": "malformed or unsupported file", "clearance": False, "scope_notice": SCOPE_NOTICE}))
         return 2
     findings = dict(sorted((k, count) for k, count in hits.items() if count))
     status = "review" if findings else "no_supported_signal_seen"
-    print(json.dumps({"status": status, "findings": findings, "clearance": False}))
+    print(json.dumps({"status": status, "findings": findings, "clearance": False, "scope_notice": SCOPE_NOTICE}))
     return int(bool(findings))
 
 

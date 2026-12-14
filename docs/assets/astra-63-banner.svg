@@ -14,7 +14,7 @@
   <circle cx="999" cy="104" r="8" fill="#ffd58b"/>
   <circle cx="815" cy="241" r="5" fill="#adf6bb"/>
   <g font-family="system-ui,Segoe UI,Arial,sans-serif">
-    <text x="61" y="75" fill="#aceebc" font-size="20" font-weight="700" letter-spacing="5">VERSION 5.6.0 / CODEX</text>
+    <text x="61" y="75" fill="#aceebc" font-size="20" font-weight="700" letter-spacing="5">VERSION 5.6.1 / CODEX</text>
     <text x="54" y="171" fill="#f0f8ee" font-size="76" font-weight="750" letter-spacing="-3">Astra 6.3 Skills</text>
     <text x="61" y="215" fill="#b9cdc1" font-size="24">Local tools for specific jobs.</text>
     <path d="M61 247h595" stroke="#456353"/>

@@ -1,4 +1,13 @@
 {
+  "astra-core": {
+    "description": "Four focused workflows: Excel, Word, PowerPoint, and browser verification.",
+    "skills": [
+      "xlsx-surgical-cell-patch",
+      "docx-section-transplant",
+      "pptx-literal-text-patch",
+      "design-regression-contract"
+    ]
+  },
   "astra-skills-lab": {
     "description": "All fourteen active Astra 6.3 workflows.",
     "skills": [

@@ -1,8 +1,12 @@
-# Astra 6.3 Skills · 5.6.0
+# Edit Office files without disturbing the rest
 
 ![Astra 6.3 Skills Remastered: fourteen local workflows](docs/assets/astra-63-banner.svg)
 
-Fourteen local workflows for Codex. **Install only the one you need.** No separate API key.
+**Example:** In a workbook, change `Orders!B2` from `17` to `23` in a new copy. Astra checks the old value and refuses a stale edit. Charts and unrelated package contents are not rewritten by that helper; check the visible result separately.
+
+Astra 6.3 Skills **5.6.1** has fourteen local workflows. [Install one](docs/INSTALL.md#one-skill-in-codex) or use the [four-tool core pack](docs/INSTALL.md#core-pack). No separate API key.
+
+**Tested on Microsoft Office sample files:** Excel, Word, and PowerPoint edits were checked with LibreOffice exports, not reopened in Microsoft Office. The [verification matrix](docs/OFFICE-VALIDATION.md) separates those results from generated-only checks.
 
 - **Office and data:** patch Excel cells or PowerPoint text, move Word sections, prepare PDF pages, or check CSV imports and hidden sharing signals.
 - **Web and accessibility:** replay browser checks, find broken links, triage saved CI logs, or adapt an offline process explainer.

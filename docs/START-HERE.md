@@ -27,4 +27,4 @@ Use $xlsx-surgical-cell-patch. In [workbook] change [sheet and cell] from [exact
 
 [Open the picker file on GitHub](skill-picker.html), choose **Download raw file**, and open the resulting HTML locally. It can copy your prompt or prefill a Codex desktop draft; it does not install the tool or send the draft.
 
-[Setup](INSTALL.md) · [Testing](TESTING.md)
+[Setup](INSTALL.md) · [Office visual review](OFFICE-VALIDATION.md) · [Testing](TESTING.md)

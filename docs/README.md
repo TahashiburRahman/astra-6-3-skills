@@ -2,6 +2,7 @@
 
 - [Choose one tool](START-HERE.md) or [see the fourteen active workflows](../CATALOG.md).
 - [Install a skill or build a pack](INSTALL.md).
+- [Check Office samples and compare before/after renders](OFFICE-VALIDATION.md).
 - [Repeat the tests and read their limits](TESTING.md).
 - [Report security or privacy problems](../SECURITY.md).
 

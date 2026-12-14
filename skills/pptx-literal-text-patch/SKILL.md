@@ -1,15 +1,25 @@
 ---
 name: pptx-literal-text-patch
-description: Use when replacing one explicitly identified PowerPoint shape's exact old text without rewriting unrelated presentation content.
+description: Use when replacing one exact PowerPoint text run in a top-level text shape, bullet list or cell in an unmerged table without rewriting unrelated presentation content.
 ---
 
-Use for a single text-run correction in an existing standard .pptx. Ask for the slide, chosen shape, exact expected text and replacement. If the shape ID is unknown, list the eligible shapes on the specified slide and confirm the intended one; slide numbers are one-based presentation order.
+Use for a single literal text-run correction in an existing standard .pptx. Confirm the slide, shape ID, exact expected text and replacement. Slide order and every other selector are **one-based**. Inspect the user's trusted local deck to confirm the target; never infer a selector from the text alone.
 
 ```sh
+# Original one-paragraph, one-run textbox
 python scripts/patch.py list INPUT.pptx --slide 2
 python scripts/patch.py patch INPUT.pptx OUTPUT.pptx --slide 2 --shape-id 7 --expect "Old text" --replace "New text"
+
+# List eligible runs and physical table cell coordinates
+python scripts/patch.py list INPUT.pptx --slide 2 --details
 ```
 
-Write to a new path on a filesystem that supports hard links. Do not retry a refusal by relaxing the expected text. The tool checks the staged ZIP contents before creating the output; the only patched bytes are the selected slide's text-node payload. It reports the changed part and count of all unchanged members. This is not a visual layout check: open a copy in PowerPoint to verify fit if needed.
+- For bullets or mixed formatting, pass both `--paragraph 2 --run 1`. Only the selected literal run changes, even if nearby runs repeat its old text. Do not combine multiple runs or change the bullet/indentation.
+- For tables, pass both `--row 2 --column 3`. These are physical row and column positions, including any header row. For multi-run or multi-paragraph cells, also supply both paragraph/run selectors.
+- Grouped shapes, tables containing merged cells, fields, breaks inside the selected paragraph, malformed grids, signatures, macros, and encrypted decks are outside scope.
 
-Use only trusted files. Split runs, multiple paragraphs, groups, tables, fields, signatures, macros, and encrypted decks are outside scope. Do not use this tool for redaction or sanitization; untouched content stays in the file. The helper requires Python 3.10+ standard library, and no network or API key. See [examples](examples.md).
+Write to a new output on a filesystem supporting hard links. The staged output is checked before publishing: only the selected text-node payload changes; all other ZIP member contents stay identical. Do not retry by weakening the expected-text check. Inspect the result in PowerPoint for fit and wrapping; byte checks cannot verify visual layout.
+
+Use Python 3.10+ (standard library, no network/API key). The list command exposes limited text from the requested slide, so omit private text from public logs. This is not redaction or sanitization. See [examples](examples.md).
+
+If the helper refuses, state what it could not do. Ask before switching to a method that might rewrite unrelated content, and use a separate output. See the repository’s [visual review](https://github.com/TahashiburRahman/astra-6-3-skills/blob/v5.6.1/docs/OFFICE-VALIDATION.md) before handing off a layout-sensitive edit.

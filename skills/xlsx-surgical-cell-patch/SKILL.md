@@ -12,3 +12,5 @@ Use only when the user named the worksheet/cell and supplied or approved the exa
 3. Verify the named cells against the manifest and report the output file and edit count. Keep the original intact. Do not imply cached formulas have recalculated.
 
 The helper uses Python's standard library and makes no network calls. It preserves selected cell style IDs, does not edit the shared-string pool, and preserves payload bytes of all unedited ZIP members. Edited rich-text strings are flattened only in their target cells; request another workflow if their run formatting must survive. Does not edit formulas, create absent cells, resolve external links, or recalculate formulas. It refuses encrypted/signed packages, unsupported cell metadata and Excel escape-token text if that text is the target.
+
+If the helper refuses, state what it could not do. Ask before switching to a method that might rewrite unrelated content, and use a separate output. See the repository’s [visual review](https://github.com/TahashiburRahman/astra-6-3-skills/blob/v5.6.1/docs/OFFICE-VALIDATION.md) before handing off a layout-sensitive edit.

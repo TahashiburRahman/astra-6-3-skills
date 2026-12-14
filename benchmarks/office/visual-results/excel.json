@@ -1,0 +1,28 @@
+{
+  "review_required": false,
+  "before_pages": 48,
+  "after_pages": 48,
+  "page_count_changed": false,
+  "expected_change_pages": [
+    1
+  ],
+  "changes": [
+    {
+      "page": 1,
+      "status": "pixels_changed",
+      "changed_pixels": 48,
+      "bounds_xyxy_exclusive": [
+        435,
+        93,
+        444,
+        103
+      ],
+      "raster_pixels": [
+        792,
+        1024
+      ],
+      "needs_review": false
+    }
+  ],
+  "layout_certified": false
+}

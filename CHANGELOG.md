@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.6.1
+- Broadened the read-only sharing scan to more Office metadata, hidden content, PPTX, and PDF annotation types. No results still does not establish safety.
+- Preserved verified passive PDF web links; retained explicit refusals for bookmarks, tags, and unsupported annotations or actions. Accept stable pypdf 7.x from 7.3.1, with CI pinned to 7.3.1.
+- Added explicit PowerPoint bullet paragraph and unmerged table-cell run selection, plus Go, Java and more test-diagnostic families in CI triage.
+- Added a four-tool core pack and an optional render comparison; removed untested CSV branches. The catalog stays at fourteen skills.
+
 ## v5.6.0
 - Added four narrowly scoped local tools for PDF pages, PowerPoint literal text, document share-preflight, and saved CI logs.
 - Restored CSV shape preflight and seven applicable safety regression tests.

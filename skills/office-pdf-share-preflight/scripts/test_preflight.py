@@ -25,13 +25,13 @@ class Preflight(unittest.TestCase):
         self.assertEqual(run.stderr, "")
         self.assertNotIn("DO_NOT_EMIT", run.stdout)
         self.assertEqual(hashlib.sha256(path.read_bytes()).digest(), before)
-        return json.loads(run.stdout)
+        result = json.loads(run.stdout)
+        self.assertIs(result["clearance"], False)
+        self.assertIn("not evidence of safe sharing", result["scope_notice"])
+        return result
 
     def office(self, ext, entries):
-        required, kind = (
-            ("word/document.xml", "wordprocessingml.document") if ext == "docx"
-            else ("xl/workbook.xml", "spreadsheetml.sheet")
-        )
+        required, kind = s.OFFICE_KIND["." + ext]
         ct = (f'<Types xmlns="{s.CONTENT}"><Override PartName="/{required}" '
               f'ContentType="application/vnd.openxmlformats-officedocument.{kind}.main+xml"/></Types>')
         path = self.folder / ("file." + ext)
@@ -66,10 +66,78 @@ class Preflight(unittest.TestCase):
         self.assertEqual(self.run_scan(path, 1)["findings"],
                          {"excel_comments": 2, "excel_hidden_sheets": 2})
 
+    def test_word_direct_hidden_and_extended_properties(self):
+        path = self.office("docx", {
+            "word/document.xml": f'<w:document xmlns:w="{s.WORD}"><w:body><w:p>'
+                '<w:r><w:rPr><w:vanish/></w:rPr><w:t>DO_NOT_EMIT</w:t></w:r>'
+                '<w:r><w:rPr><w:vanish w:val="0"/></w:rPr><w:t>visible</w:t></w:r>'
+                '<w:r><w:rPr><w:vanish/></w:rPr><w:br/></w:r></w:p></w:body></w:document>',
+            "docProps/app.xml": f'<Properties xmlns="{s.EXTENDED}"><Company>DO_NOT_EMIT</Company>'
+                '<Manager>DO_NOT_EMIT</Manager></Properties>',
+            "docProps/custom.xml": f'<Properties xmlns="{s.CUSTOM}"><property name="DO_NOT_EMIT"/>'
+                '</Properties>',
+        })
+        self.assertEqual(self.run_scan(path, 1)["findings"], {
+            "word_direct_hidden_text_runs": 1, "office_company_fields": 1,
+            "office_manager_fields": 1, "office_custom_property_entries": 1,
+        })
+
+    def test_excel_hidden_rows_and_column_ranges(self):
+        path = self.office("xlsx", {
+            "xl/workbook.xml": f'<workbook xmlns="{s.SHEET}"/>',
+            "xl/worksheets/sheet1.xml": f'<worksheet xmlns="{s.SHEET}"><cols>'
+                '<col min="2" max="4" hidden="1"/><col min="5" max="5" hidden="0"/></cols><sheetData>'
+                '<row r="1" hidden="true"><c t="inlineStr"><is><t>DO_NOT_EMIT</t></is></c></row>'
+                '<row r="2" hidden="false"/></sheetData></worksheet>',
+        })
+        self.assertEqual(self.run_scan(path, 1)["findings"], {
+            "excel_explicit_hidden_column_ranges": 1, "excel_explicit_hidden_rows": 1,
+        })
+
+    def test_powerpoint_notes_hidden_slides_and_both_comment_kinds(self):
+        path = self.office("pptx", {
+            "ppt/presentation.xml": f'<presentation xmlns="{s.PRESENT}"/>',
+            "ppt/slides/slide1.xml": f'<sld xmlns="{s.PRESENT}" show="0"/>',
+            "ppt/slides/slide2.xml": f'<sld xmlns="{s.PRESENT}" show="true"/>',
+            "ppt/notesSlides/notesSlide1.xml": f'<notes xmlns="{s.PRESENT}" xmlns:a="{s.DRAW}">'
+                '<cSld><spTree><sp><nvSpPr><nvPr><ph type="body"/></nvPr></nvSpPr><txBody>'
+                '<a:p><a:r><a:t>DO_NOT_EMIT</a:t></a:r></a:p></txBody></sp>'
+                '<sp><nvSpPr><nvPr><ph type="sldNum"/></nvPr></nvSpPr><txBody>'
+                '<a:p><a:r><a:t>1</a:t></a:r></a:p></txBody></sp></spTree></cSld></notes>',
+            "ppt/commentAuthors.xml": f'<cmAuthorLst xmlns="{s.PRESENT}"><cmAuthor name="DO_NOT_EMIT"/></cmAuthorLst>',
+            "ppt/authors.xml": f'<authorLst xmlns="{s.PPT_MODERN}"><author name="DO_NOT_EMIT"/></authorLst>',
+            "ppt/comments/comment1.xml": f'<cmLst xmlns="{s.PRESENT}"><cm><text>DO_NOT_EMIT</text></cm></cmLst>',
+            "ppt/comments/modernComment_2.xml": f'<cmLst xmlns="{s.PPT_MODERN}"><cm><reply/></cm></cmLst>',
+        })
+        self.assertEqual(self.run_scan(path, 1)["findings"], {
+            "powerpoint_hidden_slides": 1, "powerpoint_text_note_shapes": 1,
+            "powerpoint_comment_author_entries": 2, "powerpoint_comment_entries": 3,
+        })
+
+    @unittest.skipUnless(importlib.util.find_spec("pypdf"), "optional local pypdf is missing")
+    def test_pdf_markup_and_drawings_not_plain_links(self):
+        from pypdf import PdfWriter
+        from pypdf.generic import DictionaryObject, NameObject, TextStringObject, ArrayObject, NumberObject
+        w = PdfWriter()
+        page = w.add_blank_page(width=120, height=120)
+        subtypes = ("/StrikeOut", "/Underline", "/Square", "/Ink", "/Polygon", "/Link")
+        page[NameObject("/Annots")] = ArrayObject([
+            DictionaryObject({
+                NameObject("/Type"): NameObject("/Annot"),
+                NameObject("/Subtype"): NameObject(subtype),
+                NameObject("/Contents"): TextStringObject("DO_NOT_EMIT"),
+                NameObject("/Rect"): ArrayObject([NumberObject(i) for i in (2, 2, 20, 20)]),
+            }) for subtype in subtypes
+        ])
+        path = self.folder / "markup.pdf"
+        with path.open("wb") as f:
+            w.write(f)
+        self.assertEqual(self.run_scan(path, 1)["findings"], {"pdf_review_annotations": 5})
+
     def test_empty_result_is_not_clearance(self):
         path = self.office("xlsx", {"xl/workbook.xml": f'<workbook xmlns="{s.SHEET}"/>'})
         self.assertEqual(self.run_scan(path, 0),
-                         {"status": "no_supported_signal_seen", "findings": {}, "clearance": False})
+                         {"status": "no_supported_signal_seen", "findings": {}, "clearance": False, "scope_notice": s.SCOPE_NOTICE})
 
     def test_dtd_refused_without_echoing_contents(self):
         path = self.office("docx", {"word/document.xml":

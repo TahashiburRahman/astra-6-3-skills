@@ -16,12 +16,15 @@ if importlib.util.find_spec("pypdf") is None:
     raise unittest.SkipTest("optional pypdf dependency not installed")
 
 from pypdf import PdfReader, PdfWriter
-from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
+from pypdf.generic import (
+    ArrayObject, BooleanObject, DecodedStreamObject, DictionaryObject,
+    NameObject, NumberObject, RectangleObject, TextStringObject,
+)
 
 SCRIPT = Path(__file__).with_name("pages.py")
 
 
-def make_pdf(path, labels, *, rotations=(), encrypted=False, unsupported=False):
+def make_pdf(path, labels, *, rotations=(), encrypted=False, unsupported=False, link_mode=None, tagged=False):
     writer = PdfWriter()
     for i, label in enumerate(labels):
         page = writer.add_blank_page(220 + i, 180 + i)
@@ -36,8 +39,32 @@ def make_pdf(path, labels, *, rotations=(), encrypted=False, unsupported=False):
             stream = DecodedStreamObject()
             stream.set_data(f"BT /F0 15 Tf 24 124 Td ({label}) Tj ET\n".encode("ascii"))
             page.replace_contents(stream)
+    if link_mode:
+        action = DictionaryObject({NameObject("/S"): NameObject("/URI"),
+                                   NameObject("/URI"): TextStringObject("https://example.invalid/reference?q=7")})
+        annotation = DictionaryObject({NameObject("/Type"): NameObject("/Annot"),
+                                       NameObject("/Subtype"): NameObject("/Link"),
+                                       NameObject("/Rect"): RectangleObject([20, 110, 155, 135]),
+                                       NameObject("/Border"): ArrayObject([NumberObject(n) for n in (0, 0, 0)]),
+                                       NameObject("/H"): NameObject("/N"),
+                                       NameObject("/A"): action})
+        if link_mode == "unsafe-scheme":
+            action[NameObject("/URI")] = TextStringObject("file:///local.txt")
+        if link_mode == "chained":
+            action[NameObject("/Next")] = DictionaryObject()
+        if link_mode == "internal":
+            del annotation[NameObject("/A")]
+            annotation[NameObject("/Dest")] = ArrayObject()
+        if link_mode == "other-annotation":
+            annotation[NameObject("/Subtype")] = NameObject("/Text")
+        if link_mode == "mapped":
+            action[NameObject("/IsMap")] = BooleanObject(True)
+        writer.add_annotation(0, annotation)
     if unsupported:
-        writer.add_outline_item("Test outline", 0)
+        writer.add_outline_item(title="Test outline", page_number=0)
+    if tagged:
+        tree = DictionaryObject({NameObject("/Type"): NameObject("/StructTreeRoot")})
+        writer.root_object[NameObject("/StructTreeRoot")] = writer._add_object(tree)
     if encrypted:
         writer.encrypt("fixture-password")
     with path.open("wb") as stream:
@@ -124,6 +151,45 @@ class PDFToolkit(unittest.TestCase):
                 make_pdf(special, ["Special"], **options)
                 self.run_tool("merge", special, error=expected)
                 self.assertFalse(self.out.exists())
+
+    def test_link_survives_merge_split_and_rotation_without_opening(self):
+        linked = self.root / "linked.pdf"
+        make_pdf(linked, ["Linked", "Plain"], link_mode="web")
+        for operation, task, index, expected_rotation in (
+            ("merge", (self.b, linked), 2, 0),
+            ("split", (linked, "--pages", "2,1"), 1, 0),
+            ("rotate", (linked, "--pages", "1", "--degrees", "90"), 0, 90),
+        ):
+            with self.subTest(operation=operation):
+                out = self.root / f"{operation}.pdf"
+                receipt = self.run_tool(operation, *task, out=out)
+                self.assertEqual(sum(receipt["external_web_link_counts"]), 1)
+                self.assertEqual(receipt["external_web_link_counts"][index], 1)
+                self.assertNotIn("example.invalid", str(receipt))
+                reader = PdfReader(out)
+                page = reader.pages[index]
+                self.assertEqual(page.rotation % 360, expected_rotation)
+                self.assertEqual(page.extract_text().strip(), "Linked")
+                self.assertEqual(len(page["/Annots"]), 1)
+                link = page["/Annots"][0].get_object()
+                self.assertEqual(list(link["/Rect"]), [20, 110, 155, 135])
+                self.assertEqual(list(link["/Border"]), [0, 0, 0])
+                self.assertEqual(link["/H"], "/N")
+                self.assertEqual(link["/A"]["/URI"], "https://example.invalid/reference?q=7")
+
+    def test_nonweb_navigation_and_annotations_fail_closed(self):
+        for mode in ("unsafe-scheme", "chained", "internal", "other-annotation", "mapped"):
+            with self.subTest(mode=mode):
+                special = self.root / f"{mode}.pdf"
+                make_pdf(special, ["Special"], link_mode=mode)
+                self.run_tool("merge", special, error="supported")
+                self.assertFalse(self.out.exists())
+
+    def test_accessibility_tags_have_specific_refusal(self):
+        special = self.root / "tagged.pdf"
+        make_pdf(special, ["Tagged"], tagged=True)
+        self.run_tool("split", special, "--pages", "1", error="accessibility tags")
+        self.assertFalse(self.out.exists())
 
     def test_naive_slice_silently_writes_incomplete_requested_range(self):
         reader = PdfReader(self.a)

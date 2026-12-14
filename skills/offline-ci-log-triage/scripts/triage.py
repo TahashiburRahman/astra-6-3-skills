@@ -14,7 +14,12 @@ GROUP = re.compile(r"^(?:##\[error\]|::error::)\s*")
 WRAPPER = re.compile(
     r"^(?:(?:Error:\s*)?Process completed with exit code\s+[1-9]\d*\.?|"
     r"npm ERR! (?:code ELIFECYCLE|command failed)|"
-    r"make(?:\[\d+\])?: \*\*\* .+ Error [1-9]\d*)$", re.I
+    r"npm error (?:code ELIFECYCLE|command failed)|"
+    r"make(?:\[\d+\])?: \*\*\* .+ Error [1-9]\d*|"
+    r"FAIL(?:\s+\S+\s+(?:\[build failed\]|\[setup failed\]|\d+(?:\.\d+)?s(?:\s+\[.*\])?))?|"
+    r"BUILD (?:FAILED|FAILURE)(?:\s+in\s+[^\r\n]+)?|"
+    r"(?:\[ERROR\]\s+)?Failed to execute goal\s+[^\r\n]+|"
+    r"(?:Execution failed for task\s+[^\r\n]+|error: test failed, to rerun pass\s+[^\r\n]+))$", re.I
 )
 WARN = re.compile(r"^(?:(?:npm\s+)?WARN(?:ING)?\b|##\[warning\]|::warning::)", re.I)
 RULES = (
@@ -22,11 +27,32 @@ RULES = (
         r"^[^:()\s][^:()]*\((?P<src>[1-9]\d{0,6}),(?P<col>[1-9]\d{0,6})\): error TS\d{4,6}\b")),
     (100, "c-cpp", re.compile(
         r"^[^:\s][^:]*:(?P<src>[1-9]\d{0,6}):(?P<col>[1-9]\d{0,6}): (?:fatal )?error:")),
+    (100, "javac", re.compile(
+        r"^(?:\[ERROR\]\s+)?[^\s][^\r\n]*\.java:"
+        r"(?:\[(?P<src>[1-9]\d{0,6}),(?P<col>[1-9]\d{0,6})\]\s+|"
+        r"(?P<java_src>[1-9]\d{0,6}):\s+error:\s*)"
+        r"(?=\S)")),
+    (100, "go-compiler", re.compile(
+        r"^[^\s][^\r\n]*\.go:(?P<src>[1-9]\d{0,6}):(?P<col>[1-9]\d{0,6}):\s+"
+        r"(?:undefined:|syntax error:|unexpected\b|cannot\b|invalid\b|"
+        r"missing\b|not enough arguments\b|too many arguments\b|"
+        r"no new variables\b|import cycle\b|[^\r\n]{1,512}(?:declared and not used|imported and not used)\b)")),
     (100, "rust", re.compile(r"^error\[E\d{4}\]:\s")),
     (96, "dependency-lock", re.compile(
         r"^(?:(?:npm error|npm ERR!) .*?(?:package-lock\.json|npm-shrinkwrap\.json).*?in sync\b|ERR_PNPM_OUTDATED_LOCKFILE\b)")),
     (92, "missing-python-dependency", re.compile(r"^ModuleNotFoundError: No module named\s")),
     (89, "pytest-failure", re.compile(r"^FAILED [\w./-]+\.py::[\w\-\[\]:]+(?:\s+-\s+|\s*$)")),
+    (88, "go-test", re.compile(r"^--- FAIL: [\w./-]+ \(\d+(?:\.\d+)?s\)$")),
+    (88, "gradle-test", re.compile(
+        r"^[\w.$]+\s+>\s+[^\r\n]{1,512}\s+FAILED$")),
+    (87, "cargo-test", re.compile(r"^test [\w:.$-]+ \.\.\. FAILED$")),
+    (86, "jest-or-vitest", re.compile(
+        r"^FAIL\s+(?:\S+\s+)?[^\r\n]+\.(?:test|spec)\.[cm]?[jt]sx?"
+        r"(?:\s+\([^\r\n]{1,80}\)|\s+>\s+[^\r\n]{1,512})?$")),
+    (85, "maven-test", re.compile(
+        r"^(?:\[(?:ERROR|INFO)\]\s+)?Tests run: \d+, "
+        r"Failures: (?:[1-9]\d*|0(?=, Errors: [1-9]\d*)), Errors: \d+,"
+        r" Skipped: \d+[^\r\n]*<<< (?:FAILURE|ERROR)!")),
 )
 
 
@@ -50,9 +76,9 @@ def triage(text):
             long_lines += 1
             continue
         line = STAMP.sub("", ANSI.sub("", raw).strip())
+        line = GROUP.sub("", line)
         if WARN.match(line):
             continue
-        line = GROUP.sub("", line)
         if WRAPPER.fullmatch(line):
             wrappers += 1
             continue
@@ -60,7 +86,8 @@ def triage(text):
             match = rule.match(line)
             if match and (best is None or rank > best[0]):
                 result = {"family": family, "log_line": number}
-                for group, key in (("src", "source_line"), ("col", "source_column")):
+                for group, key in (("src", "source_line"), ("java_src", "source_line"),
+                                   ("col", "source_column")):
                     if match.groupdict().get(group):
                         result[key] = int(match[group])
                 best = rank, result

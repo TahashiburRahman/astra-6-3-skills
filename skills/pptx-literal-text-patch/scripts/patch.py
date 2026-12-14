@@ -160,25 +160,98 @@ def shapes(raw):
     slide = parse(raw)
     require(slide.tag == f"{P} sld", "unsupported slide XML")
     tree = slide.one(P, "cSld").one(P, "spTree")
-    return tree.named(P, "sp")
+    return [child for child in tree.children if child.tag in SHAPE_PROPS]
+
+
+# Count IDs of other top-level objects as well, even when they cannot be edited.
+SHAPE_PROPS = {
+    f"{P} sp": "nvSpPr",
+    f"{P} graphicFrame": "nvGraphicFramePr",
+    f"{P} pic": "nvPicPr",
+    f"{P} cxnSp": "nvCxnSpPr",
+    f"{P} grpSp": "nvGrpSpPr",
+    f"{P} contentPart": "nvContentPartPr",
+}
+TABLE_TYPE = "http://schemas.openxmlformats.org/drawingml/2006/table"
 
 
 def shape_id(shape):
-    info = shape.one(P, "nvSpPr").one(P, "cNvPr")
-    return info.attrs.get("id"), info.attrs.get("name", "")
+    info = shape.one(P, SHAPE_PROPS[shape.tag]).one(P, "cNvPr")
+    sid = info.attrs.get("id", "")
+    require(re.fullmatch(r"[0-9]{1,10}", sid) is not None and 0 < int(sid) <= 4294967295,
+            "unsupported top-level shape ID")
+    return str(int(sid)), info.attrs.get("name", "")
 
 
-def text_node(shape):
-    text = shape.one(P, "txBody")
-    para = text.one(A, "p")
+def at(items, index, label):
+    require(index is not None and 1 <= index <= len(items), f"{label} is out of range")
+    return items[index - 1]
+
+
+def require_pair(first, second, label):
+    require((first is None) == (second is None), f"{label} must be supplied together")
+
+
+def table_rows(shape):
+    data = shape.one(A, "graphic").one(A, "graphicData")
+    require(data.attrs.get("uri") == TABLE_TYPE, "graphic frame is not a supported table")
+    table = data.one(A, "tbl")
+    count = len(table.one(A, "tblGrid").named(A, "gridCol"))
+    rows = [row.named(A, "tc") for row in table.named(A, "tr")]
+    require(count > 0 and bool(rows) and all(len(row) == count for row in rows),
+            "table rows do not match the physical cell grid")
+    # Refuse an entire merged grid. Even contradictory or missing merge flags
+    # on a covered neighbor cannot let us patch text that isn't visible.
+    require(all(all(cell.attrs.get(k, "1") == "1" for k in ("rowSpan", "gridSpan")) and
+                all(cell.attrs.get(k, "0") in {"0", "false"} for k in ("hMerge", "vMerge"))
+                for row in rows for cell in row), "tables containing merged cells are not supported")
+    return rows
+
+
+def cell_body(cell):
+    return cell.one(A, "txBody")
+
+
+def body_for(shape, row, column):
+    require_pair(row, column, "row and column")
+    if shape.tag == f"{P} sp":
+        require(row is None, "row and column apply only to a table")
+        return shape.one(P, "txBody")
+    require(shape.tag == f"{P} graphicFrame", "grouped or non-text shapes are not supported")
+    require(row is not None, "a table requires an explicit row and column")
+    rows = table_rows(shape)
+    return cell_body(at(at(rows, row, "row"), column, "column"))
+
+
+def paragraphs(body):
+    require(all(n.tag in {f"{A} bodyPr", f"{A} lstStyle", f"{A} p"} for n in body.children),
+            "unexpected text body markup")
+    return body.named(A, "p")
+
+
+def literal_runs(para):
     require(all(n.tag in {f"{A} pPr", f"{A} r", f"{A} endParaRPr"} for n in para.children),
-            "fields, breaks and other mixed runs are not supported")
-    run = para.one(A, "r")
+            "paragraphs with fields, breaks or non-literal runs are not supported")
+    return para.named(A, "r")
+
+
+def run_text(run):
     require(all(n.tag in {f"{A} t", f"{A} rPr"} for n in run.children),
             "unexpected text run markup")
     node = run.one(A, "t")
     require(not node.children, "nested text markup is not supported")
     return node
+
+
+def text_node(body, paragraph=None, run=None):
+    require_pair(paragraph, run, "paragraph and run")
+    paras = paragraphs(body)
+    if paragraph is None:
+        require(len(paras) == 1, "multiple or missing paragraphs; select a paragraph and run explicitly")
+        runs = literal_runs(paras[0])
+        require(len(runs) == 1, "multiple or missing runs; select a paragraph and run explicitly")
+        return run_text(runs[0])
+    return run_text(at(literal_runs(at(paras, paragraph, "paragraph")), run, "run"))
 
 
 def text_range(raw, node):
@@ -197,10 +270,11 @@ def text_range(raw, node):
     raise ValueError("could not locate the literal run byte range")
 
 
-def find_text(raw, target):
+def find_text(raw, target, paragraph=None, run=None, row=None, column=None):
     matches = [shape for shape in shapes(raw) if shape_id(shape)[0] == str(target)]
-    require(len(matches) == 1, "shape ID missing, not top-level text, or ambiguous")
-    return text_node(matches[0])
+    require(len(matches) == 1, "shape ID missing, not top-level, or ambiguous")
+    body = body_for(matches[0], row, column)
+    return text_node(body, paragraph, run)
 
 
 def validated_text(value, label):
@@ -210,27 +284,67 @@ def validated_text(value, label):
     return value
 
 
-def inspect(path, slide):
+def eligible_runs(body, raw):
+    for para_index, para in enumerate(paragraphs(body), 1):
+        try:
+            runs = literal_runs(para)
+        except ValueError:
+            continue
+        for run_index, run in enumerate(runs, 1):
+            try:
+                node = run_text(run)
+                text_range(raw, node)
+                value = validated_text("".join(node.value), "current value")
+            except ValueError:
+                continue
+            yield {"paragraph": para_index, "run": run_index, "text": value}
+
+
+def inspect(path, slide, details=False):
     with ZipFile(path) as source:
         members(source)
         raw = read_xml(source, slide_part(source, slide))
         found = []
+        entries = []
         indexed = [(shape_id(shape), shape) for shape in shapes(raw)]
         counts = Counter(sid for (sid, _name), _shape in indexed)
         for (sid, name), shape in indexed:
-            if sid is None or not sid.isdecimal() or counts[sid] != 1:
+            if sid is None or not sid.isascii() or not sid.isdecimal() or counts[sid] != 1:
                 continue
-            try:
-                node = text_node(shape)
-                text_range(raw, node)
-                current = validated_text("".join(node.value), "current value")
-            except ValueError:
-                continue
-            found.append({"shape_id": sid, "name": name, "text": current})
-        return {"slide": slide, "eligible_shapes": found}
+            if shape.tag == f"{P} sp":
+                try:
+                    body = body_for(shape, None, None)
+                    if details:
+                        entries.extend({"shape_id": sid, "name": name, **item}
+                                       for item in eligible_runs(body, raw))
+                    node = text_node(body)
+                    text_range(raw, node)
+                    current = validated_text("".join(node.value), "current value")
+                    found.append({"shape_id": sid, "name": name, "text": current})
+                except ValueError:
+                    continue
+            elif details and shape.tag == f"{P} graphicFrame":
+                try:
+                    rows = table_rows(shape)
+                except ValueError:
+                    continue
+                for row_index, row in enumerate(rows, 1):
+                    for column_index, cell in enumerate(row, 1):
+                        try:
+                            entries.extend({"shape_id": sid, "name": name, "row": row_index,
+                                            "column": column_index, **item}
+                                           for item in eligible_runs(cell_body(cell), raw))
+                        except ValueError:
+                            continue
+        result = {"slide": slide, "eligible_shapes": found}
+        if details:
+            result["eligible_runs"] = entries
+        return result
 
 
-def patch(source_path, output, slide, shape, expected, new_value):
+def patch(source_path, output, slide, shape, expected, new_value, *, paragraph=None,
+          run=None, row=None, column=None):
+    selectors = {"paragraph": paragraph, "run": run, "row": row, "column": column}
     expected = validated_text(expected, "expected value")
     new_value = validated_text(new_value, "replacement")
     require(expected != new_value, "replacement is identical to the expected value")
@@ -241,12 +355,12 @@ def patch(source_path, output, slide, shape, expected, new_value):
             infos = members(source)
             part = slide_part(source, slide)
             raw = read_xml(source, part)
-            node = find_text(raw, shape)
+            node = find_text(raw, shape, **selectors)
             require("".join(node.value) == expected, "expected text does not match; no output written")
             begin, end = text_range(raw, node)
             encoded = escape(new_value).encode("utf-8")
             updated = raw[:begin] + encoded + raw[end:]
-            require("".join(find_text(updated, shape).value) == new_value,
+            require("".join(find_text(updated, shape, **selectors).value) == new_value,
                     "replacement could not be verified")
             fd, name = tempfile.mkstemp(prefix=".astra-pptx-", suffix=".zip", dir=output.parent)
             os.close(fd)
@@ -266,7 +380,8 @@ def patch(source_path, output, slide, shape, expected, new_value):
                     require(checked.read(entry.filename) == original, "staged member verification failed")
             os.link(temp, output)   # Atomic creation. Fails rather than overwriting a racing writer.
             return {"slide": slide, "shape_id": shape, "changed_part": part,
-                    "unchanged_parts": len(infos) - 1, "output": str(output)}
+                    "unchanged_parts": len(infos) - 1, "output": str(output),
+                    **{key: value for key, value in selectors.items() if value is not None}}
     finally:
         if temp is not None:
             temp.unlink(missing_ok=True)
@@ -280,7 +395,13 @@ def main():
     for item in (read, edit):
         item.add_argument("input", type=Path)
         item.add_argument("--slide", type=int, required=True, help="one-based slide order")
+    read.add_argument("--details", action="store_true",
+                      help="include explicit paragraph/run and table-cell selectors")
     edit.add_argument("output", type=Path)
+    edit.add_argument("--paragraph", type=int, help="one-based paragraph within the shape or cell")
+    edit.add_argument("--run", type=int, help="one-based literal run within the paragraph")
+    edit.add_argument("--row", type=int, help="one-based physical table row")
+    edit.add_argument("--column", type=int, help="one-based physical table column")
     edit.add_argument("--shape-id", type=int, required=True)
     edit.add_argument("--expect", required=True)
     edit.add_argument("--replace", required=True)
@@ -288,10 +409,11 @@ def main():
     try:
         require(args.input.suffix.lower() == ".pptx", "input must be .pptx")
         if args.command == "list":
-            result = inspect(args.input, args.slide)
+            result = inspect(args.input, args.slide, args.details)
         else:
             require(args.output.suffix.lower() == ".pptx", "output must be .pptx")
-            result = patch(args.input, args.output, args.slide, args.shape_id, args.expect, args.replace)
+            result = patch(args.input, args.output, args.slide, args.shape_id, args.expect, args.replace,
+                           paragraph=args.paragraph, run=args.run, row=args.row, column=args.column)
     except (ValueError, OSError, KeyError, RuntimeError, NotImplementedError, BadZipFile, expat.ExpatError) as err:
         print(f"Refused: {err}", file=sys.stderr)
         return 2
