@@ -4,6 +4,8 @@
 
 This is a free, skills-only companion for people who want a repeatable project workflow. It is not the OpenAI Dot service, a new AI model, or a paid plan. It does not require a separate API key or server. Your AI host's usage limits still apply.
 
+For a no-paid-API-key PC setup, see [Local Codex + Ollama](../../docs/LOCAL-CODEX.md).
+
 ## Choose a setup
 
 ### 1. Phone or ChatGPT Free: no installation

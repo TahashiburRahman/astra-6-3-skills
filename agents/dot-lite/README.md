@@ -2,6 +2,8 @@
 
 A lightweight, skills-only companion for Astra. No server or separate API key is required by this package. It does not copy OpenAI Dot’s data, tools, or background jobs.
 
+For a no-paid-API-key PC setup, see [Local Codex + Ollama](../../docs/LOCAL-CODEX.md).
+
 ## ChatGPT Free on a phone
 
 1. Open [START-HERE.txt](skills/dot-lite/references/START-HERE.txt), copy it, and paste it into a new ChatGPT chat.

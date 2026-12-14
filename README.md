@@ -16,6 +16,10 @@ Pick a task. Astra gives your coding agent a focused workflow, with local helper
 
 v6 keeps the 14 existing tools and workflows active and restores 17 guides. Restored guides are not claimed as benchmark wins. The older collection is indexed separately so it doesn't load by default.
 
+## Run on your PC without a paid API key
+
+[Local Codex + Ollama setup and ZIP chooser](docs/LOCAL-CODEX.md). Local Codex uses a source checkout, not a plugin ZIP upload.
+
 ## Astra Dot Lite
 
 Continue a project from your own notes, with optional helper agents for planning, research, coding, QA, reviews, and documentation.

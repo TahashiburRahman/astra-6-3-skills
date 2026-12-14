@@ -2,6 +2,10 @@
 
 **[Download v6 Full Plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.0/Astra-Skills-v6.0.0-Plugin.zip)** for all 31 active entries. For individual skills or custom packs, [download the v6 source](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/tags/v6.0.0.zip). A source ZIP is not a plugin ZIP. [Older release downloads](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v5.6.1) do not include the restored guides.
 
+## Run with a local model
+
+Follow [Local Codex + Ollama](LOCAL-CODEX.md) for the terminal setup and exactly which ZIP, if any, to use. No ZIP upload is needed for the local runtime.
+
 ## One skill in Codex
 
 1. [Pick a skill](../CATALOG.md).
