@@ -2,6 +2,7 @@
 
 | Symptom | Check first |
 | --- | --- |
+| Astra already solves the task | Skip the skill unless you need its local tool or a specific missing check. See [Start here](START-HERE.md). |
 | Codex cannot find a skill | Check the active project and look for `.agents/skills/<name>/SKILL.md`. Copy the whole folder, not just `SKILL.md`. Use the exact skill name or check [retired names](SKILL-REDIRECTS.md). |
 | The pack is not installed | Building a ZIP does not install it. Extract it, check for a root `plugin.json` and `skills/`, then use the local setup path in [Setup](INSTALL.md). Do not point the installer at a parent directory that only contains ZIPs. |
 | The builder says the archive exists | Choose a new output directory. The pack builder does not overwrite existing archives. |

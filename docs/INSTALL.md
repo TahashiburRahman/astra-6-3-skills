@@ -1,5 +1,7 @@
 # Use Astra 6.3 Skills
 
+There is no need to install the library if your current workflow already produces and verifies the right result. If you need a bundled local tool, [find the specific skill](START-HERE.md#work-with-files) and install its whole folder.
+
 ## One skill in Codex
 
 Download or clone the repository. Copy the whole chosen folder from `skills/` into `.agents/skills/` in your own project. Keep its supporting examples, assets, and references together. Open the project in Codex and invoke the skill by name, for example `$minimum-diff-proof`.

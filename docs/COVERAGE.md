@@ -1,4 +1,6 @@
-# Coverage map: Astra 6.3 Skills v3.0.0
+# Historical coverage map: Astra 6.3 Skills v3.0.0
+
+This page records the development and v3 coverage history. For current V4 availability and recommendations, use the [live catalog](../CATALOG.md) and [start guide](START-HERE.md).
 
 v3.0.0 inventory: 150 distinct skills and 13 themed packs, plus the all-in-one bundle. Remastered consolidates related workflows and deepens retained skills. See [retired names](SKILL-REDIRECTS.md) and the [audit](AUDIT.md). The development sections below record earlier coverage snapshots.
 

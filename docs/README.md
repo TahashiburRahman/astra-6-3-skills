@@ -2,8 +2,9 @@
 
 | I want to… | Start here |
 | --- | --- |
-| Pick a first skill and get a ready-to-copy prompt | [Start here](START-HERE.md) |
-| Find a workflow | [Catalog](../CATALOG.md) or [coverage by area](COVERAGE.md) |
+| Decide whether to use a skill or find a local helper | [Start here](START-HERE.md) |
+| Find a current workflow | [Catalog](../CATALOG.md) |
+| See how the library developed | [Historical coverage map](COVERAGE.md) |
 | Use one skill or build a pack | [Setup and installation](INSTALL.md) |
 | Understand who the library is for and what ships | [Product requirements](PRD.md) |
 | Understand how skills, metadata, and packs fit together | [Architecture](ARCHITECTURE.md) |

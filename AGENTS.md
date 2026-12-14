@@ -1,8 +1,11 @@
 # Astra 6.3 Skills: guide for AI agents
 
-This repository contains 155 reusable workflows. Start with [CATALOG.md](CATALOG.md) to find the right category or task or [docs/COVERAGE.md](docs/COVERAGE.md) to browse by topic. A skill lives in `skills/<name>/SKILL.md`; examples are in the same folder. Open the full skill and only the references relevant to the current task. Do not load the full catalog into a prompt.
+This repository contains 155 reusable workflows. Start with the user's task and plain GPT-6.3 Astra. If the task already meets the result and verification requirements, skip the skill. For a repeatable local tool or a specific missing check, consult the [start guide](docs/START-HERE.md) or [current catalog](CATALOG.md). A skill lives in `skills/<name>/SKILL.md`; examples are in the same folder. Open the full skill and only the references relevant to the current task. Do not load the full catalog into a prompt.
 
-## Turn ideas into deliverables
+## Choose a tool or an optional guide
+
+- For QR images, typed Excel edits, or moving a Word section, see the [bundled local helpers](docs/START-HERE.md#work-with-files). Install the whole skill folder so scripts and references are available.
+- Use the following guides when the task needs their extra checks:
 
 - Explain a process as a one-file interactive diagram: [system-flow-explainer](skills/system-flow-explainer/SKILL.md).
 - Fix a single behavior without widening the patch: [minimum-diff-proof](skills/minimum-diff-proof/SKILL.md).

@@ -9,6 +9,8 @@ The repository ships files that an AI host can load as instructions and, where s
 | Package | [plugin.json](../plugin.json), [VERSION](../VERSION), [packs.json](../packs.json), [local marketplace entry](../.agents/plugins/marketplace.json) | The root manifest describes the all-in-one checkout. The marketplace entry refers to that checkout. Pack definitions are explicit subsets, not copies of the skills. |
 | Verification | [tools/](../tools/), [benchmarks/](../benchmarks/), [CI workflow](../.github/workflows/checks.yml) | Verify the source tree, package membership, bundled helpers, and measured behavior. Historical experiments do not become part of a pack. |
 
+A workflow can be guidance-only or include a local helper. A prompt that quotes the instructions does not install the helper. The [start guide](START-HERE.md) prioritizes concrete tools and makes guidance optional.
+
 ## Build and execution boundaries
 
 1. `tools/build_packs.py` reads pack membership and the repository version. It writes a root `plugin.json`, the license, and allowed files from the selected skill folders into each ZIP. ZIP member order and timestamps are fixed. Existing archives are not overwritten.
