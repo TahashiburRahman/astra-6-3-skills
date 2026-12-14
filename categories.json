@@ -1,8 +1,8 @@
 [
   {
-    "name": "Office and data",
     "id": "office-and-data",
-    "description": "Office and data workflows with a runnable asset or helper.",
+    "name": "Microsoft Office, PDF, and data",
+    "description": "Edit Office files without rewriting unrelated parts.",
     "skills": [
       "xlsx-surgical-cell-patch",
       "docx-section-transplant",
@@ -14,23 +14,61 @@
     ]
   },
   {
-    "name": "Web and accessibility",
-    "id": "web-and-accessibility",
-    "description": "Web and accessibility workflows with a runnable asset or helper.",
+    "id": "software-development",
+    "name": "Software development",
+    "description": "Debug builds and review changes with concrete checks.",
     "skills": [
+      "offline-ci-log-triage",
       "design-regression-contract",
       "local-link-preflight",
-      "system-flow-explainer",
-      "offline-ci-log-triage"
+      "stable-cursor-pagination",
+      "adapter-contract-fixtures",
+      "migration-lock-budget"
     ]
   },
   {
-    "name": "Local media and file utilities",
+    "id": "game-development",
+    "name": "Game development (Godot 4)",
+    "description": "Plan, build and verify Godot maps, art, and systems.",
+    "skills": [
+      "godot-map-graybox",
+      "godot-model-pipeline",
+      "godot-scene-architecture",
+      "godot-modular-room-kit",
+      "godot-input-context-map",
+      "godot-save-shape-review",
+      "godot-lighting-language",
+      "godot-frame-budget"
+    ]
+  },
+  {
+    "id": "digital-marketing",
+    "name": "Digital marketing",
+    "description": "Plan campaigns and check results from supplied files.",
+    "skills": [
+      "campaign-evidence-brief",
+      "campaign-artboard-kit",
+      "local-kpi-report-builder"
+    ]
+  },
+  {
+    "id": "content-creation",
+    "name": "Content creation",
+    "description": "Repurpose approved content and validate production assets.",
+    "skills": [
+      "creator-repurpose-kit",
+      "caption-timing-preflight",
+      "vector-export-audit",
+      "alt-text-for-purpose",
+      "system-flow-explainer"
+    ]
+  },
+  {
     "id": "local-utilities",
-    "description": "Local media and file utilities workflows with a runnable asset or helper.",
+    "name": "Local utilities",
+    "description": "Create QR assets and plan reversible file operations.",
     "skills": [
       "offline-qr-asset-forge",
-      "caption-timing-preflight",
       "reversible-file-plan"
     ]
   }

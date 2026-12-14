@@ -9,7 +9,7 @@
     ]
   },
   "astra-skills-lab": {
-    "description": "All fourteen active Astra 6.3 workflows.",
+    "description": "All 31 active Astra workflows; historical material is not loaded.",
     "skills": [
       "xlsx-surgical-cell-patch",
       "docx-section-transplant",
@@ -18,17 +18,34 @@
       "pptx-literal-text-patch",
       "pdf-local-page-toolkit",
       "office-pdf-share-preflight",
+      "offline-ci-log-triage",
       "design-regression-contract",
       "local-link-preflight",
-      "system-flow-explainer",
-      "offline-ci-log-triage",
-      "offline-qr-asset-forge",
+      "stable-cursor-pagination",
+      "adapter-contract-fixtures",
+      "migration-lock-budget",
+      "godot-map-graybox",
+      "godot-model-pipeline",
+      "godot-scene-architecture",
+      "godot-modular-room-kit",
+      "godot-input-context-map",
+      "godot-save-shape-review",
+      "godot-lighting-language",
+      "godot-frame-budget",
+      "campaign-evidence-brief",
+      "campaign-artboard-kit",
+      "local-kpi-report-builder",
+      "creator-repurpose-kit",
       "caption-timing-preflight",
+      "vector-export-audit",
+      "alt-text-for-purpose",
+      "system-flow-explainer",
+      "offline-qr-asset-forge",
       "reversible-file-plan"
     ]
   },
   "astra-office-and-data": {
-    "description": "Office and data tools for Codex.",
+    "description": "Edit Office files without rewriting unrelated parts.",
     "skills": [
       "xlsx-surgical-cell-patch",
       "docx-section-transplant",
@@ -39,20 +56,52 @@
       "office-pdf-share-preflight"
     ]
   },
-  "astra-web-and-accessibility": {
-    "description": "Web and accessibility tools for Codex.",
+  "astra-software-development": {
+    "description": "Debug builds and review changes with concrete checks.",
     "skills": [
+      "offline-ci-log-triage",
       "design-regression-contract",
       "local-link-preflight",
-      "system-flow-explainer",
-      "offline-ci-log-triage"
+      "stable-cursor-pagination",
+      "adapter-contract-fixtures",
+      "migration-lock-budget"
+    ]
+  },
+  "astra-game-development": {
+    "description": "Plan, build and verify Godot maps, art, and systems.",
+    "skills": [
+      "godot-map-graybox",
+      "godot-model-pipeline",
+      "godot-scene-architecture",
+      "godot-modular-room-kit",
+      "godot-input-context-map",
+      "godot-save-shape-review",
+      "godot-lighting-language",
+      "godot-frame-budget"
+    ]
+  },
+  "astra-digital-marketing": {
+    "description": "Plan campaigns and check results from supplied files.",
+    "skills": [
+      "campaign-evidence-brief",
+      "campaign-artboard-kit",
+      "local-kpi-report-builder"
+    ]
+  },
+  "astra-content-creation": {
+    "description": "Repurpose approved content and validate production assets.",
+    "skills": [
+      "creator-repurpose-kit",
+      "caption-timing-preflight",
+      "vector-export-audit",
+      "alt-text-for-purpose",
+      "system-flow-explainer"
     ]
   },
   "astra-local-utilities": {
-    "description": "Local media and file utilities tools for Codex.",
+    "description": "Create QR assets and plan reversible file operations.",
     "skills": [
       "offline-qr-asset-forge",
-      "caption-timing-preflight",
       "reversible-file-plan"
     ]
   }

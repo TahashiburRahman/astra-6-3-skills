@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.0]
+
+- Organize the active library around software, Godot games, digital marketing, content creation, and Office.
+- Keep the previous 14 workflows and restore 17 focused guides with provenance. The active, Core, and task-specific packs exclude archived skills.
+- Add a searchable-by-name index of historical skill IDs across release snapshots. Earlier releases stay unchanged.
+- Carry forward the Word style-hidden text checks and the reproducible Office comparison; neither present a blanket assurance of file safety or model improvement.
+
 ## Unreleased (on main; v5.6.1 downloads are unchanged)
 - Documented exact 5.6.1 download choices and added a replay guide and read-only artifact verifier for the Office comparison.
 - The read-only share preflight now flags supported inherited Word style signals and unresolved style chains without exposing values.

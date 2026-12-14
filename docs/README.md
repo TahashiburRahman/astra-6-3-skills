@@ -1,11 +1,8 @@
-# Astra 6.3 Skills documentation
+# Astra Skills documentation
 
-- [Choose one tool](START-HERE.md) or [see the fourteen active workflows](../CATALOG.md).
-- [Download the published 5.6.1 packs or current main source](INSTALL.md).
+- [Start with a common task](START-HERE.md) or [browse active workflows](../CATALOG.md).
+- [Install v6 or build a pack](INSTALL.md).
+- [Browse historical skills](ARCHIVE.md) or [see which guides returned](RESTORED-GUIDES.md).
 - [Check Office samples and compare before/after renders](OFFICE-VALIDATION.md).
 - [Repeat the tests and read their limits](TESTING.md).
 - [Report security or privacy problems](../SECURITY.md).
-
-## Archive
-
-The complete [v5.0.0 source tree](https://github.com/TahashiburRahman/astra-6-3-skills/tree/v5.0.0) retains the other skills, their benchmark notes, and the earlier audit and development logs. Historical scores are not ratings of this fourteen-workflow release.

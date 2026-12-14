@@ -1,35 +1,26 @@
-# Install only the workflow you need
+# Install Astra 6.0.0
 
-| Download | Contains |
-| --- | --- |
-| [5.6.1 Full plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v5.6.1/Astra-6.3-Skills-v5.6.1-Plugin.zip) | All fourteen workflows |
-| [5.6.1 Core plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v5.6.1/Astra-Core-v5.6.1-Plugin.zip) | Excel, Word, PowerPoint, and browser checks |
-| [5.6.1 source ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/tags/v5.6.1.zip) | Published source, docs, and visual comparison tool |
-| [Current `main` source ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/heads/main.zip) | Newer unreleased changes, including supported Word style-hidden text checks |
-
-The two plugin ZIPs are the frozen 5.6.1 release assets. For the newer changes, use the `main` source folder and its matching instructions. A source ZIP is not a ready-to-upload plugin ZIP.
+[Get the v6 repository source](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/heads/main.zip) or clone the repo. A GitHub source ZIP is not a plugin ZIP. [Older release downloads](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v5.6.1) are still available; they do not include the restored guides.
 
 ## One skill in Codex
 
-1. Download one of the source ZIPs above, or clone the repository.
-2. Copy the chosen folder from `skills/` into `.agents/skills/` in your own project. Keep the whole folder so scripts, references, and assets come with it.
-3. Open the project in Codex. Invoke the skill by its exact name, such as `$xlsx-surgical-cell-patch`.
+1. [Pick a skill](../CATALOG.md).
+2. Copy its whole folder from `skills/` into `.agents/skills/` in your own project. Keep scripts, references, and assets alongside it.
+3. Reopen the project in Codex and invoke the exact name, such as `$godot-map-graybox`.
 
-The Office, QR and several other helpers use Python. The PDF page toolkit and the PDF mode of share preflight require the local optional dependency pypdf 7.3.1 or a newer stable 7.x release (CI pins 7.3.1). DOCX, XLSX, and PPTX share checks do not need it. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
+The helpers that actually run code require a compatible local runtime. See individual skills for dependencies. PDF handling optionally uses pypdf 7.3.1 or newer stable 7.x; the Chromium probe optionally uses local Playwright and Chromium. Working on a Godot project requires Godot separately.
 
-## Core pack
+## Build plugin ZIPs
 
-The core pack contains the Excel, Word and PowerPoint editors plus the browser check. Build just that pack with `python tools/build_packs.py --out ./local-build astra-core`, or download it from the release assets. For the separate before/after Office render comparison, use the source checkout and the [visual review](OFFICE-VALIDATION.md).
-
-## Optional plugin packs
-
-The release includes the all-in-one plugin ZIP. Build any of the five named archives, including the all-in-one bundle, from a source checkout:
+From the v6 source checkout, build all packs:
 
 ```sh
 python tools/build_packs.py --out ./local-build
 ```
 
-To install the all-in-one checkout in Codex CLI, intentionally opting into all fourteen workflows:
+Or append one pack ID: `astra-skills-lab` (all 31 active entries), `astra-core` (Excel, Word, PowerPoint, and browser checks), `astra-office-and-data`, `astra-software-development`, `astra-game-development`, `astra-digital-marketing`, `astra-content-creation`, or `astra-local-utilities`.
+
+To install the all-active **source checkout** through the Codex CLI marketplace:
 
 ```sh
 codex plugin marketplace add .
@@ -37,4 +28,4 @@ codex plugin add astra-skills-lab@astra-lab-local
 codex plugin list
 ```
 
-Run those commands from the source checkout, not from the downloaded plugin ZIP. Start a new session after installation. Native Windows/macOS Desktop and ChatGPT upload are not verified. Attaching the ZIP to an ordinary chat does not install it.
+Start a new session after installation. Attaching a ZIP to a ChatGPT conversation does not install it. This repo update does not upgrade the separately installed ChatGPT plugin.

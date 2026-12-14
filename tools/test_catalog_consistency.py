@@ -27,6 +27,21 @@ class CatalogConsistency(unittest.TestCase):
         packs = json.loads((ROOT / "packs.json").read_text())
         self.assertEqual({name for pack in packs.values() for name in pack["skills"]}, entrypoints)
 
+    def test_archive_and_restore_are_separate(self):
+        active = set(catalog(ROOT))
+        archived = re.findall(
+            r"^\| `([a-z0-9-]+)` \| v[0-9.]+ \|$", (ROOT / "docs" / "ARCHIVE.md").read_text(), re.M
+        )
+        restored = re.findall(
+            r"^\| \[([a-z0-9-]+)\]\(", (ROOT / "docs" / "RESTORED-GUIDES.md").read_text(), re.M
+        )
+        self.assertTrue(archived)
+        self.assertEqual(sorted(set(archived)), archived)
+        self.assertFalse(active.intersection(archived))
+        self.assertTrue(restored and set(restored) <= active)
+        packs = json.loads((ROOT / "packs.json").read_text())
+        self.assertEqual(set(packs["astra-skills-lab"]["skills"]), active)
+
 
 if __name__ == "__main__":
     unittest.main()

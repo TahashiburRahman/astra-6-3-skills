@@ -38,6 +38,10 @@ assert.equal(prompt.value, 'My custom draft');
 assert.ok(get('open').href.endsWith('My%20custom%20draft'));
 
 for (const [query, want] of [
+  ['block out godot level', 'godot-map-graybox'],
+  ['plan a marketing campaign', 'campaign-evidence-brief'],
+  ['repurpose approved video', 'creator-repurpose-kit'],
+  ['kpi report', 'local-kpi-report-builder'],
   ['excel', 'xlsx-surgical-cell-patch'],
   ['replace text in PowerPoint', 'pptx-literal-text-patch'],
   ['merge PDF pages', 'pdf-local-page-toolkit'],

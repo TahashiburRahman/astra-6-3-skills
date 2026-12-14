@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "astra-skills-lab",
-  "version": "5.6.1",
-  "description": "Astra 6.3 Skills 5.6.1: fourteen focused local workflows, without bundled connectors or hooks."
+  "version": "6.0.0",
+  "description": "Local tools and focused guides for Office, software, Godot games, marketing and content. No bundled connectors or hooks."
 }
