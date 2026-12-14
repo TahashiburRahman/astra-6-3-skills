@@ -2,6 +2,19 @@
 
 ## Current v4 evidence
 
+### Focused GPT-6.3 Astra checks
+
+Fresh, separate low-effort Astra sessions received the same synthetic tasks, either alone or with the core guidance from one released skill. These small checks did not run the native Codex plugin or measure time.
+
+| Task | Skill | No skill | With skill | Observation |
+| --- | --- | --- | --- | --- |
+| Filter an order receipt without bypassing validation | Minimum Diff Proof | 8/8 | 8/8 | Both patches were identical and passed the same executed tests. The skill answer gave a clearer before/after example. |
+| Reconcile two report scopes with conflicting or incomplete evidence | Rollup Measure Receipt | 8/8 | 8/8 | Each response matched four expected fields per report. These were answer-only checks. |
+
+Use the tool-backed workflows for their packaged behavior, not because a tie implies better model output. Prefer no skill when it meets the same quality and verification bar. A future recommendation requires a measured advantage on that workflow: correctness, risk reduction, or time to a checked result.
+
+### Earlier v4 checks
+
 The [UI benchmark](../benchmarks/ui-polish/README.md) tied at 31/31 and 83/83 across the tested conditions, including no skill and free Impeccable guidance. The trusted 83-check artifact replay passed 83/83. This is not a benchmark against the Claude model or native Claude Code, and neither model speed nor end-to-end install was measured. To compare speed, use the same held-out task and tools in fresh sessions and report both pass rate and time to a verified passing artifact. Separate picker/setup time from model and validation time.
 
 In an offline Chromium replay of the seven search queries that failed during the V4 audit, the previous picker returned no results (0/7) and the updated picker ranked the intended skill first for 7/7. The edited draft also survived filtering. This regression set was used to fix the picker; it is not an unseen benchmark or a model-speed test.

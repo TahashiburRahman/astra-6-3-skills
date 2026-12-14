@@ -1,10 +1,20 @@
 # Find your first Astra skill
 
-Pick the task that sounds like yours. Copy its prompt, open **your own project** in Codex, paste, and replace anything in brackets. If you already installed the skill, you can invoke it by its name (for example, `$minimum-diff-proof`) instead. A pasted link is a request to read the skill, not an installation. If Codex cannot open the link, [install the whole skill folder](INSTALL.md#one-skill-in-codex) or paste its instructions.
+Start with plain GPT-6.3 Astra. If it already gives you the right result and checks, skip the skill. Start with a bundled local tool when you need a repeatable artifact; use prompt-only guidance when it adds a specific constraint or verification step. Copy its prompt, open **your own project** in Codex, paste, and replace anything in brackets. If you already installed the skill, you can invoke it by its name (for example, `$minimum-diff-proof`) instead. A pasted link is a request to read the skill, not an installation. If Codex cannot open the link, [install the whole skill folder](INSTALL.md#one-skill-in-codex) or paste its instructions.
+
+## Work with files
+
+| I want to… | Choose |
+| --- | --- |
+| Make an offline SVG or PNG QR code, including Bengali text | [QR Asset Forge](../skills/offline-qr-asset-forge/SKILL.md) |
+| Fix a few cells without rewriting the whole workbook | [XLSX Surgical Cell Patch](../skills/xlsx-surgical-cell-patch/SKILL.md) |
+| Move a section between Word files without losing its images or lists | [DOCX Section Transplant](../skills/docx-section-transplant/SKILL.md) |
+
+For these three skills, [install the whole skill folder](INSTALL.md#one-skill-in-codex) first so Codex has the bundled scripts. Then invoke the installed skill by name and provide only the relevant local files. Copying the `SKILL.md` link alone does not install anything.
 
 ## Fix a bug
 
-**Use [Minimum Diff Proof](../skills/minimum-diff-proof/SKILL.md).** You'll get a small patch, a check for the bug, and a check that a nearby behavior still works.
+**Optional: [Minimum Diff Proof](../skills/minimum-diff-proof/SKILL.md).** Use it when you want a small patch and evidence that a neighboring behavior still works.
 
 ```text
 Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/c56c3b6ed2e57a55a4f878e9652e2d032f2940af/skills/minimum-diff-proof/SKILL.md. My bug: [what I did, what happened, and what I expected]. Make the smallest safe fix and show me the test result.
@@ -23,7 +33,7 @@ For the bug description, say that three items priced at 4 each should cost 12, b
 
 ## Improve a webpage
 
-**Use [Design Regression Contract](../skills/design-regression-contract/SKILL.md).** Tell Codex which page feels crowded, clips, or hides the main button. It checks the fix without changing the rest of the site.
+**Use [Design Regression Contract](../skills/design-regression-contract/SKILL.md) when you need repeatable browser checks.** Its optional local probe requires the whole skill folder, Python Playwright 1.48+, and Chromium. It records keyboard focus, clipped targets, and viewport evidence. The prompt below is the manual alternative.
 
 ```text
 Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/c56c3b6ed2e57a55a4f878e9652e2d032f2940af/skills/design-regression-contract/SKILL.md. Improve this page at [file or route] for mobile. Keep the existing copy and behavior. Check the main button, keyboard focus, and layout at desktop and phone widths. Show what you could verify.
@@ -31,7 +41,7 @@ Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-ski
 
 ## Plan a feature
 
-**Use [Product Spec Brief](../skills/product-spec-brief/SKILL.md).** Turn a rough idea into a small first version with examples of what done looks like.
+**Optional: [Product Spec Brief](../skills/product-spec-brief/SKILL.md).** Turn a rough idea into a small first version with examples of what done looks like.
 
 ```text
 Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/c56c3b6ed2e57a55a4f878e9652e2d032f2940af/skills/product-spec-brief/SKILL.md. My idea: [what I want to build and who it helps]. Write a short plan for the smallest useful version, with one example of what should work. Don't write code yet.
@@ -39,21 +49,11 @@ Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-ski
 
 ## Build a Godot level
 
-**Use [Godot Map Graybox](../skills/godot-map-graybox/SKILL.md).** Start with a playable layout using simple shapes, not a full game or a polished art pass.
+**Optional: [Godot Map Graybox](../skills/godot-map-graybox/SKILL.md).** Start with a playable layout using simple shapes, not a full game or a polished art pass.
 
 ```text
 Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/c56c3b6ed2e57a55a4f878e9652e2d032f2940af/skills/godot-map-graybox/SKILL.md. In my Godot 4 project, build one small level for [kind of game] with a clear goal and restart. Give me the controls, run steps, and what you tested.
 ```
-
-## Work with files
-
-| I want to… | Choose |
-| --- | --- |
-| Make an offline SVG or PNG QR code, including Bengali text | [QR Asset Forge](../skills/offline-qr-asset-forge/SKILL.md) |
-| Fix a few cells without rewriting the whole workbook | [XLSX Surgical Cell Patch](../skills/xlsx-surgical-cell-patch/SKILL.md) |
-| Move a section between Word files without losing its images or lists | [DOCX Section Transplant](../skills/docx-section-transplant/SKILL.md) |
-
-For these three skills, [install the whole skill folder](INSTALL.md#one-skill-in-codex) first so Codex has the bundled scripts. Then invoke the installed skill by name and provide only the relevant local files. Copying the `SKILL.md` link alone does not install anything.
 
 ## Open a draft in Codex desktop
 

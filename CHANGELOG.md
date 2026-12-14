@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Put bundled local tools first in the README and start guide. Keep prompt-only workflows optional and link to the measured GPT-6.3 Astra ties.
+
 ## v4.0.0: Version 4 Remastered
 - Improved task search and preserved edited drafts in the offline picker. The start guide distinguishes bundled skill installation from copying a prompt.
 - Hardened CI dependency pins and documented trusted benchmark replay. Starter skill links are pinned to the reviewed skill snapshot.

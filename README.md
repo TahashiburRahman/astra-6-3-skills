@@ -2,27 +2,17 @@
 
 [![Astra 6.3 Skills: Version 4 Remastered, 155 free skills and 14 packs](docs/assets/astra-v4-remastered-cover.jpg)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v4.0.0)
 
-**Give Codex a workflow for the job in front of you.** 155 free skills, 14 packs, and no extra API key.
+155 free skills for Codex, 14 packs, and no extra API key. **Start without a skill. Add one when it brings a tool or a specific check you need.**
 
 ## Start with what you want to do
 
-| I want to… | Start here |
+| I want to… | Use |
 | --- | --- |
-| Fix a bug without breaking anything else | [Fix a bug](docs/START-HERE.md#fix-a-bug) |
-| Make a page easier to use on a phone | [Improve a webpage](docs/START-HERE.md#improve-a-webpage) |
-| Turn an app idea into a buildable plan | [Plan a feature](docs/START-HERE.md#plan-a-feature) |
-| Make a playable scene in Godot | [Build a Godot level](docs/START-HERE.md#build-a-godot-level) |
-| Make a QR code or safely update Excel or Word | [Work with files](docs/START-HERE.md#work-with-files) |
-| Find something else | [Browse all 155 skills](CATALOG.md) |
+| Generate a QR image offline | [QR Asset Forge](docs/START-HERE.md#work-with-files) |
+| Change Excel cells or move a Word section without rebuilding the file | [Excel and Word helpers](docs/START-HERE.md#work-with-files) |
+| Repeat keyboard and mobile layout checks | [Local Chromium checks](docs/START-HERE.md#improve-a-webpage) |
+| Fix a bug, plan a feature, or build a Godot scene | [Optional workflow guides](docs/START-HERE.md#fix-a-bug) |
 
-**Try one now.** Use the copy button on this example and paste it into Codex with your project open (or [try a sample bug](docs/START-HERE.md#try-it-without-a-project)):
+[Start here](docs/START-HERE.md) · [Offline picker](docs/START-HERE.md#open-a-draft-in-codex-desktop) · [Browse all skills](CATALOG.md) · [Download V4](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v4.0.0)
 
-```text
-Read and follow https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/c56c3b6ed2e57a55a4f878e9652e2d032f2940af/skills/minimum-diff-proof/SKILL.md. My bug: [what I did, what happened, and what I expected]. Make the smallest safe fix and show me the test result.
-```
-
-**Prefer a button?** [Get the offline skill picker](docs/START-HERE.md#open-a-draft-in-codex-desktop). Pick a skill and click **Open in Codex desktop** to fill a draft, or **Copy prompt** to paste it yourself. You review and send it.
-
-[Setup & packs](docs/INSTALL.md) · [Docs](docs/README.md) · [Tests & limits](docs/TESTING.md) · [Changelog](CHANGELOG.md)
-
-MIT licensed, independent of OpenAI. Your Codex plan and permissions still apply.
+[Benchmark results and limits](docs/BENCHMARK-NOTES.md#current-v4-evidence): tested ties are not measured gains. MIT licensed; your Codex plan and permissions still apply.
