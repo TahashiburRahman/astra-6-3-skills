@@ -23,3 +23,11 @@ Continue a project from your own notes, with optional helper agents for planning
 - **ChatGPT Free / phone:** Copy [the starter prompt](agents/dot-lite/skills/dot-lite/references/START-HERE.txt) into a new chat. No ZIP needed.
 - **Plugin import / web:** Upload only [Astra-Dot-Lite-Plugin.zip](agents/dot-lite/Astra-Dot-Lite-Plugin.zip) if web Plugins offers **Add ZIP file**. The v6 Full ZIP is separate.
 - **Codex:** Open a trusted checkout for the repo’s subagent profiles. See [setup and all helper roles](agents/dot-lite/README.md).
+
+## Astra Dot Pro Max
+
+A separate add-on that handles quick tasks directly and uses a limited number of helpers for verification and requested Council reviews.
+
+- [New developer setup and examples](agents/dot-pro-max/README.md)
+- [Phone / ChatGPT Free starter prompt](agents/dot-pro-max/skills/dot-pro-max/references/START-HERE.txt) (copy and paste, no ZIP)
+- [Pro Max v0.1.0 Plugin ZIP](agents/dot-pro-max/Astra-Dot-Pro-Max-v0.1.0-Plugin.zip) (only if ChatGPT web offers plugin ZIP import)

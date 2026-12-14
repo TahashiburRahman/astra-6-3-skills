@@ -1,0 +1,6 @@
+interface:
+  display_name: "Astra Dot Pro Max"
+  short_description: "Choose the smallest workflow that can verify the result"
+  default_prompt: "Use Astra Dot Pro Max on this task. Start with the cheapest mode that can verify the result."
+policy:
+  allow_implicit_invocation: false

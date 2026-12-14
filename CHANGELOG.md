@@ -1,5 +1,11 @@
 # Changelog
 
+## Astra Dot Pro Max 0.1.0 (optional add-on)
+
+- Adds Quick, Verify and opt-in Council, reusing the existing Lite helper profiles where appropriate.
+- Includes a no-install starter prompt, optional standalone plugin ZIP, beginner setup guide, and offline routing tests.
+- Astra Skills v6.0.0 and Dot Lite packages are unchanged.
+
 ## [6.0.0]
 
 - Organize the active library around software, Godot games, digital marketing, content creation, and Office.

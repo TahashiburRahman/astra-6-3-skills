@@ -1,0 +1,12 @@
+Project:
+Goal and current priority:
+Repo or document link:
+Current branch/version (if relevant):
+Constraints / things not to change:
+Decisions already made:
+Done and verified (include evidence if available):
+Pending or blocked:
+Next step:
+Publish/push approval: none unless stated in the current conversation.
+
+Keep your filled copy private. Never add secrets or other people's records.
