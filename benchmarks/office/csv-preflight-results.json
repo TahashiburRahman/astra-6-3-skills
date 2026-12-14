@@ -1,0 +1,15 @@
+{
+  "bare_import_accepted_records": 2,
+  "guarded_exit": 1,
+  "duplicate_header_positions": [
+    [
+      2,
+      3
+    ]
+  ],
+  "wrong_width_logical_records": [
+    3
+  ],
+  "leading_zero_count_on_well_shaped_id_rows": 1,
+  "raw_id_exposed_in_report": false
+}

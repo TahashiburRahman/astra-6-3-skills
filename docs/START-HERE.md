@@ -7,7 +7,13 @@
 | Generate a QR image offline | [QR Asset Forge](../skills/offline-qr-asset-forge/SKILL.md) |
 | Repeat keyboard and layout checks in a local browser | [Design Regression Contract](../skills/design-regression-contract/SKILL.md) |
 
-See the [full catalog](../CATALOG.md) for all nine. For a first test, use a copy of a nonsensitive file or run the [synthetic Excel replay](../benchmarks/office/XLSX-PRESERVATION.md).
+| Correct a known literal in one PowerPoint shape | [PowerPoint Literal Text Patch](../skills/pptx-literal-text-patch/SKILL.md) |
+| Merge, select, rotate, or extract from plain PDFs | [PDF Local Page Toolkit](../skills/pdf-local-page-toolkit/SKILL.md) |
+| Look for hidden sharing signals | [Office/PDF Share Preflight](../skills/office-pdf-share-preflight/SKILL.md) |
+| Check CSV shape before import | [Data Shape Preflight](../skills/data-shape-preflight/SKILL.md) |
+| Locate a likely diagnostic in a saved CI log | [Offline CI Log Triage](../skills/offline-ci-log-triage/SKILL.md) |
+
+See the [full catalog](../CATALOG.md) for all fourteen. For a first test, use a copy of a nonsensitive file or run the [synthetic Excel replay](../benchmarks/office/XLSX-PRESERVATION.md).
 
 ## One copyable prompt
 

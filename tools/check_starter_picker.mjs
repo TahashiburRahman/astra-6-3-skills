@@ -39,6 +39,11 @@ assert.ok(get('open').href.endsWith('My%20custom%20draft'));
 
 for (const [query, want] of [
   ['excel', 'xlsx-surgical-cell-patch'],
+  ['replace text in PowerPoint', 'pptx-literal-text-patch'],
+  ['merge PDF pages', 'pdf-local-page-toolkit'],
+  ['hidden sheet metadata before sharing', 'office-pdf-share-preflight'],
+  ['debug npm build', 'offline-ci-log-triage'],
+  ['check CSV before import', 'data-shape-preflight'],
   ["My button doesn't work on my phone", 'design-regression-contract'],
   ['I want to improve my mobile layout', 'design-regression-contract'],
   ['update excel cells', 'xlsx-surgical-cell-patch'],

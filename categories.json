@@ -6,7 +6,11 @@
     "skills": [
       "xlsx-surgical-cell-patch",
       "docx-section-transplant",
-      "rollup-measure-receipt"
+      "rollup-measure-receipt",
+      "data-shape-preflight",
+      "pptx-literal-text-patch",
+      "pdf-local-page-toolkit",
+      "office-pdf-share-preflight"
     ]
   },
   {
@@ -16,7 +20,8 @@
     "skills": [
       "design-regression-contract",
       "local-link-preflight",
-      "system-flow-explainer"
+      "system-flow-explainer",
+      "offline-ci-log-triage"
     ]
   },
   {

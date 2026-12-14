@@ -1,13 +1,18 @@
 {
   "astra-skills-lab": {
-    "description": "All nine active Astra 6.3 Remastered workflows.",
+    "description": "All fourteen active Astra 6.3 workflows.",
     "skills": [
       "xlsx-surgical-cell-patch",
       "docx-section-transplant",
       "rollup-measure-receipt",
+      "data-shape-preflight",
+      "pptx-literal-text-patch",
+      "pdf-local-page-toolkit",
+      "office-pdf-share-preflight",
       "design-regression-contract",
       "local-link-preflight",
       "system-flow-explainer",
+      "offline-ci-log-triage",
       "offline-qr-asset-forge",
       "caption-timing-preflight",
       "reversible-file-plan"
@@ -18,7 +23,11 @@
     "skills": [
       "xlsx-surgical-cell-patch",
       "docx-section-transplant",
-      "rollup-measure-receipt"
+      "rollup-measure-receipt",
+      "data-shape-preflight",
+      "pptx-literal-text-patch",
+      "pdf-local-page-toolkit",
+      "office-pdf-share-preflight"
     ]
   },
   "astra-web-and-accessibility": {
@@ -26,7 +35,8 @@
     "skills": [
       "design-regression-contract",
       "local-link-preflight",
-      "system-flow-explainer"
+      "system-flow-explainer",
+      "offline-ci-log-triage"
     ]
   },
   "astra-local-utilities": {

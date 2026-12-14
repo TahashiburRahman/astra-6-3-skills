@@ -1,0 +1,18 @@
+{
+  "python_pptx_version": "1.0.2",
+  "astra": {
+    "new_value": true,
+    "target_run_bold": true,
+    "other_members_retained": 49,
+    "other_members_total": 49,
+    "selected_slide_diff_is_only_literal": true
+  },
+  "python_pptx_run_edit": {
+    "new_value": true,
+    "target_run_bold": true,
+    "other_members_retained": 49,
+    "other_members_total": 49,
+    "selected_slide_diff_is_only_literal": false
+  },
+  "stale_refused_no_output": true
+}

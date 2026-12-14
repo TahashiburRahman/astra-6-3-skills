@@ -6,7 +6,7 @@
 2. Copy the chosen folder from `skills/` into `.agents/skills/` in your own project. Keep the whole folder so scripts, references, and assets come with it.
 3. Open the project in Codex. Invoke the skill by its exact name, such as `$xlsx-surgical-cell-patch`.
 
-The Office, QR and several other helpers use Python. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
+The Office, QR and several other helpers use Python. The PDF page toolkit and the PDF mode of share preflight require the local optional dependency pypdf 7.3.1 (use the tested release, not an earlier version). DOCX/XLSX share checks do not need it. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
 
 ## Optional plugin packs
 
@@ -16,7 +16,7 @@ The release includes the all-in-one plugin ZIP. Build any of the four named arch
 python tools/build_packs.py --out ./local-build
 ```
 
-To install the all-in-one checkout in Codex CLI, intentionally opting into all nine workflows:
+To install the all-in-one checkout in Codex CLI, intentionally opting into all fourteen workflows:
 
 ```sh
 codex plugin marketplace add .

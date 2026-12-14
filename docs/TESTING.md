@@ -1,6 +1,6 @@
 # Test the tool, not just the manifest
 
-Repository checks cover structure, catalog and archive membership, helper tests, picker interactions, and the offline example. To run the main checks, use Python with PyYAML 6.0.3 and Node.js 22:
+Repository checks cover structure, catalog and archive membership, helper tests, picker interactions, and the offline example. To run the main checks, use Python with PyYAML 6.0.3, pypdf 7.3.1 and Node.js 22:
 
 ```sh
 python tools/check_cycle.py skills
@@ -10,5 +10,7 @@ node tools/check_starter_picker.mjs
 ```
 
 [Excel preservation replay](../benchmarks/office/XLSX-PRESERVATION.md) checks one synthetic workbook and a chart-bearing variant. [Chromium fixture replay](../benchmarks/ui-polish/README.md) is a scoped UI artifact check. Neither proves an across-the-board model improvement or production compatibility. The Excel checks do not test pivot refresh, macros, or formula recalculation in desktop Excel.
+
+[New tool checks](../benchmarks/office/V5.6-TOOL-CHECKS.md) describe the evidence and scopes for 5.6.0.
 
 To add or promote a tool, include a reproducible output check. To claim a skill improves the model, compare against a no-skill run on the same unfamiliar task with an independent artifact check. Report ties as ties.
