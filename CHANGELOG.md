@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Shortened the README and added task-based copyable prompts plus a downloadable offline picker for all published skills, with desktop draft links.
 - Extended the existing Design Regression Contract with optional, offline Chromium checks for keyboard focus, occlusion, contrast, and responsive layout. Both frozen [UI comparisons](benchmarks/ui-polish/README.md) tied with free Impeccable guidance; no new skill or paid integration was added.
 
 ## v4.0.0: Version 4 Remastered

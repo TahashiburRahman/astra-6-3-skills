@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find an Astra skill</title>
+<style>
+:root{color-scheme:light;--ink:#142721;--muted:#415b52;--line:#c4d4ca;--panel:#fff;--action:#17624d}
+*{box-sizing:border-box}body{margin:0;background:#edf5ef;color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{max-width:50rem;margin:auto;padding:clamp(1rem,4vw,2.5rem)}h1{line-height:1.1;margin-bottom:.35em}p{margin:.45rem 0 1rem}.meta{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1rem;margin:1rem 0}label{display:block;font-weight:650}input,select,textarea,button,.action{font:inherit}input,select,textarea{width:100%;border:1px solid #72867b;border-radius:.45rem;padding:.55rem;background:#fff;color:var(--ink)}textarea{min-height:9rem;resize:vertical}.fields{display:grid;grid-template-columns:2fr 1fr;gap:1rem}.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:.7rem 0}.action,button{background:var(--action);color:#fff;padding:.5rem .8rem;border:1px solid var(--action);border-radius:.45rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;cursor:pointer}button.secondary{background:#fff;color:var(--action)}a{color:var(--action)}:focus-visible{outline:3px solid #88472d;outline-offset:3px}[hidden]{display:none!important}@media(max-width:34rem){.fields{grid-template-columns:1fr}}
+</style>
+<main>
+  <h1>What are you trying to do?</h1>
+  <p>Pick an Astra skill, then open a ready-to-edit prompt in Codex desktop or copy it into the Codex session you already use.</p>
+  <section class="panel" aria-label="Find skills">
+    <div class="fields">
+      <div><label for="query">Search by task</label><input id="query" type="search" placeholder="Try mobile, debug, Excel, or Godot"></div>
+      <div><label for="category">Category</label><select id="category"></select></div>
+    </div>
+    <p id="count" class="meta" aria-live="polite"></p>
+    <label for="skill">Choose a skill</label><select id="skill" size="7"></select>
+  </section>
+  <section id="result" class="panel" aria-label="Selected skill" hidden>
+    <h2 id="name"></h2>
+    <p id="purpose"></p>
+    <label for="prompt">Ready-to-edit prompt</label>
+    <textarea id="prompt" spellcheck="false"></textarea>
+    <div class="actions"><a class="action" id="open">Open in Codex desktop</a><button class="secondary" id="copy" type="button">Copy prompt</button></div>
+    <p id="status" class="meta" role="status"></p>
+    <p class="meta"><a id="source">Read the skill on GitHub</a>. The desktop button fills a draft; you choose a project and send it yourself.</p>
+  </section>
+  <noscript>JavaScript is off. Use the copyable prompts in <a href="https://github.com/TahashiburRahman/astra-6-3-skills/blob/main/docs/START-HERE.md">Start here</a>.</noscript>
+</main>
+<script type="application/json" id="inventory">__ASTRA_INVENTORY__</script>
+<script>
+'use strict';
+const inventory = JSON.parse(document.getElementById('inventory').textContent);
+const byId = id => document.getElementById(id);
+const query = byId('query'), category = byId('category'), skill = byId('skill'), prompt = byId('prompt');
+const prefix = 'https://raw.githubusercontent.com/TahashiburRahman/astra-6-3-skills/main/skills/';
+const readable = name => name.split('-').map(word => word[0].toUpperCase()+word.slice(1)).join(' ');
+const common = new Set(['a','an','the','i','my','want','to','how','do','can','me','for','in','with']);
+const tokens = s => s.toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu) || [];
+const refreshLink = () => {
+  const open = byId('open');
+  if (!prompt.value.trim()) { open.removeAttribute('href'); return; }
+  try { open.href = 'codex://new?prompt=' + encodeURIComponent(prompt.value); }
+  catch { open.removeAttribute('href'); }
+};
+function show() {
+  const row = inventory.find(row => row.id === skill.value);
+  byId('result').hidden = !row;
+  byId('status').textContent = '';
+  if (!row) return;
+  byId('name').textContent = readable(row.id);
+  byId('purpose').textContent = row.purpose;
+  byId('source').href = 'https://github.com/TahashiburRahman/astra-6-3-skills/blob/main/skills/'+row.id+'/SKILL.md';
+  prompt.value = 'Read and follow '+prefix+row.id+'/SKILL.md. '+(row.example || 'My task: [describe the result you want, where to work, and what must not change]. Run the relevant checks you can and say what remains unverified.');
+  refreshLink();
+}
+function filter() {
+  const parts = tokens(query.value).filter(part => !common.has(part));
+  const prior = skill.value;
+  const rows = inventory.filter(row => {
+    const words = tokens([row.id, row.purpose, row.category, row.task || '', ...(row.aliases || [])].join(' '));
+    return (!category.value || row.category === category.value) && parts.every(part => words.some(word => word.startsWith(part)));
+  });
+  skill.replaceChildren(...rows.map(row => new Option((row.task || readable(row.id)),row.id)));
+  if (rows.some(row => row.id === prior)) skill.value = prior;
+  else if (rows.length) skill.selectedIndex = 0;
+  byId('count').textContent = rows.length ? rows.length+' matching skills' : 'No matches. Try a shorter search or another category.';
+  show();
+}
+category.add(new Option('All categories',''));
+for (const name of [...new Set(inventory.map(row => row.category))].sort()) category.add(new Option(name,name));
+query.addEventListener('input',filter);
+category.addEventListener('change',filter);
+skill.addEventListener('change',show);
+prompt.addEventListener('input',refreshLink);
+byId('copy').addEventListener('click',async () => {
+  try { await navigator.clipboard.writeText(prompt.value); byId('status').textContent = 'Copied. Paste into Codex.'; }
+  catch { prompt.focus(); prompt.select(); byId('status').textContent = 'Prompt selected. Press Ctrl+C or Command+C to copy.'; }
+});
+filter();
+</script>
+</html>
