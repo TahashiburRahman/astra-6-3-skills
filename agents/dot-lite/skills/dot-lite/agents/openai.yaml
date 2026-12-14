@@ -1,0 +1,6 @@
+interface:
+  display_name: "Astra Dot Lite"
+  short_description: "Continue projects with clear evidence and handoffs"
+  default_prompt: "Use Dot Lite to pick up my project from these notes."
+policy:
+  allow_implicit_invocation: false

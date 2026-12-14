@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "astra-dot-lite",
+  "version": "0.1.0",
+  "description": "A portable personal project assistant with evidence-first reviews, optional helper roles, and a manual project handoff.",
+  "homepage": "https://github.com/TahashiburRahman/astra-6-3-skills",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Astra Dot Lite",
+        "shortDescription": "Portable project assistant",
+        "longDescription": "Continue work from project notes, coordinate helper roles, and report what was actually verified.",
+        "category": "Productivity",
+        "capabilities": []
+      }
+    }
+  }
+}

@@ -15,3 +15,11 @@ Pick a task. Astra gives your coding agent a focused workflow, with local helper
 [Download v6 Full Plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.0/Astra-Skills-v6.0.0-Plugin.zip) · [Install](docs/INSTALL.md) · [31 active workflows](CATALOG.md) · [Historical skills](docs/ARCHIVE.md) · [What was tested](docs/TESTING.md)
 
 v6 keeps the 14 existing tools and workflows active and restores 17 guides. Restored guides are not claimed as benchmark wins. The older collection is indexed separately so it doesn't load by default.
+
+## Astra Dot Lite
+
+Continue a project from your own notes, with optional helper agents for planning, research, coding, QA, reviews, and documentation.
+
+- **ChatGPT Free / phone:** Copy [the starter prompt](agents/dot-lite/skills/dot-lite/references/START-HERE.txt) into a new chat. No ZIP needed.
+- **Plugin import / web:** Upload only [Astra-Dot-Lite-Plugin.zip](agents/dot-lite/Astra-Dot-Lite-Plugin.zip) if web Plugins offers **Add ZIP file**. The v6 Full ZIP is separate.
+- **Codex:** Open a trusted checkout for the repo’s subagent profiles. See [setup and all helper roles](agents/dot-lite/README.md).
