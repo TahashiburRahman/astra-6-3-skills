@@ -4,9 +4,9 @@
 
 Download or clone the repository. Copy the whole chosen folder from `skills/` into `.agents/skills/` in your own project. Keep its supporting examples, assets, and references together. Open the project in Codex and invoke the skill by name, for example `$minimum-diff-proof`.
 
-## Themed plugin packs
+## Plugin packs
 
-From the repository root, build a theme or omit the name to build all 13:
+From the repository root, build a theme or omit the name to build all 14 (13 themed plus the starter pack):
 
 ```sh
 python tools/build_packs.py --out ./local-build astra-developer-workbench
@@ -25,4 +25,4 @@ The library is free and MIT-licensed. The AI host still applies its own access, 
 
 If the host documents folder-based agent skills, copy only the selected skill folder, with its bundled references and assets, to that host's documented skill location. Do not copy Codex's `.agents/skills/` location or assume the root plugin manifest is portable. A regular chat can read or paste the entry text, but that does not install its resources. Native installation in Claude Code or another host was not tested for this release.
 
-`packs.json` is a registry of pack membership, not a version manifest. `tools/build_packs.py` obtains the version from the repository's `VERSION`, so every generated Remastered manifest uses 3.0.0.
+`packs.json` is a registry of pack membership, not a version manifest. `tools/build_packs.py` obtains the version from the repository's `VERSION`, so every generated archive uses the checked-out version (v4.0.0 on Version 4 Remastered).

@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.0.0: Version 4 Remastered
+- Added a [documentation hub](docs/README.md) for the product scope, repository architecture, testing, troubleshooting, and security reporting. Updated installation and contributor guidance instead of duplicating them.
+- Brought the offline finder and provenance ledger into sync with all 155 skills. Packaging remains 13 themed packs plus one starter pack, with an all-in-one checkout.
+- No new skills or runtime integrations. Previous model benchmark scores are unchanged.
+
 ## v3.2.0
 - Added three standalone offline workflows for making QR assets, moving sections between Word documents, and patching verified Excel cells. The workflows require no API keys or hosted services.
 - Initial GPT-6.3 Astra comparisons tied without and with the skills: QR 23/23, Word 11/11 (structural checks), Excel 26/26. These initial fixtures did not demonstrate better model output.

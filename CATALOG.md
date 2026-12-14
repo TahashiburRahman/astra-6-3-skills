@@ -1,4 +1,4 @@
-# Astra 6.3 Skills catalog · v3.2.0
+# Astra 6.3 Skills catalog · v4.0.0 Remastered
 
 > 155 active skills in 13 categories. See [retired names](docs/SKILL-REDIRECTS.md) and [themed packs](packs.json).
 

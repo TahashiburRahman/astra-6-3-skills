@@ -7,7 +7,7 @@ import re
 ROOT=Path(__file__).resolve().parents[1]
 ENTRY=re.compile(r"^- ([a-z0-9]+(?:-[a-z0-9]+)*) — (.+)$")
 TOKENS=re.compile(r"[a-z0-9]+")
-VERSION=re.compile(r"^### (v\d+\.\d+) \| .+$")
+VERSION=re.compile(r"^### (v\d+\.\d+(?:\.\d+)?) \| .+$")
 
 
 def words(text):

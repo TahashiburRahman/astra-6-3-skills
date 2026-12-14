@@ -1,10 +1,10 @@
-# Astra 6.3 Skills: Remastered
+# Astra 6.3 Skills: Version 4 Remastered
 
 ![Astra 6.3 Skills: a field guide for Codex](docs/assets/astra-63-banner.svg)
 
 **155 open-source AI agent skills, 13 themed plugin packs, and a starter pack.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
 
-[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download the v3.0.0 release](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v3.0.0) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
+[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Documentation](docs/README.md) · [Download main ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/heads/main.zip) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
 
 ## Pick a task
 
@@ -19,7 +19,7 @@
 | Check why a product card takes two taps to open | [Touch Card First Tap Proof](skills/touch-card-first-tap-proof/SKILL.md) |
 | Review a defensive control claim with evidence | [Defensive Finding Evidence](skills/defensive-finding-evidence/SKILL.md) |
 
-## Three new offline workflows
+## Offline artifact workflows
 
 - [QR Asset Forge](skills/offline-qr-asset-forge/SKILL.md): turn exact text (including Bengali) or raw bytes into SVG and PNG QR assets.
 - [DOCX Section Transplant](skills/docx-section-transplant/SKILL.md): move selected Word paragraphs with their images, numbering, and link targets.

@@ -372,3 +372,12 @@ Note: the five candidate lines immediately before v0.9 are backlog ideas, not sh
 - skill-chain-dispatch — Compose a small sequence of verified handoffs without external automation.
 - spec-decision-interview — Turn implementation-changing decisions into observable acceptance examples.
 - defensive-finding-evidence — Make defensive review findings traceable, bounded, and ready for remediation.
+
+### v3.1.0 | Initial A/B pilots
+- rollup-measure-receipt — Reconcile weighted rates and closing balances from local exports
+- touch-card-first-tap-proof — Verify first-tap card navigation and independent nested controls
+
+### v3.2.0 | Offline artifact workflows
+- offline-qr-asset-forge — Generate scalable SVG and PNG QR codes from exact text or bytes
+- docx-section-transplant — Move selected Word paragraphs with their images, numbering, and links
+- xlsx-surgical-cell-patch — Patch verified Excel cells while retaining unrelated workbook parts
