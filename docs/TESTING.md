@@ -20,4 +20,4 @@ Use `python tools/check_cycle.py skills/<name>` for a focused edit. The [CI work
 - **Artifacts:** Use a synthetic input and a known-good and known-bad control for scripts that transform files. A renderer, decoder, or native app test is separate from XML structure, browser simulation, or a headless engine check.
 - **Model outcome:** Give the same model, effort, inputs, and tools the same task, with and without the block of skill guidance and its bundled resources. If changing an existing skill, include the old version where it is relevant. Decide the rubric before running the comparison. Verify the actual output when possible; store scores, conditions, fixture scope, and known limitations. Never describe a tie as an improvement.
 
-See [benchmark notes](BENCHMARK-NOTES.md) and [the changelog](../CHANGELOG.md) for prior results. This documentation release does not establish new native-host or device coverage.
+See [benchmark notes](BENCHMARK-NOTES.md), the [offline UI polish comparison](../benchmarks/ui-polish/README.md), and [the changelog](../CHANGELOG.md) for results. This documentation release does not establish new native-host or device coverage.

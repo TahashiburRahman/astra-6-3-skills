@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><style>
+html,body{margin:0}
+main{margin:20px}
+button{display:block;box-sizing:border-box;width:160px;height:50px;outline:none;position:relative}
+#clear{outline:3px solid #1619dd}
+#fixedshadow{box-shadow:2px 2px 5px #000}
+#dynamic:focus{box-shadow:0 0 0 3px #060}
+#pin{position:relative}
+#lane{position:absolute;top:0;left:0;width:38px;height:50px;background:#bbb;z-index:2}
+#pin:focus{outline:3px solid #137}
+#clipped{width:68px;height:24px;overflow:clip}
+#outsize{width:150px;height:67px}
+#clipped:focus-within{outline:2px solid #126}
+#outsize:focus{outline:3px solid #732}
+#transparent:focus{outline:3px solid transparent}
+#descent .face{display:block;background:white;padding:.4rem}
+#descent:focus{outline:2px solid #333}
+#far{position:absolute;left:-52px;top:324px}
+#far:focus{outline:4px solid #333}
+</style><main>
+<button id="clear">Clear</button>
+<button id="fixedshadow">Static shadow</button>
+<button id="dynamic">Dynamic shadow</button>
+<div id="pin"><button id="trade">Trades</button><div id="lane"></div></div>
+<div id="clipped"><button id="outsize">Clipped</button></div>
+<button id="transparent">Transparent ring</button>
+<button id="descent"><span class="face">Child label</span></button>
+<button id="far">Outside</button>
+</main>

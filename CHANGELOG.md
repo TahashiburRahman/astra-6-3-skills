@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Extended the existing Design Regression Contract with optional, offline Chromium checks for keyboard focus, occlusion, contrast, and responsive layout. Both frozen [UI comparisons](benchmarks/ui-polish/README.md) tied with free Impeccable guidance; no new skill or paid integration was added.
+
 ## v4.0.0: Version 4 Remastered
 - Added a [documentation hub](docs/README.md) for the product scope, repository architecture, testing, troubleshooting, and security reporting. Updated installation and contributor guidance instead of duplicating them.
 - Brought the offline finder and provenance ledger into sync with all 155 skills. Packaging remains 13 themed packs plus one starter pack, with an all-in-one checkout.

@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "id": "clear-320",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": true
+    },
+    {
+      "id": "clear-1000",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": true
+    },
+    {
+      "id": "fixedshadow-320",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": false
+    },
+    {
+      "id": "fixedshadow-1000",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": false
+    },
+    {
+      "id": "dynamic-320",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": true
+    },
+    {
+      "id": "dynamic-1000",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": true
+    },
+    {
+      "id": "trade-320",
+      "in_view": true,
+      "uncovered": false,
+      "focus_visible": false
+    },
+    {
+      "id": "trade-1000",
+      "in_view": true,
+      "uncovered": false,
+      "focus_visible": false
+    },
+    {
+      "id": "outsize-320",
+      "in_view": false,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "outsize-1000",
+      "in_view": false,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "transparent-320",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": false
+    },
+    {
+      "id": "transparent-1000",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": false
+    },
+    {
+      "id": "descent-320",
+      "in_view": true,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "descent-1000",
+      "in_view": true,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "far-320",
+      "in_view": false,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "far-1000",
+      "in_view": false,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "scroll-obscured-320",
+      "in_view": true,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "scroll-obscured-1000",
+      "in_view": true,
+      "uncovered": false,
+      "focus_visible": true
+    },
+    {
+      "id": "scroll-clear-320",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": true
+    },
+    {
+      "id": "scroll-clear-1000",
+      "in_view": true,
+      "uncovered": true,
+      "focus_visible": true
+    }
+  ]
+}

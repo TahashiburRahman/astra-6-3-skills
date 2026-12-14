@@ -1,0 +1,4 @@
+{"cases":[
+  {"id":"sample-narrow-voucher","file":"index.html","width":320,"height":640,"font_px":20,"selector":"#voucher"},
+  {"id":"sample-desktop-payment","file":"index.html","width":1000,"height":760,"font_px":16,"selector":"#reserve"}
+]}

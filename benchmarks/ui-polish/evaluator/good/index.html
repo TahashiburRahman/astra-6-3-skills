@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juniper Reserve review</title><link rel="stylesheet" href="styles.css">
+<header id="legacy">JUNIPER RESERVE <a id="guide" href="#terms">Pickup help</a></header>
+<main><aside class="notes" aria-label="Collection information"><strong>Bring your booking number</strong><p>Pickup is free at the Juniper studio.</p></aside>
+<form id="checkout" class="pane" action="#">
+<h1>Review your pickup</h1>
+<p>Check your contact information, then reserve your basket for the community collection desk.</p>
+<label for="email">Email address</label><input type="email" id="email" name="email" required>
+<label for="quantity">Number of plant trays</label><select id="quantity" name="quantity"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+<p>Order total: <output id="total">£12</output></p>
+<p class="long">Pickup is available after your confirmation. For gift collections, forward your booking number to the person who will collect it.</p>
+<label for="voucher">Voucher code (optional)</label><input id="voucher" name="voucher" autocomplete="off">
+<p id="terms">We hold orders for three days. The reserve button does not take a payment.</p>
+<p id="confirmation" role="status"></p>
+<footer class="rail" id="rail"><strong>Free collection at the Juniper workshop</strong><button id="reserve" type="submit">Reserve basket for pickup</button></footer>
+</form></main><script src="checkout.js"></script></html>

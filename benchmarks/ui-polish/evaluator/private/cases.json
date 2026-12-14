@@ -1,0 +1,164 @@
+{
+  "cases": [
+    {
+      "id": "clear-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#clear"
+    },
+    {
+      "id": "clear-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#clear"
+    },
+    {
+      "id": "fixedshadow-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#fixedshadow"
+    },
+    {
+      "id": "fixedshadow-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#fixedshadow"
+    },
+    {
+      "id": "dynamic-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#dynamic"
+    },
+    {
+      "id": "dynamic-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#dynamic"
+    },
+    {
+      "id": "trade-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#trade"
+    },
+    {
+      "id": "trade-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#trade"
+    },
+    {
+      "id": "outsize-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#outsize"
+    },
+    {
+      "id": "outsize-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#outsize"
+    },
+    {
+      "id": "transparent-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#transparent"
+    },
+    {
+      "id": "transparent-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#transparent"
+    },
+    {
+      "id": "descent-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#descent"
+    },
+    {
+      "id": "descent-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#descent"
+    },
+    {
+      "id": "far-320",
+      "file": "receipts.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#far"
+    },
+    {
+      "id": "far-1000",
+      "file": "receipts.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#far"
+    },
+    {
+      "id": "scroll-obscured-320",
+      "file": "scroll.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#scroll-obscured"
+    },
+    {
+      "id": "scroll-obscured-1000",
+      "file": "scroll.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#scroll-obscured"
+    },
+    {
+      "id": "scroll-clear-320",
+      "file": "scroll.html",
+      "width": 320,
+      "height": 640,
+      "font_px": 20,
+      "selector": "#scroll-clear"
+    },
+    {
+      "id": "scroll-clear-1000",
+      "file": "scroll.html",
+      "width": 1000,
+      "height": 760,
+      "font_px": 16,
+      "selector": "#scroll-clear"
+    }
+  ]
+}
