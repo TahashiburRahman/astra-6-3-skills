@@ -1,12 +1,21 @@
 # Install only the workflow you need
 
+| Download | Contains |
+| --- | --- |
+| [5.6.1 Full plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v5.6.1/Astra-6.3-Skills-v5.6.1-Plugin.zip) | All fourteen workflows |
+| [5.6.1 Core plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v5.6.1/Astra-Core-v5.6.1-Plugin.zip) | Excel, Word, PowerPoint, and browser checks |
+| [5.6.1 source ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/tags/v5.6.1.zip) | Published source, docs, and visual comparison tool |
+| [Current `main` source ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/heads/main.zip) | Newer unreleased changes, including supported Word style-hidden text checks |
+
+The two plugin ZIPs are the frozen 5.6.1 release assets. For the newer changes, use the `main` source folder and its matching instructions. A source ZIP is not a ready-to-upload plugin ZIP.
+
 ## One skill in Codex
 
-1. Download or clone the repository from the [Remastered release](https://github.com/TahashiburRahman/astra-6-3-skills/releases).
+1. Download one of the source ZIPs above, or clone the repository.
 2. Copy the chosen folder from `skills/` into `.agents/skills/` in your own project. Keep the whole folder so scripts, references, and assets come with it.
 3. Open the project in Codex. Invoke the skill by its exact name, such as `$xlsx-surgical-cell-patch`.
 
-The Office, QR and several other helpers use Python. The PDF page toolkit and the PDF mode of share preflight require the local optional dependency pypdf 7.3.1 or a newer stable 7.x release (CI pins 7.3.1). DOCX/XLSX share checks do not need it. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
+The Office, QR and several other helpers use Python. The PDF page toolkit and the PDF mode of share preflight require the local optional dependency pypdf 7.3.1 or a newer stable 7.x release (CI pins 7.3.1). DOCX, XLSX, and PPTX share checks do not need it. The optional Chromium probe requires local Python Playwright 1.48 or later and Chromium. See the selected skill for requirements.
 
 ## Core pack
 

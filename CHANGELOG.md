@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+## Unreleased (on main; v5.6.1 downloads are unchanged)
+- Documented exact 5.6.1 download choices and added a replay guide and read-only artifact verifier for the Office comparison.
 - The read-only share preflight now flags supported inherited Word style signals and unresolved style chains without exposing values.
 - Added an independent six-session GPT-6.3 Astra comparison on the three public Office-authored samples. All intended edits succeeded; desktop Microsoft Office remains unverified.
 

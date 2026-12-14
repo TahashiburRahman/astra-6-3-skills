@@ -1,7 +1,7 @@
 # Astra 6.3 Skills documentation
 
 - [Choose one tool](START-HERE.md) or [see the fourteen active workflows](../CATALOG.md).
-- [Install a skill or build a pack](INSTALL.md).
+- [Download the published 5.6.1 packs or current main source](INSTALL.md).
 - [Check Office samples and compare before/after renders](OFFICE-VALIDATION.md).
 - [Repeat the tests and read their limits](TESTING.md).
 - [Report security or privacy problems](../SECURITY.md).

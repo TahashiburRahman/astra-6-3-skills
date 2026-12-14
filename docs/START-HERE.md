@@ -17,7 +17,7 @@ See the [full catalog](../CATALOG.md) for all fourteen. For a first test, use a 
 
 ## One copyable prompt
 
-[Install the whole Excel skill folder](INSTALL.md#one-skill-in-codex), then replace the brackets:
+[Choose the 5.6.1 source or current main](INSTALL.md), [install the whole Excel skill folder](INSTALL.md#one-skill-in-codex), then replace the brackets:
 
 ```text
 Use $xlsx-surgical-cell-patch. In [workbook] change [sheet and cell] from [exact old value] to [new value]. Keep the source unchanged. If the old value does not match, stop without producing a new file.
