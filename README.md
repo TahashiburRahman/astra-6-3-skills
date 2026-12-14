@@ -12,6 +12,6 @@ Pick a task. Astra gives your coding agent a focused workflow, with local helper
 | Turn one approved video into several formats | [Content creation](docs/START-HERE.md#content-creation) |
 | Change one Excel cell without rewriting the workbook | [Microsoft Office](docs/START-HERE.md#microsoft-office) |
 
-[Get v6 and install](docs/INSTALL.md) · [31 active workflows](CATALOG.md) · [Historical skills](docs/ARCHIVE.md) · [What was tested](docs/TESTING.md)
+[Download v6 Full Plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.0/Astra-Skills-v6.0.0-Plugin.zip) · [Install](docs/INSTALL.md) · [31 active workflows](CATALOG.md) · [Historical skills](docs/ARCHIVE.md) · [What was tested](docs/TESTING.md)
 
 v6 keeps the 14 existing tools and workflows active and restores 17 guides. Restored guides are not claimed as benchmark wins. The older collection is indexed separately so it doesn't load by default.
