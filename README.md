@@ -1,6 +1,6 @@
 # Astra 6.3 Skills: Version 4 Remastered
 
-![Astra 6.3 Skills banner](docs/assets/astra-63-banner.svg)
+[![Astra 6.3 Skills: Version 4 Remastered, 155 free skills and 14 packs](docs/assets/astra-v4-remastered-cover.jpg)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v4.0.0)
 
 **Give Codex a workflow for the job in front of you.** 155 free skills, 14 packs, and no extra API key.
 
