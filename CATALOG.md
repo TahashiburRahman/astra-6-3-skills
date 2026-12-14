@@ -1,6 +1,6 @@
-# Astra 6.3 Skills catalog · v3.0.0
+# Astra 6.3 Skills catalog · v3.1.0
 
-> 150 active skills in 13 categories. See [retired names](docs/SKILL-REDIRECTS.md) and [themed packs](packs.json).
+> 152 active skills in 13 categories. See [retired names](docs/SKILL-REDIRECTS.md) and [themed packs](packs.json).
 
 | Category | Skills |
 | --- | ---: |
@@ -8,8 +8,8 @@
 | [Testing, bugs, and code review](#testing-bugs-and-code-review) | 10 |
 | [Delivery and reliability](#delivery-and-reliability) | 16 |
 | [Defensive security and privacy](#defensive-security-and-privacy) | 5 |
-| [Data, databases, and spreadsheets](#data-databases-and-spreadsheets) | 15 |
-| [Frontend, accessibility, and product design](#frontend-accessibility-and-product-design) | 17 |
+| [Data, databases, and spreadsheets](#data-databases-and-spreadsheets) | 16 |
+| [Frontend, accessibility, and product design](#frontend-accessibility-and-product-design) | 18 |
 | [Godot and game design](#godot-and-game-design) | 7 |
 | [Graphics and illustration](#graphics-and-illustration) | 9 |
 | [Photo, video, and audio](#photo-video-and-audio) | 13 |
@@ -93,6 +93,8 @@ Ingestion, storage, measurement, and reliable reporting.
 - [spreadsheet-formula-audit](skills/spreadsheet-formula-audit/SKILL.md) — Trace critical formulas and compare them with simple independent calculations
 - [units-and-bases-check](skills/units-and-bases-check/SKILL.md) — Catch wrong denominators, inconsistent units, and percentage-point mistakes.
 
+- [rollup-measure-receipt](skills/rollup-measure-receipt/SKILL.md) — Reconcile weighted rates and closing snapshots from local exports.
+
 ## Frontend, accessibility, and product design
 Interface behavior, readability, design evidence, and performance.
 
@@ -113,6 +115,8 @@ Interface behavior, readability, design evidence, and performance.
 - [scroll-position-continuity](skills/scroll-position-continuity/SKILL.md) — Preserve the visible item's identity and offset across mutations.
 - [stale-response-reconciliation](skills/stale-response-reconciliation/SKILL.md) — Scope async results to the user intent that produced them.
 - [ui-state-matrix](skills/ui-state-matrix/SKILL.md) — Verify critical transitions, recovery and keyboard or touch behavior
+
+- [touch-card-first-tap-proof](skills/touch-card-first-tap-proof/SKILL.md) — Verify one-tap card navigation while preserving nested controls, hover, and keyboard behavior.
 
 ## Godot and game design
 Playable maps, 3D models, controls, and engine constraints. The map and scene architecture example was verified [headless](docs/GODOT-PROOF.md); other engine workflows retain their documented test limits.

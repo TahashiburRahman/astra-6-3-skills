@@ -1,0 +1,7 @@
+## First tap eaten by the hover reveal
+Input: In fictional Leaf Shop, from reset tap the image of SKU fern on a touch profile. Browser trace ends with click target `a.fern-link` and default prevented by the reveal listener. Route remains `/catalog`; hover class changes to on; no cart/wishlist call. A second tap reaches `/products/fern`.
+Expected output: First-tap test fails (route count 0, expected 1); second tap only reproduces the symptom. Separate first-click reveal from navigation; rerun from reset once and require one transition to `/products/fern`, no mutations. Mouse hover may still show a secondary image without a route change. Report emulated Chromium only if that is all that ran.
+
+## Hybrid pointer and nested button
+Input: On a convertible, mouse activity earlier reveals details. Next touch targets the star SVG inside a real wishlist button visually nested in Moon Store's card. One wishlist change and one product route are observed; keyboard Space on the focused button also navigates.
+Expected output: Both button activation rows fail exactly because route count is 1 instead of 0. Keep the product link and wishlist button separate semantically; exclude the actual button ancestry in wrapper dispatch instead of comparing the raw target to the button. Replays of touch and keyboard each yield one wishlist change and zero routes; touch on the image still navigates once. Mouse move never locks out later touch.

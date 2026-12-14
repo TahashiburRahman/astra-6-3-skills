@@ -85,7 +85,8 @@
       "sampling-sanity",
       "schema-drift-translator",
       "spreadsheet-formula-audit",
-      "units-and-bases-check"
+      "units-and-bases-check",
+      "rollup-measure-receipt"
     ],
     "id": "data-and-spreadsheets"
   },
@@ -109,7 +110,8 @@
       "responsive-layout-audit",
       "scroll-position-continuity",
       "stale-response-reconciliation",
-      "ui-state-matrix"
+      "ui-state-matrix",
+      "touch-card-first-tap-proof"
     ],
     "id": "frontend-and-design"
   },

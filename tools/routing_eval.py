@@ -48,6 +48,14 @@ def source_prompt(root, skill):
 
 def load(root=ROOT, fixture=FIXTURE):
     descriptions = catalog(root)
+    # Keep the frozen v3 regression corpus on its original skill-name cohort.
+    if fixture.resolve() == (root / "benchmarks/routing/cases.txt").resolve():
+        pinned_file = fixture.with_name("catalog-used-v3.json")
+        if pinned_file.is_file():
+            pinned = {row["skill_id"] for row in json.loads(pinned_file.read_text(encoding="utf-8"))}
+            if missing := pinned - descriptions.keys():
+                raise ValueError(f"Missing historical skills or redirects for {sorted(missing)}")
+            descriptions = {name: text for name, text in descriptions.items() if name in pinned}
     positives, neighbors, seen = {}, {}, set()
     for number, line in enumerate(fixture.read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip() or line.startswith("#"):

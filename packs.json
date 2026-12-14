@@ -1,4 +1,33 @@
 {
+  "core": {
+    "description": "Small starting pack for common development, evidence, document, and product tasks.",
+    "skills": [
+      "skill-catalog-query",
+      "context-window-budget",
+      "existing-solution-scout",
+      "minimum-diff-proof",
+      "minimal-regression-case",
+      "output-contract-check",
+      "patch-review-triage",
+      "api-contract-diff",
+      "data-shape-preflight",
+      "data-join-cardinality",
+      "ci-failure-triage",
+      "rollback-compatibility-gate",
+      "secure-defaults-review",
+      "redaction-export-proof",
+      "keyboard-path-audit",
+      "responsive-layout-audit",
+      "browser-flow-proof",
+      "chart-fit-selector",
+      "spreadsheet-formula-audit",
+      "document-structure-proof",
+      "draft-fact-lock",
+      "claim-source-matrix",
+      "product-spec-brief",
+      "process-runbook-capture"
+    ]
+  },
   "astra-developer-workbench": {
     "description": "Debugging, patch review, schema preflight, and release verification for developers.",
     "skills": [
@@ -49,7 +78,8 @@
       "minimum-diff-proof",
       "existing-solution-scout",
       "keyboard-path-audit",
-      "synthetic-fixture-forge"
+      "synthetic-fixture-forge",
+      "touch-card-first-tap-proof"
     ]
   },
   "astra-defensive-review": {
@@ -128,7 +158,8 @@
       "missingness-pattern-map",
       "chart-fit-selector",
       "cross-export-answer",
-      "data-join-cardinality"
+      "data-join-cardinality",
+      "rollup-measure-receipt"
     ]
   },
   "astra-editorial-and-research": {

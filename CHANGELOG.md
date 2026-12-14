@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.1.0
+- Added two skills after initial paired comparisons with and without the skill. Both improved the handoff rather than the primary output; these are single-pair results, not broad runtime validation.
+- **Rollup Measure Receipt:** the assisted handoff stated the exact reporting cutoff and correctly explained why revisions must be replayed before filtering. Computed outputs tied.
+- **Touch Card First Tap Proof:** the assisted handoff added specific Android Chrome, iOS Safari, hybrid-pointer, scroll-cancel, and keyboard checks. Modeled event results tied; physical-device behavior was not tested.
+- Added a starter pack and updated the Data and Frontend catalog entries.
+
 ## v3.0.0: Remastered
 - Retains 150 skills across 13 themes. Deepened 30 priorities and 14 overlaps in a second pass; the two sets overlap.
 - Added runnable routing and repeated benchmarks. The harder objective benchmark tied all three arms; no candidate Office skill beat generic guidance.

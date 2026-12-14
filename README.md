@@ -2,9 +2,9 @@
 
 ![Astra 6.3 Skills: a field guide for Codex](docs/assets/astra-63-banner.svg)
 
-**150 open-source AI agent skills and 13 themed plugin packs.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
+**152 open-source AI agent skills, 13 themed plugin packs, and a starter pack.** Built for GPT-6.3 Astra workflows in Codex. Pick one skill for the job or use a pack for a whole workflow. No separate API key, cloud connector, or paid add-on is required by this library.
 
-[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download v3.0.0](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v3.0.0) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
+[Browse 13 categories](CATALOG.md) · [Agent start guide](AGENTS.md) · [Download the v3.0.0 release](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v3.0.0) · [Try the offline demo](skills/system-flow-explainer/assets/image-update-flow.html)
 
 ## Pick a task
 
@@ -15,6 +15,8 @@
 | See why an interface fails before scrolling | [First Screen Evidence](skills/first-screen-evidence/SKILL.md) |
 | Turn a process into one offline HTML explainer | [System Flow Explainer](skills/system-flow-explainer/SKILL.md) |
 | Compare independent perspectives on a decision | [Council Review](skills/council-review/SKILL.md) |
+| Reconcile weighted rates and closing balances from exports | [Rollup Measure Receipt](skills/rollup-measure-receipt/SKILL.md) |
+| Check why a product card takes two taps to open | [Touch Card First Tap Proof](skills/touch-card-first-tap-proof/SKILL.md) |
 | Review a defensive control claim with evidence | [Defensive Finding Evidence](skills/defensive-finding-evidence/SKILL.md) |
 
 ## Quick start
