@@ -11,6 +11,8 @@ The first round used the updated guidance before the reusable probe was added. T
 
 ## Replay the second fixture
 
+**Run only trusted, reviewed candidates on your machine.** The grader executes the candidate's Python helper and launches Chromium without its sandbox. Browser request checks do not isolate Python, credentials, or local files. For third-party submissions, review the code first and use a disposable VM with no secrets, shared files, or network access.
+
 Use local Python with Playwright 1.48 or later and an existing Chromium binary. From this folder, run:
 
 ```sh

@@ -14,6 +14,18 @@ python tools/build_packs.py --out ./local-build astra-developer-workbench
 
 Extract the archive to a separate plugin folder. The manifest is at the archive root. Follow the [OpenAI plugin packaging guide](https://developers.openai.com/plugins/build/plugins) for local marketplace setup. The root checkout is the all-in-one bundle. Its existing plugin ID is `astra-skills-lab`; themed pack IDs are listed in [packs.json](../packs.json). Use only the packs you need.
 
+### Install all 155 skills in Codex CLI
+
+From a downloaded or cloned **source checkout** (not a themed pack ZIP), run:
+
+```sh
+codex plugin marketplace add .
+codex plugin add astra-skills-lab@astra-lab-local
+codex plugin list
+```
+
+Start a new Codex session after installation. The all-in-one install was checked on Linux with Codex CLI 0.172.0-alpha.2 and a clean plugin configuration. That check confirms discovery, installation, and the presence of all 155 skill files; it does not verify model invocation or native Windows/macOS behavior.
+
 ## A regular chat
 
 Share a link to the exact skill or paste its instructions. This is manual prompt use, not native plugin installation. [Native ChatGPT skill uploads](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) depend on workspace eligibility and settings.

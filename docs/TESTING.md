@@ -1,6 +1,6 @@
 # Testing and QA
 
-Run from the repository root. The CI job uses Python 3.12, PyYAML 6.0.3, and Node.js 22. PyYAML is for the maintainer validator, not a dependency of every skill. Individual helpers document their own requirements.
+Run from the repository root. The CI job uses Python 3.12, PyYAML 6.0.3, and Node.js 22. PyYAML is for the maintainer validator, not a dependency of every skill. CI uses a hash-locked wheel on its Ubuntu runner. Individual helpers document their own requirements.
 
 ## Quick checks
 
@@ -10,6 +10,7 @@ python tools/check_cycle.py skills
 python tools/test_catalog_consistency.py
 python tools/test_build_packs.py
 node tools/check_offline_explainer.mjs
+node tools/check_starter_picker.mjs
 ```
 
 Use `python tools/check_cycle.py skills/<name>` for a focused edit. The [CI workflow](../.github/workflows/checks.yml) also runs the repository and skill Python tests. To verify distribution, build the packs into a fresh output directory with `python tools/build_packs.py --out ./local-build`; inspect the archive and its root manifest before trying the host's installation flow.

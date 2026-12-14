@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## v4.0.0: Version 4 Remastered
+- Improved task search and preserved edited drafts in the offline picker. The start guide distinguishes bundled skill installation from copying a prompt.
+- Hardened CI dependency pins and documented trusted benchmark replay. Starter skill links are pinned to the reviewed skill snapshot.
 - Shortened the README and added task-based copyable prompts plus a downloadable offline picker for all published skills, with desktop draft links.
 - Extended the existing Design Regression Contract with optional, offline Chromium checks for keyboard focus, occlusion, contrast, and responsive layout. Both frozen [UI comparisons](benchmarks/ui-polish/README.md) tied with free Impeccable guidance; no new skill or paid integration was added.
-
-## v4.0.0: Version 4 Remastered
 - Added a [documentation hub](docs/README.md) for the product scope, repository architecture, testing, troubleshooting, and security reporting. Updated installation and contributor guidance instead of duplicating them.
 - Brought the offline finder and provenance ledger into sync with all 155 skills. Packaging remains 13 themed packs plus one starter pack, with an all-in-one checkout.
 - No new skills or runtime integrations. Previous model benchmark scores are unchanged.

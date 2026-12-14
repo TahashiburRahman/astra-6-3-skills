@@ -7,12 +7,12 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r"(?m)^- \[([a-z0-9-]+)\]\(skills/\1/SKILL\.md\) — (.+)$")
 START = {
-    "minimum-diff-proof": ("Fix a bug", ["debug", "troubleshoot"], "My bug: [what I did, what happened, and what I expected]. Make the smallest safe fix and show me the test result."),
-    "design-regression-contract": ("Improve a webpage", ["mobile", "css", "frontend", "ui", "responsive"], "Improve [page or file] on mobile without breaking the existing flow. Check the main button, focus, and desktop/phone layouts."),
+    "minimum-diff-proof": ("Fix a bug", ["debug", "troubleshoot", "broken", "বাগ"], "My bug: [what I did, what happened, and what I expected]. Make the smallest safe fix and show me the test result."),
+    "design-regression-contract": ("Improve a webpage", ["mobile", "phone", "button", "layout", "website", "fix", "css", "frontend", "ui", "responsive", "ওয়েবসাইট", "মোবাইলে", "বাটন"], "Improve [page or file] on mobile without breaking the existing flow. Check the main button, focus, and desktop/phone layouts."),
     "product-spec-brief": ("Plan a feature", ["idea", "app", "requirements"], "My idea: [what to build and who it helps]. Write a short plan for the smallest useful version. Don't write code yet."),
-    "godot-map-graybox": ("Build a Godot level", ["game", "map", "scene"], "In my Godot 4 project, build one small level for [kind of game] with a clear goal and restart. Give me the controls and test steps."),
+    "godot-map-graybox": ("Build a Godot level", ["game", "map", "scene", "playable", "make"], "In my Godot 4 project, build one small level for [kind of game] with a clear goal and restart. Give me the controls and test steps."),
     "offline-qr-asset-forge": ("Make a QR code", ["barcode", "bengali", "বাংলা", "print"], "Make an SVG and PNG QR code for [the exact text or URL]. Don't open the encoded link. Tell me what you verified."),
-    "xlsx-surgical-cell-patch": ("Correct a few Excel cells", ["xlsx", "workbook", "spreadsheet"], "In [workbook], correct [sheet, cell, old value, new value]. Keep the original and write a separate copy."),
+    "xlsx-surgical-cell-patch": ("Correct a few Excel cells", ["xlsx", "workbook", "spreadsheet", "update", "excel"], "In [workbook], correct [sheet, cell, old value, new value]. Keep the original and write a separate copy."),
     "docx-section-transplant": ("Move a Word document section", ["docx", "office"], "Copy [section between these headings] from [source.docx] into [destination.docx] before [anchor]. Preserve lists, images, and links, and keep both originals."),
 }
 
@@ -28,6 +28,11 @@ def render(root=ROOT):
     rows = []
     for skill in [*START, *sorted(skills - set(START))]:
         row = dict(id=skill, category=categories[skill], purpose=purposes[skill])
+        scripts = root/"skills"/skill/"scripts"
+        if skill not in {"design-regression-contract", "skill-improvement-loop"} and any(
+            p.is_file() and not p.name.startswith(("test_", ".")) for p in scripts.glob("*")
+        ):
+            row["localSetup"] = True
         if skill in START:
             row.update(zip(("task", "aliases", "example"), START[skill]))
         rows.append(row)

@@ -1,5 +1,13 @@
 # Benchmark notes
 
+## Current v4 evidence
+
+The [UI benchmark](../benchmarks/ui-polish/README.md) tied at 31/31 and 83/83 across the tested conditions, including no skill and free Impeccable guidance. The trusted 83-check artifact replay passed 83/83. This is not a benchmark against the Claude model or native Claude Code, and neither model speed nor end-to-end install was measured. To compare speed, use the same held-out task and tools in fresh sessions and report both pass rate and time to a verified passing artifact. Separate picker/setup time from model and validation time.
+
+In an offline Chromium replay of the seven search queries that failed during the V4 audit, the previous picker returned no results (0/7) and the updated picker ranked the intended skill first for 7/7. The edited draft also survived filtering. This regression set was used to fix the picker; it is not an unseen benchmark or a model-speed test.
+
+## Historical answer-only screen (207 skills)
+
 The first screen ran one paired answer-only task per skill against public `main` at `9c7df572`. Two blind reviewers per task scored 205/207 skill-assisted answers at or above 80/100, with zero critical failures. Mean was 97.89 with a skill and 93.18 without. Those scores are unchanged; this was not a native install test, repeated trial, or comparison against Claude Code.
 
 ## Focused media retest

@@ -1,5 +1,7 @@
 """Keep the static first-run picker in sync with the published skill catalog."""
 import json
+import shutil
+import subprocess
 import unittest
 
 from build_starter_picker import ROOT, render
@@ -14,6 +16,10 @@ class StarterPicker(unittest.TestCase):
         actual = {p.parent.name for p in (ROOT/"skills").glob("*/SKILL.md")}
         self.assertEqual(len(rows), len(actual))
         self.assertEqual({row["id"] for row in rows}, actual)
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js not installed")
+    def test_picker_interactions(self):
+        subprocess.run(["node", str(ROOT/"tools/check_starter_picker.mjs")], check=True)
 
 
 if __name__ == "__main__":
