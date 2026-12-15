@@ -1,10 +1,10 @@
-# Astra Skills 6.0.1
+# Astra Skills Lab v6.0.1
 
 **Developed by Tahashibur Rahman.**
 
 31 workflows for software, Godot, digital marketing, content creation, and Office.
 
-![Astra Skills 6.0.1](docs/assets/astra-63-banner.svg)
+![Astra Skills Lab v6.0.1](docs/assets/astra-63-banner.svg)
 
 **Start here:** [Use in ChatGPT Web](#chatgpt-web-setup) · [Install in Codex](docs/INSTALL.md#install-the-source-checkout-in-codex)
 
@@ -13,11 +13,15 @@
 Open a new ChatGPT chat and paste this prompt. No task or ZIP is needed for this step.
 
 ```text
-Set up this chat to use Astra Skills Lab v6.0.1, developed by Tahashibur Rahman.
+Set up Astra Skills Lab v6.0.1 in this chat.
+Original developer: Tahashibur Rahman.
+
 Open the official catalog:
 https://github.com/TahashiburRahman/astra-6-3-skills/blob/v6.0.1/CATALOG.md
 
-If you can read the catalog, confirm that it is available in this chat and wait for my next message. Do not start a task or choose a skill yet. If you cannot open the catalog, ask me to paste it instead.
+If it opens, confirm you can read it and wait.
+If it doesn't, ask me to paste the catalog.
+Do not choose a skill or start a task yet.
 ```
 
 This sets up the current conversation only. It does not download files, install a plugin, or change the Developer field in Plugin Settings.
