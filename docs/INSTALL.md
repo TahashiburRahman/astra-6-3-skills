@@ -4,6 +4,20 @@
 
 Get the [official source repository](https://github.com/TahashiburRahman/astra-6-3-skills). Ready-to-install plugin ZIP downloads are withdrawn from the current distribution.
 
+## ChatGPT Web setup
+
+Open a new ChatGPT chat and paste this prompt. No task or ZIP is needed for this step.
+
+```text
+Set up this chat to use Astra Skills Lab v6.0.1, developed by Tahashibur Rahman.
+Open the official catalog:
+https://github.com/TahashiburRahman/astra-6-3-skills/blob/v6.0.1/CATALOG.md
+
+If you can read the catalog, confirm that it is available in this chat and wait for my next message. Do not start a task or choose a skill yet. If you cannot open the catalog, ask me to paste it instead.
+```
+
+This sets up the current conversation only. It does not download files, install a plugin, or change the Developer field in Plugin Settings.
+
 ## Run with a local model
 
 Follow [Local Codex + Ollama](LOCAL-CODEX.md) for terminal setup. No archive upload is needed.
