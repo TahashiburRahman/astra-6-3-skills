@@ -10,21 +10,9 @@
 
 ## ChatGPT Web setup
 
-Open a new ChatGPT chat and paste this prompt. No task or ZIP is needed for this step.
+Paste the [Astra Skills Lab repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a new chat. To set up without starting a task, add: **“Use Astra in this chat and wait for my next message.”**
 
-```text
-Set up Astra Skills Lab v6.0.1 in this chat.
-Original developer: Tahashibur Rahman.
-
-Open the official catalog:
-https://github.com/TahashiburRahman/astra-6-3-skills/blob/v6.0.1/CATALOG.md
-
-If it opens, confirm you can read it and wait.
-If it doesn't, ask me to paste the catalog.
-Do not choose a skill or start a task yet.
-```
-
-This sets up the current conversation only. It does not download files, install a plugin, or change the Developer field in Plugin Settings.
+This is for the current chat only. It does not install a plugin.
 
 ## More
 
