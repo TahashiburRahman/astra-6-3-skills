@@ -1,6 +1,8 @@
 # Start with one task
 
-Install [one skill or a pack](INSTALL.md), then copy a prompt below and replace the examples with your own files or goals. The task needs to be in the agent's workspace. For file edits, start with a copy.
+**ChatGPT Web:** Paste the [setup-only prompt](INSTALL.md#chatgpt-web-setup) into a new chat. You can stop after setup and send a task later.
+
+**Codex:** Install [one skill or a pack](INSTALL.md#one-skill-in-codex), then adapt an example below to your own files or goals. The files need to be in the agent's workspace. For file edits, start with a copy.
 
 ## Software development
 
