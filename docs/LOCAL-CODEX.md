@@ -9,7 +9,7 @@
 | Run Astra profiles in local Codex | Clone this repo or use [GitHub's source ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/heads/main.zip). Extract the ZIP and open the extracted repo root. Do not upload this ZIP to ChatGPT. |
 | Import Dot Pro Max as a plugin | Upload [Astra-Dot-Pro-Max-v0.1.0-Plugin.zip](../agents/dot-pro-max/Astra-Dot-Pro-Max-v0.1.0-Plugin.zip) unchanged via ChatGPT web **Plugins → Add ZIP file**, if offered. |
 | Import Dot Lite as a plugin | Use [Astra-Dot-Lite-Plugin.zip](../agents/dot-lite/Astra-Dot-Lite-Plugin.zip) the same way. |
-| Import the full Astra Skills v6 pack | Use [Astra-Skills-v6.0.0-Plugin.zip](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.0/Astra-Skills-v6.0.0-Plugin.zip), not a source ZIP or a Dot add-on. |
+| Import the full Astra Skills v6 pack | Use [Astra-Skills-v6.0.1-Plugin.zip](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.1/Astra-Skills-v6.0.1-Plugin.zip), not a source ZIP or a Dot add-on. |
 | Use Pro Max from a phone without installing anything | Copy the [starter prompt](../agents/dot-pro-max/skills/dot-pro-max/references/START-HERE.txt) into a normal ChatGPT chat. No ZIP. |
 
 ## Local setup

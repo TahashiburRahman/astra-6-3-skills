@@ -38,6 +38,11 @@ class Bundles(unittest.TestCase):
             (path/"SKILL.md").write_text(name)
             (path/".local-secret-mock.txt").write_text("fake")
         (self.root/"VERSION").write_text("0.18.0\n")
+        (self.root/"plugin.json").write_text(json.dumps({
+            "name": "astra-skills-lab",
+            "author": {"name": "Tahashibur Rahman"},
+            "extensions": {"com.openai": {"interface": {"developerName": "Tahashibur Rahman"}}},
+        }))
         (self.root/"LICENSE").write_text("synthetic license fixture")
         self.spec={"description":"A fictional tool pack","skills":["included"]}
 
@@ -50,6 +55,10 @@ class Bundles(unittest.TestCase):
         with ZipFile(a) as z:
             self.assertEqual(z.namelist(),["LICENSE","plugin.json","skills/included/SKILL.md"])
             self.assertEqual(json.loads(z.read("plugin.json"))["version"],"0.18.0")
+            manifest = json.loads(z.read("plugin.json"))
+            self.assertEqual(manifest["author"]["name"], "Tahashibur Rahman")
+            self.assertEqual(manifest["extensions"]["com.openai"]["interface"]["developerName"],
+                             "Tahashibur Rahman")
             self.assertIn(b"license",z.read("LICENSE"))
 
     def test_reject_missing_license_and_unlisted_paths(self):

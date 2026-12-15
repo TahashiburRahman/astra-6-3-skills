@@ -31,7 +31,18 @@ def package_entries(root, pack, spec):
     license_file=root/"LICENSE"
     if license_file.is_symlink() or not license_file.is_file() or not license_file.stat().st_size:
         raise ValueError("missing regular LICENSE")
-    manifest={"$schema":SCHEMA,"name":pack,"version":version,"description":desc}
+    source_manifest = json.loads((root/"plugin.json").read_text(encoding="utf-8"))
+    author = source_manifest["author"]["name"]
+    if not isinstance(author, str) or not author.strip():
+        raise ValueError("missing plugin author")
+    interface = dict(source_manifest["extensions"]["com.openai"]["interface"])
+    if interface.get("developerName") != author:
+        raise ValueError("plugin author and developer name do not match")
+    if pack != source_manifest["name"]:
+        interface["displayName"] = pack.replace("-", " ").title()
+        interface["shortDescription"] = f"{len(names)} Astra workflow guides"
+    manifest={"$schema":SCHEMA,"name":pack,"version":version,"description":desc,
+              "author":{"name":author},"extensions":{"com.openai":{"interface":interface}}}
     entries={"plugin.json":(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n").encode(),
              "LICENSE":license_file.read_bytes()}
     source=root/"skills"

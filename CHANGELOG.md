@@ -1,5 +1,9 @@
 # Changelog
 
+## [6.0.1]
+
+- Credit Tahashibur Rahman in the plugin author and developer fields, repository, and every generated skills pack. The 31 workflows are unchanged.
+
 ## Astra Dot Pro Max 0.1.0 (optional add-on)
 
 - Adds Quick, Verify and opt-in Council, reusing the existing Lite helper profiles where appropriate.
