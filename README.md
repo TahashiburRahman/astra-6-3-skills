@@ -8,11 +8,23 @@
 
 **[Download Astra Skills Lab v6.3.0 (.zip)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.3.0/Astra-Skills-Lab-v6.3.0.zip)
 
-## Install
+## Use in ChatGPT Free
 
-On ChatGPT Web, open **Plugins → Add ZIP file** and select the downloaded ZIP without extracting it. Astra is free and has no API-key requirement. ZIP import depends on your account and workspace.
+Copy this into a new ChatGPT chat. No task needed yet.
 
-No **Add ZIP file** button? [Install in Codex](docs/INSTALL.md#install-the-source-checkout-in-codex) where local plugins are supported, or paste the [repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a chat for guidance without installing.
+```text
+Use Astra Skills Lab v6.3.0 in this chat. Read CATALOG.md from:
+https://github.com/TahashiburRahman/astra-6-3-skills
+Then wait for my task.
+```
+
+This uses Astra’s instructions in the current chat if ChatGPT can open the catalog. It does not install the plugin.
+
+## Import the plugin
+
+Download the ZIP above. In ChatGPT Web, go to **Plugins → Add ZIP file** and select the ZIP as-is. Don’t unzip it or drop it into the chat composer.
+
+No **Add ZIP file** option? Use the copyable line above or [install in Codex](docs/INSTALL.md#install-the-source-checkout-in-codex).
 
 ## More
 
