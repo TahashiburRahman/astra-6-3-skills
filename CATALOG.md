@@ -1,4 +1,4 @@
-# Astra Skills · 6.3.0
+# Astra Skills · 6.4.1
 
 31 active workflows. The [historical index](docs/ARCHIVE.md) includes older work without loading it into the plugin.
 

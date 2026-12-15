@@ -1,12 +1,12 @@
-# Set up Astra Skills Lab v6.3.0
+# Set up Astra Skills Lab v6.4.1
 
 **Developed by Tahashibur Rahman.**
 
 ## ChatGPT Web: import the ZIP
 
-1. [Download Astra Skills Lab v6.3.0](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.3.0/Astra-Skills-Lab-v6.3.0.zip).
+1. [Download Astra Skills Lab v6.4.1](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/Astra-Skills-Lab-v6.4.1.zip).
 2. Open the [Plugins directory](https://chatgpt.com/plugins) on the web and select **Add ZIP file** if shown.
-3. Choose the ZIP without extracting it. Check the imported plugin's About panel for the version and attribution.
+3. Choose the ZIP without extracting it. Check the imported plugin’s version and the original developer credit in its description. ChatGPT may show your account’s name in About → Developer for the imported copy.
 
 Astra is free and bundles no paid API or connector. The [ZIP upload option](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) depends on your account and workspace settings. An imported copy does not automatically receive future updates. If you already installed an older copy, check its version before switching.
 
@@ -15,7 +15,7 @@ Astra is free and bundles no paid API or connector. The [ZIP upload option](http
 Copy this into a new ChatGPT chat. No task needed yet.
 
 ```text
-Use Astra Skills Lab v6.3.0 in this chat. Read CATALOG.md from:
+Use Astra Skills Lab v6.4.1 in this chat. Read CATALOG.md from:
 https://github.com/TahashiburRahman/astra-6-3-skills
 Then wait for my task.
 ```

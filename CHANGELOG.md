@@ -1,5 +1,10 @@
 # Changelog
 
+## [6.4.1]
+
+- Display “Original developer: Tahashibur Rahman” first in the official plugin description and subtitle. ChatGPT may show the importing account in its own Developer field.
+- Keep the same 31 active workflows and refresh the free ZIP and install guide.
+
 ## [6.3.0]
 
 - Restore the free plugin ZIP, with the release checksum and setup paths for ChatGPT Web and Codex.

@@ -1,6 +1,6 @@
 {
   "name": "astra-lab-local",
-  "interface": {"displayName": "Astra Skills Lab v6.3.0"},
+  "interface": {"displayName": "Astra Skills Lab v6.4.1"},
   "plugins": [
     {
       "name": "astra-skills-lab",

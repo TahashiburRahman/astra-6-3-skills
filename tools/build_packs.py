@@ -38,10 +38,13 @@ def package_entries(root, pack, spec):
     interface = dict(source_manifest["extensions"]["com.openai"]["interface"])
     if interface.get("developerName") != author:
         raise ValueError("plugin author and developer name do not match")
+    credit = f"Original developer: {author}."
+    description = f"{credit} {desc}"
     if pack != source_manifest["name"]:
         interface["displayName"] = pack.replace("-", " ").title()
-        interface["shortDescription"] = f"{len(names)} Astra workflow guides"
-    manifest={"$schema":SCHEMA,"name":pack,"version":version,"description":desc,
+        interface["shortDescription"] = f"{credit} {len(names)} workflows."
+    interface["longDescription"] = description
+    manifest={"$schema":SCHEMA,"name":pack,"version":version,"description":description,
               "author":{"name":author},"extensions":{"com.openai":{"interface":interface}}}
     entries={"plugin.json":(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n").encode(),
              "LICENSE":license_file.read_bytes()}

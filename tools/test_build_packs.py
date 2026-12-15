@@ -59,6 +59,10 @@ class Bundles(unittest.TestCase):
             self.assertEqual(manifest["author"]["name"], "Tahashibur Rahman")
             self.assertEqual(manifest["extensions"]["com.openai"]["interface"]["developerName"],
                              "Tahashibur Rahman")
+            credit = "Original developer: Tahashibur Rahman."
+            interface = manifest["extensions"]["com.openai"]["interface"]
+            for value in (manifest["description"], interface["shortDescription"], interface["longDescription"]):
+                self.assertTrue(value.startswith(credit))
             self.assertIn(b"license",z.read("LICENSE"))
 
     def test_reject_missing_license_and_unlisted_paths(self):
