@@ -2,11 +2,11 @@
 
 **Developed by Tahashibur Rahman.**
 
-**[Download v6 Full Plugin ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.1/Astra-Skills-v6.0.1-Plugin.zip)** for all 31 active entries. For individual skills or custom packs, [download the v6 source](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/tags/v6.0.1.zip). A source ZIP is not a plugin ZIP. [Older release downloads](https://github.com/TahashiburRahman/astra-6-3-skills/releases/tag/v5.6.1) do not include the restored guides.
+Get the [official source repository](https://github.com/TahashiburRahman/astra-6-3-skills). Ready-to-install plugin ZIP downloads are withdrawn from the current distribution.
 
 ## Run with a local model
 
-Follow [Local Codex + Ollama](LOCAL-CODEX.md) for the terminal setup and exactly which ZIP, if any, to use. No ZIP upload is needed for the local runtime.
+Follow [Local Codex + Ollama](LOCAL-CODEX.md) for terminal setup. No archive upload is needed.
 
 ## One skill in Codex
 
@@ -16,15 +16,7 @@ Follow [Local Codex + Ollama](LOCAL-CODEX.md) for the terminal setup and exactly
 
 The helpers that actually run code require a compatible local runtime. See individual skills for dependencies. PDF handling optionally uses pypdf 7.3.1 or newer stable 7.x; the Chromium probe optionally uses local Playwright and Chromium. Working on a Godot project requires Godot separately.
 
-## Build plugin ZIPs
-
-From the v6 source checkout, build all packs:
-
-```sh
-python tools/build_packs.py --out ./local-build
-```
-
-Or append one pack ID: `astra-skills-lab` (all 31 active entries), `astra-core` (Excel, Word, PowerPoint, and browser checks), `astra-office-and-data`, `astra-software-development`, `astra-game-development`, `astra-digital-marketing`, `astra-content-creation`, or `astra-local-utilities`.
+## Install the source checkout in Codex
 
 To install the all-active **source checkout** through the Codex CLI marketplace:
 

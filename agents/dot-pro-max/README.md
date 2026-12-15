@@ -1,4 +1,6 @@
-# Astra Dot Pro Max 0.1.0
+# Astra Dot Pro Max 0.1.1
+
+**Developed by Tahashibur Rahman.** [Attribution](../../docs/ATTRIBUTION.md).
 
 **Quick for simple tasks. Verify for important changes. Council only when you ask.**
 
@@ -17,15 +19,7 @@ For a no-paid-API-key PC setup, see [Local Codex + Ollama](../../docs/LOCAL-CODE
 
 No ZIP or API key is needed. In an ordinary chat, helper roles are different perspectives from one assistant, not separately running agents.
 
-### 2. ChatGPT on the web: optional plugin ZIP
-
-1. Download [Astra-Dot-Pro-Max-v0.1.0-Plugin.zip](Astra-Dot-Pro-Max-v0.1.0-Plugin.zip), not the full repository ZIP, Lite ZIP, or Astra Skills v6 ZIP.
-2. On ChatGPT web, open **Plugins → Add ZIP file** if your account offers it. Upload that exact, still-zipped file.
-3. Select **Astra Dot Pro Max** from the plugin picker and give it a task. If import is unavailable, use the no-install method above. See [plugin setup and availability](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
-
-The plugin supplies the workflow only; it does not install the repository's Codex subagent profiles or enable missing tools.
-
-### 3. Codex: use the repository profiles
+### 2. Codex: use the repository profiles
 
 1. Clone or download [this repo](https://github.com/TahashiburRahman/astra-6-3-skills) and open its root as a trusted project in Codex. No ZIP plugin import is needed here.
 2. Ask: **“Use the `astra_dot_pro_max` profile in Verify mode to check my changelog and test evidence.”**

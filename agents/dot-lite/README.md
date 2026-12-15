@@ -1,5 +1,7 @@
 # Astra Dot Lite
 
+**Developed by Tahashibur Rahman.** [Attribution](../../docs/ATTRIBUTION.md).
+
 A lightweight, skills-only companion for Astra. No server or separate API key is required by this package. It does not copy OpenAI Dot’s data, tools, or background jobs.
 
 For a no-paid-API-key PC setup, see [Local Codex + Ollama](../../docs/LOCAL-CODEX.md).
@@ -9,10 +11,6 @@ For a no-paid-API-key PC setup, see [Local Codex + Ollama](../../docs/LOCAL-CODE
 1. Open [START-HERE.txt](skills/dot-lite/references/START-HERE.txt), copy it, and paste it into a new ChatGPT chat.
 2. Describe the task or attach/paste your own project notes. Use [PROJECTS.example.txt](skills/dot-lite/references/PROJECTS.example.txt) to start one. Save updated notes privately and bring them into the next chat.
 3. No ZIP upload is needed on this route. Helper roles are perspectives, not separate workers; normal Free usage limits apply.
-
-## Optional skills-only plugin
-
-Download [Astra-Dot-Lite-Plugin.zip](Astra-Dot-Lite-Plugin.zip). In ChatGPT **on the web**, open **Plugins → Add ZIP file** if your account shows that option, then select this exact ZIP. Do not select GitHub’s **Download ZIP** or the **Astra Skills v6 Full Plugin ZIP** for this add-on. Invoke **Astra Dot Lite** from the plugin picker and give it a task. If import is unavailable, use the phone instructions above. See [OpenAI’s plugin guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
 
 ## Codex subagents
 

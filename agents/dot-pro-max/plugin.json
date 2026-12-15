@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "astra-dot-pro-max",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A project assistant with three work modes, bounded helper use, and evidence-first release checks.",
   "license": "MIT",
   "extensions": {
@@ -11,8 +11,12 @@
         "shortDescription": "Budget-aware project assistant",
         "longDescription": "Answer quick questions directly, verify important changes, or compare genuinely different solutions when asked.",
         "category": "Productivity",
-        "capabilities": []
+        "capabilities": [],
+        "developerName": "Tahashibur Rahman"
       }
     }
+  },
+  "author": {
+    "name": "Tahashibur Rahman"
   }
 }

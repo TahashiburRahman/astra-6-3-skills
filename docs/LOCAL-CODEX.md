@@ -1,16 +1,11 @@
 # Run Codex and Astra with a local model
 
-**No plugin ZIP is needed for local Codex.** Install the Codex CLI and Ollama on your computer, then open the extracted source folder or a Git checkout. The example model runs on your hardware; it is not hosted Codex, GPT-6.3, or a substitute for Codex Cloud.
+**No plugin ZIP is needed for local Codex.** Install the Codex CLI and Ollama on your computer, then open a Git checkout. The example model runs on your hardware; it is not hosted Codex, GPT-6.3, or a substitute for Codex Cloud.
 
-## Which file should I download?
+## Choose your setup
 
-| What you want to do | What to download or upload |
-| --- | --- |
-| Run Astra profiles in local Codex | Clone this repo or use [GitHub's source ZIP](https://github.com/TahashiburRahman/astra-6-3-skills/archive/refs/heads/main.zip). Extract the ZIP and open the extracted repo root. Do not upload this ZIP to ChatGPT. |
-| Import Dot Pro Max as a plugin | Upload [Astra-Dot-Pro-Max-v0.1.0-Plugin.zip](../agents/dot-pro-max/Astra-Dot-Pro-Max-v0.1.0-Plugin.zip) unchanged via ChatGPT web **Plugins → Add ZIP file**, if offered. |
-| Import Dot Lite as a plugin | Use [Astra-Dot-Lite-Plugin.zip](../agents/dot-lite/Astra-Dot-Lite-Plugin.zip) the same way. |
-| Import the full Astra Skills v6 pack | Use [Astra-Skills-v6.0.1-Plugin.zip](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.0.1/Astra-Skills-v6.0.1-Plugin.zip), not a source ZIP or a Dot add-on. |
-| Use Pro Max from a phone without installing anything | Copy the [starter prompt](../agents/dot-pro-max/skills/dot-pro-max/references/START-HERE.txt) into a normal ChatGPT chat. No ZIP. |
+- **Local Codex:** clone this repository and open its root. No archive upload is needed.
+- **ChatGPT / phone:** copy the [Dot Lite starter prompt](../agents/dot-lite/skills/dot-lite/references/START-HERE.txt) or the [Pro Max starter prompt](../agents/dot-pro-max/skills/dot-pro-max/references/START-HERE.txt). This does not install a plugin.
 
 ## Local setup
 
@@ -22,7 +17,7 @@
    ollama list
    ```
 
-3. Clone the repo and open its folder, or open the root of the extracted source ZIP:
+3. Clone the repository and open its folder:
 
    ```sh
    git clone https://github.com/TahashiburRahman/astra-6-3-skills.git
