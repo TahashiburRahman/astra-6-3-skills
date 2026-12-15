@@ -10,7 +10,19 @@
 
 Astra is free and bundles no paid API or connector. The [ZIP upload option](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) depends on your account and workspace settings. An imported copy does not automatically receive future updates. If you already installed an older copy, check its version before switching.
 
-If you cannot import a ZIP, use the Codex setup below, or paste the [repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a new chat for guidance. Pasting a link does not install the plugin or run local helpers. [Codex is included on ChatGPT Free](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan), subject to usage limits; plugin availability can vary.
+## Use in ChatGPT Free without installing
+
+Copy this into a new ChatGPT chat. No task needed yet.
+
+```text
+Use Astra Skills Lab v6.3.0 in this chat. Read CATALOG.md from:
+https://github.com/TahashiburRahman/astra-6-3-skills
+Then wait for my task.
+```
+
+This uses Astra’s instructions in the current chat if ChatGPT can open the catalog. It does not install the plugin.
+
+[Codex is also included on ChatGPT Free](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan), subject to usage limits and plugin availability.
 
 ## Run with a local model
 
