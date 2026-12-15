@@ -1,36 +1,25 @@
 # Astra Skills Lab v6.4.1
 
-**Developed by Tahashibur Rahman.**
-
-31 workflows for software, Godot, digital marketing, content creation, and Office.
+**Developed by Tahashibur Rahman.** 31 tools and guides for software, Godot, marketing, content creation, and Office.
 
 ![Astra Skills Lab v6.4.1](docs/assets/astra-63-banner.svg)
 
-**[Download Astra Skills Lab v6.4.1 (.zip)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/Astra-Skills-Lab-v6.4.1.zip)** · [SHA-256 checksum](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/SHA256SUMS.txt)
+**[Download the latest plugin ZIP (v6.4.1)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/Astra-Skills-Lab-v6.4.1.zip)** · [SHA-256](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/SHA256SUMS.txt)
 
-## Use in ChatGPT Free
+## Choose how to use it
 
-Copy this into a new ChatGPT chat. No task needed yet.
+**ChatGPT Free, no install.** Paste this into a new chat:
 
 ```text
-Use Astra Skills Lab v6.4.1 in this chat. Read CATALOG.md from:
-https://github.com/TahashiburRahman/astra-6-3-skills
-Then wait for my task.
+Use Astra in this chat: https://github.com/TahashiburRahman/astra-6-3-skills
 ```
 
-This uses Astra’s instructions in the current chat if ChatGPT can open the catalog. It does not install the plugin or run its bundled scripts automatically.
+If ChatGPT can open the repo, it can follow the guides. This doesn't install the plugin or automatically run its scripts.
 
-## Import the plugin
+**ChatGPT Web plugin.** If you see **Plugins → Add ZIP file**, upload the ZIP as-is. The description credits Tahashibur Rahman; ChatGPT may show the importing account in its separate Developer field.
 
-Download the ZIP above. In ChatGPT Web, go to **Plugins → Add ZIP file** and select the ZIP as-is. Don’t unzip it or drop it into the chat composer.
+**Codex.** [Install from the source checkout](docs/INSTALL.md#install-the-source-checkout-in-codex), not the Web ZIP.
 
-The plugin description credits **Tahashibur Rahman** as the original developer. ChatGPT may display the importing account in its separate Developer field.
+[Browse all 31 workflows](CATALOG.md) · [Examples and testing](docs/START-HERE.md) · [Release notes and older versions](CHANGELOG.md)
 
-No **Add ZIP file** option? Use the copyable line above or [install in Codex](docs/INSTALL.md#install-the-source-checkout-in-codex).
-
-## More
-
-- [Browse all 31 workflows](CATALOG.md)
-- [Documentation](docs/START-HERE.md): task examples and links to testing and archived skills
-- Optional add-ons: [Astra Dot Lite](agents/dot-lite/README.md) and [Astra Dot Pro Max](agents/dot-pro-max/README.md)
-- [Attribution and release archive details](docs/ATTRIBUTION.md)
+Optional add-ons: [Astra Dot Lite](agents/dot-lite/README.md) · [Astra Dot Pro Max](agents/dot-pro-max/README.md)

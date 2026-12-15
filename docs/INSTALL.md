@@ -12,15 +12,13 @@ Astra is free and bundles no paid API or connector. The [ZIP upload option](http
 
 ## Use in ChatGPT Free without installing
 
-Copy this into a new ChatGPT chat. No task needed yet.
+Paste this into a new ChatGPT chat:
 
 ```text
-Use Astra Skills Lab v6.4.1 in this chat. Read CATALOG.md from:
-https://github.com/TahashiburRahman/astra-6-3-skills
-Then wait for my task.
+Use Astra in this chat: https://github.com/TahashiburRahman/astra-6-3-skills
 ```
 
-This uses Astra’s instructions in the current chat if ChatGPT can open the catalog. It does not install the plugin.
+If ChatGPT can open the repo, it can follow the guides. This doesn't install the plugin or automatically run its scripts.
 
 [Codex is also included on ChatGPT Free](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan), subject to usage limits and plugin availability.
 
