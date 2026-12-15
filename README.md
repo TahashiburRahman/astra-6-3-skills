@@ -16,7 +16,7 @@ Pick a task. Astra gives your coding agent a focused workflow, with local helper
 | Turn one approved video into several formats | [Content creation](docs/START-HERE.md#content-creation) |
 | Change one Excel cell without rewriting the workbook | [Microsoft Office](docs/START-HERE.md#microsoft-office) |
 
-[Install](docs/INSTALL.md) · [Attribution](docs/ATTRIBUTION.md) · [31 active workflows](CATALOG.md) · [Historical skills](docs/ARCHIVE.md) · [What was tested](docs/TESTING.md)
+[ChatGPT Web setup](#chatgpt-web-setup) · [Codex install](docs/INSTALL.md#install-the-source-checkout-in-codex) · [Attribution](docs/ATTRIBUTION.md) · [31 active workflows](CATALOG.md) · [Historical skills](docs/ARCHIVE.md) · [What was tested](docs/TESTING.md)
 
 v6 keeps the 14 existing tools and workflows active and restores 17 guides. Restored guides are not claimed as benchmark wins. The older collection is indexed separately so it doesn't load by default.
 
