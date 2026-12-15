@@ -1,0 +1,47 @@
+name: Publish Astra plugin ZIP
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: astra-plugin-release
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Validate and publish the versioned archive
+        run: |
+          set -euo pipefail
+          python3 tools/test_build_packs.py
+          version=$(cat VERSION)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="v$version"
+          archive="Astra-Skills-Lab-$tag.zip"
+          out="$RUNNER_TEMP/astra-release"
+          python3 tools/build_packs.py --out "$out" astra-skills-lab
+          mv "$out/astra-skills-lab.zip" "$out/$archive"
+          python3 -m zipfile -t "$out/$archive"
+          (cd "$out" && sha256sum "$archive" > SHA256SUMS.txt)
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$archive" --dir "$out/published"
+            cmp "$out/$archive" "$out/published/$archive"
+            exit 0
+          fi
+          gh release create "$tag" "$out/$archive" "$out/SHA256SUMS.txt" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Astra Skills Lab $tag" \
+            --notes "Free skills-only ZIP. Developed by Tahashibur Rahman. If ChatGPT Web shows Plugins → Add ZIP file, upload the ZIP as-is. Availability depends on the account and workspace. See the README for Codex and no-install options."

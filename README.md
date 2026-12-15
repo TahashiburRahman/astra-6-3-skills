@@ -1,18 +1,18 @@
-# Astra Skills Lab v6.0.1
+# Astra Skills Lab v6.3.0
 
 **Developed by Tahashibur Rahman.**
 
 31 workflows for software, Godot, digital marketing, content creation, and Office.
 
-![Astra Skills Lab v6.0.1](docs/assets/astra-63-banner.svg)
+![Astra Skills Lab v6.3.0](docs/assets/astra-63-banner.svg)
 
-**Start here:** [Use in ChatGPT Web](#chatgpt-web-setup) · [Install in Codex](docs/INSTALL.md#install-the-source-checkout-in-codex)
+**[Download Astra Skills Lab v6.3.0 (.zip)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.3.0/Astra-Skills-Lab-v6.3.0.zip)
 
-## ChatGPT Web setup
+## Install
 
-Paste the [Astra Skills Lab repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a new chat. To set up without starting a task, add: **“Use Astra in this chat and wait for my next message.”**
+On ChatGPT Web, open **Plugins → Add ZIP file** and select the downloaded ZIP without extracting it. Astra is free and has no API-key requirement. ZIP import depends on your account and workspace.
 
-This is for the current chat only. It does not install a plugin.
+No **Add ZIP file** button? [Install in Codex](docs/INSTALL.md#install-the-source-checkout-in-codex) where local plugins are supported, or paste the [repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a chat for guidance without installing.
 
 ## More
 

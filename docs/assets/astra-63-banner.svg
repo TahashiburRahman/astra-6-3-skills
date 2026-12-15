@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
-  <title id="title">Astra Skills Lab v6.0.1</title>
-  <desc id="desc">Version 6.0.1: active tools and guides for coding agents.</desc>
+  <title id="title">Astra Skills Lab v6.3.0</title>
+  <desc id="desc">Version 6.3.0: active tools and guides for coding agents.</desc>
   <defs>
     <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0v27" fill="none" stroke="#244039" opacity=".48"/></pattern>
   </defs>
@@ -14,7 +14,7 @@
   <circle cx="999" cy="104" r="8" fill="#ffd58b"/>
   <circle cx="815" cy="241" r="5" fill="#adf6bb"/>
   <g font-family="system-ui,Segoe UI,Arial,sans-serif">
-    <text x="61" y="75" fill="#aceebc" font-size="20" font-weight="700" letter-spacing="5">VERSION 6.0.1</text>
+    <text x="61" y="75" fill="#aceebc" font-size="20" font-weight="700" letter-spacing="5">VERSION 6.3.0</text>
     <text x="54" y="171" fill="#f0f8ee" font-size="76" font-weight="750" letter-spacing="-3">Astra Skills Lab</text>
     <text x="61" y="215" fill="#b9cdc1" font-size="24">Local tools for specific jobs.</text>
     <path d="M61 247h595" stroke="#456353"/>

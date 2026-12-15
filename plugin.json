@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "astra-skills-lab",
-  "version": "6.0.1",
+  "version": "6.3.0",
   "description": "Local tools and focused guides for Office, software, Godot games, marketing and content. No bundled connectors or hooks.",
   "author": {
     "name": "Tahashibur Rahman"

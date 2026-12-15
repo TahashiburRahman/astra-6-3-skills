@@ -1,14 +1,16 @@
-# Set up Astra Skills Lab v6.0.1
+# Set up Astra Skills Lab v6.3.0
 
 **Developed by Tahashibur Rahman.**
 
-Get the [official source repository](https://github.com/TahashiburRahman/astra-6-3-skills). Ready-to-install plugin ZIP downloads are withdrawn from the current distribution.
+## ChatGPT Web: import the ZIP
 
-## ChatGPT Web setup
+1. [Download Astra Skills Lab v6.3.0](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.3.0/Astra-Skills-Lab-v6.3.0.zip).
+2. Open the [Plugins directory](https://chatgpt.com/plugins) on the web and select **Add ZIP file** if shown.
+3. Choose the ZIP without extracting it. Check the imported plugin's About panel for the version and attribution.
 
-Paste the [Astra Skills Lab repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a new chat. To set up without starting a task, add: **“Use Astra in this chat and wait for my next message.”**
+Astra is free and bundles no paid API or connector. The [ZIP upload option](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) depends on your account and workspace settings. An imported copy does not automatically receive future updates. If you already installed an older copy, check its version before switching.
 
-This is for the current chat only. It does not install a plugin.
+If you cannot import a ZIP, use the Codex setup below, or paste the [repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a new chat for guidance. Pasting a link does not install the plugin or run local helpers. [Codex is included on ChatGPT Free](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan), subject to usage limits; plugin availability can vary.
 
 ## Run with a local model
 
@@ -24,12 +26,14 @@ The helpers that actually run code require a compatible local runtime. See indiv
 
 ## Install the source checkout in Codex
 
-To install the all-active **source checkout** through the Codex CLI marketplace:
+Clone the repository and run these commands in its root. This route uses the source checkout, not the web ZIP upload:
 
 ```sh
+git clone https://github.com/TahashiburRahman/astra-6-3-skills.git
+cd astra-6-3-skills
 codex plugin marketplace add .
 codex plugin add astra-skills-lab@astra-lab-local
 codex plugin list
 ```
 
-Start a new session after installation. Attaching a ZIP to a ChatGPT conversation does not install it. This repo update does not upgrade the separately installed ChatGPT plugin.
+Start a new session after installation. Attaching a ZIP to a ChatGPT conversation does not install it. This does not upgrade an independently imported copy on someone else’s ChatGPT account.

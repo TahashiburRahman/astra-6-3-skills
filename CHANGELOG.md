@@ -1,5 +1,10 @@
 # Changelog
 
+## [6.3.0]
+
+- Restore the free plugin ZIP, with the release checksum and setup paths for ChatGPT Web and Codex.
+- Keep Tahashibur Rahman as author and developer in the official archive. The 31 active workflows are unchanged.
+
 ## [6.0.1]
 
 - Credit Tahashibur Rahman in the plugin author and developer fields, repository, and every generated skills pack. The 31 workflows are unchanged.

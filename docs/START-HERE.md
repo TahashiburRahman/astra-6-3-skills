@@ -1,6 +1,6 @@
 # Start with one task
 
-**ChatGPT Web:** Paste the [setup-only prompt](INSTALL.md#chatgpt-web-setup) into a new chat. You can stop after setup and send a task later.
+**ChatGPT Web:** Paste the [repo link](https://github.com/TahashiburRahman/astra-6-3-skills) into a new chat for guidance, or [import the plugin ZIP](INSTALL.md#chatgpt-web-import-the-zip) if your account supports it.
 
 **Codex:** Install [one skill or a pack](INSTALL.md#one-skill-in-codex), then adapt an example below to your own files or goals. The files need to be in the agent's workspace. For file edits, start with a copy.
 
