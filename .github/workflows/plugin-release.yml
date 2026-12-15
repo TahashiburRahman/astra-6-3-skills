@@ -2,7 +2,7 @@ name: Publish Astra plugin ZIP
 on:
   push:
     branches: [main]
-    paths: [VERSION]
+    paths: [VERSION, .github/workflows/plugin-release.yml]
   workflow_dispatch:
 
 permissions:
@@ -11,7 +11,11 @@ concurrency:
   group: astra-plugin-release
 
 jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/checks.yml
   publish:
+    needs: validate
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 6
@@ -37,8 +41,9 @@ jobs:
           python3 -m zipfile -t "$out/$archive"
           (cd "$out" && sha256sum "$archive" > SHA256SUMS.txt)
           if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$archive" --dir "$out/published"
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$archive" --pattern SHA256SUMS.txt --dir "$out/published"
             cmp "$out/$archive" "$out/published/$archive"
+            cmp "$out/SHA256SUMS.txt" "$out/published/SHA256SUMS.txt"
             exit 0
           fi
           gh release create "$tag" "$out/$archive" "$out/SHA256SUMS.txt" \

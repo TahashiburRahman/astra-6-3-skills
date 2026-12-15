@@ -6,7 +6,7 @@
 
 ![Astra Skills Lab v6.4.1](docs/assets/astra-63-banner.svg)
 
-**[Download Astra Skills Lab v6.4.1 (.zip)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/Astra-Skills-Lab-v6.4.1.zip)
+**[Download Astra Skills Lab v6.4.1 (.zip)](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/Astra-Skills-Lab-v6.4.1.zip)** · [SHA-256 checksum](https://github.com/TahashiburRahman/astra-6-3-skills/releases/download/v6.4.1/SHA256SUMS.txt)
 
 ## Use in ChatGPT Free
 
@@ -18,7 +18,7 @@ https://github.com/TahashiburRahman/astra-6-3-skills
 Then wait for my task.
 ```
 
-This uses Astra’s instructions in the current chat if ChatGPT can open the catalog. It does not install the plugin.
+This uses Astra’s instructions in the current chat if ChatGPT can open the catalog. It does not install the plugin or run its bundled scripts automatically.
 
 ## Import the plugin
 
