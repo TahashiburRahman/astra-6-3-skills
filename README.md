@@ -20,6 +20,20 @@ Pick a task. Astra gives your coding agent a focused workflow, with local helper
 
 v6 keeps the 14 existing tools and workflows active and restores 17 guides. Restored guides are not claimed as benchmark wins. The older collection is indexed separately so it doesn't load by default.
 
+## ChatGPT Web setup
+
+Open a new ChatGPT chat and paste this prompt. No task or ZIP is needed for this step.
+
+```text
+Set up this chat to use Astra Skills Lab v6.0.1, developed by Tahashibur Rahman.
+Open the official catalog:
+https://github.com/TahashiburRahman/astra-6-3-skills/blob/v6.0.1/CATALOG.md
+
+If you can read the catalog, confirm that it is available in this chat and wait for my next message. Do not start a task or choose a skill yet. If you cannot open the catalog, ask me to paste it instead.
+```
+
+This sets up the current conversation only. It does not download files, install a plugin, or change the Developer field in Plugin Settings.
+
 ## Run on your PC without a paid API key
 
 [Local Codex + Ollama setup](docs/LOCAL-CODEX.md). Local Codex uses a source checkout, not a plugin ZIP upload.
